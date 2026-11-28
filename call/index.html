@@ -572,7 +572,17 @@ html.a11y-noanim *{animation:none!important;transition:none!important;scroll-beh
 html,body{overflow-x:hidden}
 html.next .hide-next{display:none!important}
 </style>
+<style id="retcss">
+.retonly{display:none}
+html.ret .retonly{display:block}
+html.ret #heroVideo{display:none}
+.reteyebrow{margin:0 0 14px;font-weight:700;opacity:.9}
+.retwhy{padding:26px 18px 6px}
+.retwhy-in{max-width:620px;margin:0 auto;text-align:center}
+.retwhy-in p{margin:10px 0;line-height:1.7}
+</style>
 </head>
+<script>window.RET=/[?&]ret=1/.test(location.search);if(window.RET)document.documentElement.classList.add('ret');</script>
 <body>
 
 <div dir="rtl" lang="he">
@@ -599,16 +609,26 @@ html.next .hide-next{display:none!important}
 <!-- 1 · ההבטחה (הפתיחה מהדף הקודם) -->
 <section class="hero">
   <div class="col">
-    <h1>איך כל אמא בישראל יכולה להפוך כמה מאות שקלים אבודים בחודש<br><em>להון של מיליונים</em><br>ולסדר את העתיד של הילדים והמשפחה שלה</h1>
+    <p class="retonly reteyebrow">את יודעת מה צריך לעשות. פשוט עוד לא עשית.</p><h1 data-ret="הידע כבר אצלך.<br><em>מה שחסר זה סדר</em><br>על המספרים שלך">איך כל אמא בישראל יכולה להפוך כמה מאות שקלים אבודים בחודש<br><em>להון של מיליונים</em><br>ולסדר את העתיד של הילדים והמשפחה שלה</h1>
     <div class="vframe real vplayer" style="margin-top:30px" id="heroVideo"><video playsinline preload="none" poster="video/poster.jpg" controlslist="nodownload noremoteplayback" disablepictureinpicture disableremoteplayback oncontextmenu="return false"><source src="video/adi-livui-web.mp4" type="video/mp4"></video><button class="vstart" type="button" aria-label="להפעלת הסרטון של עדי, 4 דקות"><span class="vpb" aria-hidden="true"></span><span class="vlbl">לצפייה בסרטון</span></button><div class="vspeed" id="vSpeed" role="group" aria-label="מהירות הסרטון"><button type="button" data-r="1" aria-pressed="true" aria-label="מהירות רגילה">1×</button><button type="button" data-r="1.5" aria-pressed="false">1.5×</button><button type="button" data-r="2" aria-pressed="false">2×</button></div></div>
     <p class="brandline">״אמא משקיעה״</p>
-    <p class="sub">תכנית של 28 ימים שבסופה יש לך הוראת קבע שרצה כל חודש, מהסכום שהתזרים שלך הגדיר, לתוך הרכב אישי שמתאים למטרות שלך, עם כרית ביטחון במקום נזיל, וכמעט 0 התעסקות</p>
+    <p class="sub" data-ret="שיחה אישית אחת עם הצוות של אמא משקיעה: עוברות על מה שיש לך היום, מה המטרות, ומה הצעד הנכון הבא לך. בלי עלות ובלי התחייבות.">תכנית של 28 ימים שבסופה יש לך הוראת קבע שרצה כל חודש, מהסכום שהתזרים שלך הגדיר, לתוך הרכב אישי שמתאים למטרות שלך, עם כרית ביטחון במקום נזיל, וכמעט 0 התעסקות</p>
     <div class="act">
-      <a class="btn" href="#join">אני רוצה שיחת ייעוץ עם אמא משקיעה</a>
+      <a class="btn" href="#join" data-ret="אני רוצה שיחת ייעוץ בלי עלות">אני רוצה שיחת ייעוץ עם אמא משקיעה</a>
     </div>
   </div>
 </section>
 
+
+<section class="retonly retwhy">
+  <div class="retwhy-in">
+    <span class="eb">למה שיחה ולא עוד תוכן</span>
+    <p>כי ידע כבר יש לך. הוא יושב במחברת, או בראש.</p>
+    <p>הפער הוא לא עוד מידע. הוא הרגע שצריך להחליט מה עושים עם הכסף שלך.</p>
+    <p>בשיחה אישית עוברות יחד על מה שיש לך היום, על מה שנכנס ויוצא, ועל המטרות שלך, ופתאום זה פשוט.</p>
+    <p><b>התפקיד שלנו לעשות לך סדר על המספרים שלך, עד שהכסף מתחיל לעבוד.</b></p>
+  </div>
+</section>
 <!-- 1א · הליד -->
 <section class="band b-cream">
   <div class="col">
@@ -1246,7 +1266,7 @@ html.next .hide-next{display:none!important}
     try{ localStorage.setItem('mi_contact',JSON.stringify({name:name,phone:phone,email:email})); }catch(x){}
     if(form.querySelector('.hp').value){ showCal(o); return; }
     btn.disabled=true; var old=btn.textContent; btn.textContent='רגע, פותחת את היומן...';
-    var payload=Object.assign({name:name,phone:phone,email:email,source:(window.NEXT?'premium-next':'premium'),page:'livui-premium'},attrib(),utm);
+    var payload=Object.assign({name:name,phone:phone,email:email,source:((window.RET?(window.NEXT?'premium-ret-next':'premium-ret'):(window.NEXT?'premium-next':'premium'))),page:'livui-premium'},attrib(),utm);
     var finish=function(res){ o.fid=(res&&res.fid)||''; store(o);
       try{ if(window.fbq) fbq('track','Lead',{content_name:'livui-premium'}); }catch(e){}
       try{ if(window.gtag) gtag('event','generate_lead',Object.assign({cta:'premium-form'},utm)); }catch(e){}
@@ -1438,5 +1458,6 @@ html.next .hide-next{display:none!important}
   })();
 </script>
 <script>if(window.NEXT){document.querySelectorAll('[data-next]').forEach(function(e){e.textContent=e.getAttribute('data-next');});}</script>
+<script>if(window.RET){document.querySelectorAll('[data-ret]').forEach(function(e){e.innerHTML=e.getAttribute('data-ret');});}</script>
 </body>
 </html>
