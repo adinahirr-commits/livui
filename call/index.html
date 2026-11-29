@@ -905,6 +905,15 @@ html.a11y-contrast .voucher{background:#b0125f}
 @media(min-width:820px){.fitsec#clear .fit-grid{grid-template-columns:1fr 1fr}}
 .six{grid-template-columns:1fr 1fr}
 @media(min-width:820px){.six{grid-template-columns:repeat(5,1fr)}}
+
+.partners{padding-block:20px 22px;background:var(--white);border-bottom:1px solid var(--line)}
+.partners p{text-align:center;font-size:.8rem;font-weight:700;letter-spacing:.04em;color:var(--ink-soft,#5b5d70);margin:0 0 14px}
+.plogos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 22px;max-width:900px;margin-inline:auto}
+.plogos img{height:30px;width:auto;max-width:130px;object-fit:contain;mix-blend-mode:multiply}
+.plogos .more{font-size:.8rem;font-weight:700;color:var(--ink-soft,#5b5d70)}
+.join-price{text-align:center;margin:6px 0 14px}.join-price .big{font-size:clamp(2.6rem,9vw,3.4rem);font-weight:800;line-height:1.1}
+.join-price .total{font-weight:700;margin-top:4px}
+#join .pfacts{max-width:520px;margin:0 auto 22px}
 </style>
 </head>
 <body>
@@ -940,24 +949,36 @@ html.a11y-contrast .voucher{background:#b0125f}
   </div>
 </section>
 
-<!-- ========== הסיפור ========== -->
-<section class="story band-gray">
+<!-- ========== שותפים ========== -->
+<section class="partners">
+  <p>בשיתוף עם בתי ההשקעות והפלטפורמות שעובדות איתנו</p>
+  <div class="plogos">
+    <img src="assets/logos/ibi.svg" alt="IBI בית השקעות">
+    <img src="assets/logos/excellence.svg" alt="אקסלנס טרייד">
+    <img src="assets/logos/meitav.svg" alt="מיטב טרייד">
+    <img src="assets/logos/altshuler.png" alt="אלטשולר שחם">
+    <img src="assets/logos/psagot.svg" alt="פסגות טרייד">
+    <img src="assets/logos/fair.svg" alt="פייר">
+    <span class="more">ועוד</span>
+  </div>
+</section>
+
+<!-- ========== מי מאחורי הליווי ========== -->
+<section class="bio band-white">
   <div class="wrap">
-    <p class="bignum">ב-6 שנים האחרונות הכנסתי כל חודש בין מאות לאלפי שקלים בלי להתעסק בזה בכלל…</p>
-<!-- ===== ממתין מעדי: צילומי מסך של חודשים עוקבים.
-     להדביק כאן:  <div class="strip"><img src="../assets/shot-m1.webp" ...><img src="../assets/shot-m2.webp" ...><img src="../assets/shot-m3.webp" ...></div>  ===== -->
-
-    <ul class="checks story-checks">
-      <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>זה התחיל מלמצוא כספים אבודים שסתם נזלו בלי ששמתי לב</span></li>
-      <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>זה המשיך מלשים הוראות קבע קטנות של 100 פה 100 שם בהשקעות</span></li>
-      <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>וזה הגיע למצב שאני מסדרת את העתיד של הבנות שלי ושל כל המשפחה שלי ומראה למעל 20,000 נשים איך לעשות את זה בעצמן…</span></li>
-    </ul>
-
-    <p class="became"><em>הפכתי לאמא שמשקיעה.</em>משקיעה את הכסף כדי להשקיע בעצמי, בבנות, בבעלי וכדי לבנות רשת בטחון מדהימה למשפחה שלי.</p>
-    <div class="circles" aria-label="מהחיים של עדי והמשפחה">
-      <img src="../assets/ph-paris.webp" alt="עדי ומני בפריז, מול מגדל אייפל" width="600" height="1067" loading="lazy">
-      <img src="../assets/ph-pool.webp" alt="מני והבת בבריכה" width="600" height="1067" loading="lazy">
-      <img src="../assets/ph-sunset.webp" alt="עדי והבנות על החוף בשקיעה" width="600" height="1067" loading="lazy">
+    <div class="avatar"><img src="../assets/adi.webp" alt="עדי סומך" width="800" height="1200" loading="lazy"></div>
+    <span class="eyebrow">נעים להכיר</span>
+    <h2 style="margin-bottom:18px">אני עדי סומך.<br>אמא, ולא יועצת השקעות.</h2>
+    <p>נשואה למני, אמא של אלה ואביב.</p>
+    <p>במרץ 2020, בהיריון הראשון ובסגר הראשון, העסק שלי נעצר ביום אחד, וכל הביטחון שחשבתי שיש לי נעלם ברגע.</p>
+    <p>יצאתי ללמוד את מה שאפילו לא ידעתי שאני לא יודעת, ומאז ההון של המשפחה שלנו צמח פי 8. מאותה הכנסה, באותה רמת חיים.</p>
+    <p>סגרתי את העסק הקודם ועברתי לשליחות אחת: לעזור לעוד אמהות לבנות לעצמן רשת ביטחון.</p>
+    <p style="margin:0 auto">מאז ליוויתי מעל 400 אמהות. מעל 200 מהן כבר פתחו תיק השקעות.</p>
+    <div class="facts" aria-label="במספרים">
+      <div><b>2020</b><span>השנה שבה הכל התחיל</span></div>
+      <div><b>400+</b><span>אמהות בתוכניות של אמא משקיעה</span></div>
+      <div><b>200+</b><span>תיקי השקעות שנפתחו</span></div>
+      <div><b>7M+ ₪</b><span>מושקעים על ידי הקהילה</span></div>
     </div>
   </div>
 </section>
@@ -973,13 +994,6 @@ html.a11y-contrast .voucher{background:#b0125f}
       <li>את לא צריכה לגעת בכסף שחסכתם לדירה…</li>
       <li>את לא צריכה להצטמצם…</li>
     </ul>
-    <div class="proof"><span class="proof-lbl">מהשטח</span><div class="proof-items two">
-      <div class="vid">
-        <div class="frame" data-vid="1115442139"><img src="../assets/v-rotem.webp" alt="" width="540" height="960" loading="lazy"><button class="play" type="button" aria-label="לצפייה בעדות של רותם"><span><svg viewBox="0 0 24 24" fill="#191A2E" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button></div>
-        <blockquote>"הפקדתי גם לקרן השתלמות, גם לקופת גמל, וגם קנינו דירה להשקעה תוך כדי התכנית."<b>רותם</b></blockquote>
-      </div>
-      <figure class="wa"><img src="../assets/wa-t-zug.webp?v=u1" alt="הודעה מזוג: בהחלט ההשקעה הכי טובה שעשינו. למדתי המון ושחר הרוויח שותפה לעניין הכלכלי. תודה שהיית קשובה לאורך התקופה" width="900" height="1163" loading="lazy"><figcaption>"ההשקעה הכי טובה שעשינו." והבעל הרוויח שותפה.</figcaption></figure>
-    </div></div>
   </div>
 </section>
 
@@ -989,7 +1003,6 @@ html.a11y-contrast .voucher{background:#b0125f}
     <span class="eyebrow">אז בניתי את קיצור הדרך הכי מטורף שאני מכירה</span>
     <h2>הליווי של <span class="accent">אמא משקיעה</span></h2>
     <p class="promise"><span>תוך חודשיים הכסף של המשפחה שלך מחולק, מושקע, ועובד. גם כשאת ישנה.</span><span>ואת מקבלת שליטה מלאה על הכל. מההבנה ועד הביצוע בפועל.</span></p>
-    <figure class="all-mock offer-mock"><img src="../assets/mock-offer.webp" alt="הליווי של אמא משקיעה: שיעור על שלושת הכדים במחשב, והאזור האישי בטלפון עם הצעד הבא והחלומות שלי" width="1400" height="832" loading="lazy"></figure>
     <div class="chips4">
       <div class="c-pink"><i aria-hidden="true">💰</i>216,000 ₪<small>מצאנו לאלומה</small></div>
       <div class="c-vista"><i aria-hidden="true">🤝</i>פגישה אישית 1:1<small>עם מתכננת פיננסית</small></div>
@@ -997,9 +1010,8 @@ html.a11y-contrast .voucher{background:#b0125f}
       <div class="c-mint"><i aria-hidden="true">✓</i>הוראת הקבע יורדת<small>המנגנון עובד לבד</small></div>
     </div>
     <p class="first">יצרתי את התכנית הראשונה בישראל שעוזרת לנשים למצוא <b>כספים אבודים של בין <span dir="ltr">200-1,000</span> שקל בחודש</b> ולגלגל את הכסף הזה להון משפחתי של מיליונים…</p>
-    <div class="proof"><span class="proof-lbl">מהשטח</span><div class="proof-items two">
+    <div class="proof"><span class="proof-lbl">מהשטח</span><div class="proof-items">
       <div class="vid"><div class="frame" data-vid="1167389559"><img src="../assets/v-aluma.webp" alt="" width="540" height="960" loading="lazy"><button class="play" type="button" aria-label="לצפייה בעדות של אלומה"><span><svg viewBox="0 0 24 24" fill="#191A2E" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button></div><blockquote>"מצאתי מעל 200 אלף ₪ שלא ידעתי שיש לי."<b>אלומה וייס</b></blockquote></div>
-      <figure class="wa"><img src="../assets/wa-t-17205.webp?v=u1" alt="הודעה: בזכות הקורס יצרתי קשר עם החזרי מס, ואתמול אני ובעלי קיבלנו 17,205 ש״ח לחשבון" width="900" height="1043" loading="lazy"><figcaption>17,205 ₪ החזר מס שנכנס לחשבון.</figcaption></figure>
     </div></div>
     <div class="cta-row"><a class="btn go" data-cta="introp" href="#join">אני רוצה להצטרף לליווי</a></div>
   </div>
@@ -1066,42 +1078,17 @@ html.a11y-contrast .voucher{background:#b0125f}
         <div class="frame" data-vid="1115442335"><img src="../assets/v-hadar.webp" alt="" width="540" height="960" loading="lazy"><button class="play" type="button" aria-label="לצפייה בעדות של הדר"><span><svg viewBox="0 0 24 24" fill="#191A2E" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button></div>
         <blockquote>"בעלי ואני מדברים על כסף ומחליטים החלטות יחד."<b>הדר גלזר</b></blockquote>
       </div>
+      <div class="vid">
+        <div class="frame" data-vid="1115442139"><img src="../assets/v-rotem.webp" alt="" width="540" height="960" loading="lazy"><button class="play" type="button" aria-label="לצפייה בעדות של רותם"><span><svg viewBox="0 0 24 24" fill="#191A2E" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button></div>
+        <blockquote>"הפקדתי גם לקרן השתלמות, גם לקופת גמל, וגם קנינו דירה להשקעה תוך כדי התכנית."<b>רותם</b></blockquote>
+      </div>
     </div>
 
     <h3 class="wall-title">ומה שהן כותבות לי בווטסאפ</h3>
     <div class="wall">
       <figure class="wa"><img src="../assets/wa-t-shira-hero.webp?v=u1" alt="הודעה משירה: אמאלה עדי קנינו דירה להשקעה. איפה הייתי לפני שנה בלי שום הבנה, זו מתנה ענקית לעתיד שלנו" width="900" height="493" loading="lazy"><figcaption>קנו דירה להשקעה. "איפה הייתי לפני שנה."</figcaption></figure>
-      <figure class="wa"><img src="../assets/wa-t-dira.webp?v=u1" alt="הודעה: חתמנו על דירה להשקעה. המהלך הזה באמת יכול לשנות לנו את החיים. עסקה שווה שלא היינו מחפשים בכלל בלי הידע" width="900" height="1191" loading="lazy"><figcaption>חתמו על דירה להשקעה. עסקה שלא היו מחפשים בלי הידע.</figcaption></figure>
-      <figure class="wa"><img src="../assets/wa-t-thailand.webp?v=u1" alt="הודעה: תאילנד תמיד נראתה לנו חלום רחוק. בעקבות הקורס השקענו כסף שסתם ישב וסיימנו עם רכישת דירה" width="900" height="772" loading="lazy"><figcaption>השקיעו כסף שסתם ישב, סיימו רכישת דירה. ותאילנד.</figcaption></figure>
     </div>
     <div class="cta-row"><a class="btn go" data-cta="testi" href="#join">אני רוצה להצטרף לליווי</a></div>
-  </div>
-</section>
-
-<!-- ========== מי מאחורי הליווי ========== -->
-<section class="bio band-white">
-  <div class="wrap">
-    <div class="avatar"><img src="../assets/adi.webp" alt="עדי סומך" width="800" height="1200" loading="lazy"></div>
-    <span class="eyebrow">נעים להכיר</span>
-    <h2 style="margin-bottom:18px">אני עדי סומך.</h2>
-    <p>נשואה למני, אמא של אלה ואביב.</p>
-    <p>במרץ 2020, בהיריון הראשון ובסגר הראשון, העסק שלי נעצר ביום אחד, וכל הביטחון שחשבתי שיש לי נעלם ברגע.</p>
-    <p>יצאתי ללמוד את מה שאפילו לא ידעתי שאני לא יודעת, ומאז ההון של המשפחה שלנו צמח פי 8. מאותה הכנסה, באותה רמת חיים.</p>
-    <p>סגרתי את העסק הקודם ועברתי לשליחות אחת: לעזור לעוד אמהות לבנות לעצמן רשת ביטחון.</p>
-    <p style="margin:0 auto">מאז ליוויתי מעל 400 אמהות. מעל 200 מהן כבר פתחו תיק השקעות.</p>
-    <div class="facts" aria-label="במספרים">
-      <div><b>2020</b><span>השנה שבה הכל התחיל</span></div>
-      <div><b>400+</b><span>אמהות בתוכניות של אמא משקיעה</span></div>
-      <div><b>200+</b><span>תיקי השקעות שנפתחו</span></div>
-      <div><b>7M+ ₪</b><span>מושקעים על ידי הקהילה</span></div>
-    </div>
-    <div class="circles two">
-      <img src="../assets/ph-2020.webp" alt="עדי בהיריון הראשון, 2020" width="1200" height="902" loading="lazy">
-      <img src="../assets/ph-baby.webp" alt="עדי מרימה את התינוקת שלה על חוף" width="800" height="1423" loading="lazy">
-    </div>
-    <div class="proof"><span class="proof-lbl">מהשטח</span><div class="proof-items">
-      <figure class="wa"><img src="../assets/wa-t-tama2.webp?v=u1" alt="הודעה: הקורס שלך והליווי אחריו היה לי סופר משמעותי ובהחלט משנה חיים. ובעקבותיו הלכתי ללמוד להיות מנחת נוער להתנהלות כלכלית נכונה" width="900" height="1587" loading="lazy"><figcaption>"הקורס והליווי היו משנה חיים." והלכה ללמד את זה הלאה.</figcaption></figure>
-    </div></div>
   </div>
 </section>
 
@@ -1141,37 +1128,39 @@ html.a11y-contrast .voucher{background:#b0125f}
 
 
 
-<section class="price band-pink" id="price">
+<!-- ========== למי זה מתאים ========== -->
+<section class="fitsec band-white">
   <div class="wrap">
-    <div class="price-card">
-      <span class="eyebrow">ההשקעה שלך</span>
-      <h2 style="margin:6px 0 0">הליווי של אמא משקיעה</h2>
-      <div class="big">2,800 ₪</div>
-      <div class="total">בתשלום אחד · או 3 תשלומים של 999 ₪</div>
-      <a class="btn go" data-cta="price" href="#join">אני רוצה להצטרף לליווי</a>
-      <p class="seats"><span class="grp-line">הקבוצה הקרובה מתחילה ביום ראשון, 29.11</span></p>
-      <ul class="pfacts">
-        <li><b>הכל כלול.</b>הפגישה עם המתכננת הפיננסית, הפגישה עם הסוכן הפנסיוני והרכב התיק האישי כלולים במחיר. בלי מחירים נלווים.</li>
-        <li><b>ההקדמה נפתחת מיד.</b>מיד אחרי התשלום נפתחת לך ההקדמה באזור האישי, ומשם נפתח שבוע חדש בכל שבוע.</li>
-        <li><b>שנה של גישה.</b>כל השיעורים והכלים פתוחים לך שנה שלמה, ו-3 חודשים בקבוצת הווטסאפ.</li>
-      </ul>
-      <p class="micro" style="margin-top:14px">תשלום מאובטח בקארדקום.</p>
+    <span class="eyebrow">רגע של כנות</span>
+    <h2>איך תדעי אם זה הרגע המדויק בשבילך?</h2>
+    <div class="fit-grid">
+      <div class="fit">
+        <h3>הליווי הזה נבנה בדיוק בשבילך אם:</h3>
+        <ul class="checks">
+          <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>את רוצה לבנות עתיד כלכלי חכם למשפחה שלך.</span></li>
+          <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>את מבינה שהגיע הזמן להפסיק לדחות ולהתחיל לעשות סדר.</span></li>
+          <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>את רוצה לדעת בדיוק מה יש לך, מה נכון לך, ומה הצעד הבא.</span></li>
+          <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>את לא מחפשת סתם עוד ידע. את מחפשת דרך ברורה ליישם.</span></li>
+          <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>אין לך ערב קבוע פנוי בשבוע, אבל יש לך כמה דקות פה ושם.</span></li>
+          <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>או שדווקא הכל אצלך עומד להשתנות, לימודים או עבודה חדשה, ואת רוצה להיכנס לתקופה הזו עם מסגרת מוכנה.</span></li>
+        </ul>
+      </div>
     </div>
-    <div class="proof"><span class="proof-lbl">מהשטח</span><div class="proof-items"><figure class="wa"><img src="../assets/wa-t-haim.webp?v=u1" alt="הודעה: באמת השתנו לנו החיים. תפיסה שהשתנתה 180 מעלות, דיבור שונה לחלוטין. ומה שכיף שזה גרם גם לבעלי להיות איתי בזה" width="900" height="1124" loading="lazy"><figcaption>"באמת השתנו לנו החיים." וגם בעלה איתה בזה.</figcaption></figure></div></div>
+    <div class="cta-row"><a class="btn go" data-cta="fitsec" href="#join">אני רוצה להצטרף לליווי</a></div>
   </div>
 </section>
 
 <!-- ========== הצטרפות · טופס ========== -->
-<section class="join band-gray" id="join">
+<section class="join band-pink" id="join">
   <div class="wrap">
-    <span class="eyebrow">הצטרפות</span>
-    <h2>שרייני את המקום שלך</h2>
-    <p class="lead">3 צעדים ואת בפנים. לוקח דקה.</p>
-    <ol class="steps3" aria-label="3 צעדים ואת בפנים">
-      <li><b>1</b>משאירה שם, טלפון ומייל</li>
-      <li><b>2</b>משלמת באתר מאובטח: 2,800 ₪, או 3 תשלומים של 999 ₪</li>
-      <li><b>3</b>ההקדמה נפתחת לך מיד, והגישה לאזור האישי מגיעה למייל</li>
-    </ol>
+    <span class="eyebrow">ההשקעה שלך</span>
+    <h2>הליווי של אמא משקיעה</h2>
+    <div class="join-price"><div class="big">2,800 ₪</div><div class="total">בתשלום אחד · או 3 תשלומים של 999 ₪</div></div>
+    <ul class="pfacts">
+        <li><b>הכל כלול.</b>הפגישה עם המתכננת הפיננסית, הפגישה עם הסוכן הפנסיוני והרכב התיק האישי כלולים במחיר. בלי מחירים נלווים.</li>
+        <li><b>ההקדמה נפתחת מיד.</b>מיד אחרי התשלום נפתחת לך ההקדמה באזור האישי, ומשם נפתח שבוע חדש בכל שבוע.</li>
+        <li><b>שנה של גישה.</b>כל השיעורים והכלים פתוחים לך שנה שלמה, ו-3 חודשים בקבוצת הווטסאפ.</li>
+      </ul>
     <form class="join-form" id="joinForm" novalidate>
       <label><span>השם שלך</span><input type="text" id="j-name" name="name" autocomplete="name" maxlength="80" placeholder="שם מלא" required></label>
       <label><span>הטלפון שלך</span><input type="tel" id="j-phone" name="phone" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="050-0000000" required></label>
@@ -1214,31 +1203,6 @@ html.a11y-contrast .voucher{background:#b0125f}
   </div>
 </section>
 
-
-<!-- ========== למי זה מתאים ========== -->
-<section class="fitsec band-white">
-  <div class="wrap">
-    <span class="eyebrow">רגע של כנות</span>
-    <h2>איך תדעי אם זה הרגע המדויק בשבילך?</h2>
-    <div class="fit-grid">
-      <div class="fit">
-        <h3>הליווי הזה נבנה בדיוק בשבילך אם:</h3>
-        <ul class="checks">
-          <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>את רוצה לבנות עתיד כלכלי חכם למשפחה שלך.</span></li>
-          <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>את מבינה שהגיע הזמן להפסיק לדחות ולהתחיל לעשות סדר.</span></li>
-          <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>את רוצה לדעת בדיוק מה יש לך, מה נכון לך, ומה הצעד הבא.</span></li>
-          <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>את לא מחפשת סתם עוד ידע. את מחפשת דרך ברורה ליישם.</span></li>
-          <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>אין לך ערב קבוע פנוי בשבוע, אבל יש לך כמה דקות פה ושם.</span></li>
-          <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>או שדווקא הכל אצלך עומד להשתנות, לימודים או עבודה חדשה, ואת רוצה להיכנס לתקופה הזו עם מסגרת מוכנה.</span></li>
-        </ul>
-      </div>
-    </div>
-    <div class="proof"><span class="proof-lbl">מהשטח</span><div class="proof-items">
-      <figure class="wa"><img src="../assets/wa-t-hila.webp?v=u1" alt="הודעה: היי עדי! קודם כל רוצה להגיד לך תודה על הקורס הזה. אני שמחה מאוד שנרשמתי! והוא ממש בנוי בצורה גאונית. אני עוד overwhelmed ולא ממש מצליחה לנסח משהו קצת יותר קונקרטי, אבל אני כבר רואה איך זה פתח לי עולם שלם." width="900" height="729" loading="lazy"><figcaption>"בנוי בצורה גאונית. פתח לי עולם שלם."</figcaption></figure>
-    </div></div>
-    <div class="cta-row"><a class="btn go" data-cta="fitsec" href="#join">אני רוצה להצטרף לליווי</a></div>
-  </div>
-</section>
 
 <!-- ========== שאלות נפוצות · צ'אט אינטראקטיבי ========== -->
 <section class="faq band-sky" id="faq">
