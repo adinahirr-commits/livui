@@ -914,6 +914,60 @@ html.a11y-contrast .voucher{background:#b0125f}
 .join-price{text-align:center;margin:6px 0 14px}.join-price .big{font-size:clamp(2.6rem,9vw,3.4rem);font-weight:800;line-height:1.1}
 .join-price .total{font-weight:700;margin-top:4px}
 #join .pfacts{max-width:520px;margin:0 auto 22px}
+
+.n-narrow{max-width:640px}
+.n-pain,.n-imagine,.n-letter,.n-fear{padding-block:clamp(48px,8vw,80px)}
+.n-pain p,.n-imagine p,.n-letter p{font-size:1.08rem;line-height:1.75;margin:0 0 14px;text-align:center}
+.n-big{font-size:clamp(1.35rem,4.6vw,1.8rem)!important;font-weight:800;line-height:1.35!important;color:var(--ink)}
+.n-quote{background:var(--white);border-radius:20px;padding:18px;box-shadow:var(--shadow)}
+.n-turn{font-weight:700}
+.n-tl{list-style:none;margin:6px auto 20px;padding:0;max-width:560px;text-align:right;display:grid;gap:12px}
+.n-tl li{background:var(--white);border-radius:18px;padding:14px 16px;box-shadow:var(--shadow);line-height:1.65}
+.n-tl li>b:first-child{display:block;color:var(--pink);font-size:.92rem;margin-bottom:2px}
+.n-pics{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:520px;margin:0 auto 18px}
+.n-pics img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px}
+.n-lead{max-width:560px;margin:0 auto 18px;text-align:center;line-height:1.75}
+.bio .facts{grid-template-columns:1fr 1fr}
+.n-chart{background:var(--white);border-radius:22px;padding:18px 16px;box-shadow:var(--shadow);margin-top:18px}
+.n-chart h3{margin:0 0 12px;font-size:1.05rem}.n-chart h3 small{display:block;font-weight:500;font-size:.82rem;opacity:.75;margin-top:2px}
+.n-chart ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.n-chart li{display:grid;grid-template-columns:64px 1fr 52px;align-items:center;gap:8px;font-size:.92rem}
+.n-bar{height:14px;background:#f1eef3;border-radius:8px;overflow:hidden}.n-bar i{display:block;height:100%;background:var(--pink);border-radius:8px}
+.n-chart li b{text-align:left;direction:ltr}
+.n-src{font-size:.75rem;opacity:.7;margin:10px 0 18px;text-align:center}
+.n-one{display:grid;justify-items:center}
+.n-stages{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px;grid-template-columns:1fr 1fr}
+@media(min-width:900px){.n-stages{grid-template-columns:repeat(4,1fr)}}
+.n-stages li{background:var(--white);border-radius:20px;padding:14px 12px 16px;text-align:center;box-shadow:var(--shadow)}
+.n-stages img{width:84px;height:84px;border-radius:50%;object-fit:cover}
+.n-st-k{display:inline-block;margin-top:6px;background:var(--pink);color:#fff;font-weight:800;font-size:.8rem;border-radius:99px;padding:2px 12px}
+.n-stages h3{margin:8px 0 4px;font-size:1.02rem}.n-stages p{margin:0;font-size:.9rem;line-height:1.55}
+.n-jars{text-align:right;background:var(--white);border-radius:24px;padding:18px;margin-top:22px;box-shadow:var(--shadow)}
+.n-jars h3{margin:4px 0 10px;font-size:1.3rem}.n-jars ul{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:8px}
+.n-4{display:grid;gap:8px;grid-template-columns:1fr}@media(min-width:720px){.n-4{grid-template-columns:1fr 1fr}}
+.n-4 li{background:var(--soft,#faf7f2);border-radius:16px;padding:12px 14px;line-height:1.6;display:block}.n-4 li i{font-style:normal;font-size:1.4rem;float:right;margin-left:10px}.n-4 li b{display:block;color:var(--pink)}
+.n-jars p{line-height:1.7}
+.n-aluma{display:grid;gap:12px;margin-top:22px;justify-items:center}
+.n-aluma-wa{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:100%;max-width:620px}
+.n-aluma-wa .n-wa{width:auto}
+.n-map{list-style:none;margin:20px auto 0;padding:0;max-width:640px;display:grid;gap:10px}
+.n-map li{display:grid;grid-template-columns:44px 1fr;gap:10px;background:var(--soft,#faf7f2);border-radius:20px;padding:14px;text-align:right}
+.n-map li>i{font-style:normal;font-size:1.6rem;line-height:44px;text-align:center;background:var(--white);border-radius:50%;width:44px;height:44px}
+.n-map span{font-size:.8rem;font-weight:800;color:var(--pink)}.n-map h3{margin:2px 0 4px;font-size:1.05rem}
+.n-map p{margin:0;font-size:.93rem;line-height:1.6}.n-map em{display:block;font-style:normal;font-weight:700;margin-top:4px}
+.n-sub{text-align:center;margin:26px 0 0}
+.n-row{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 2px 6px;-webkit-overflow-scrolling:touch}
+.n-row>*{scroll-snap-align:center;flex:0 0 auto}
+.n-vid{margin:0;width:min(230px,62vw);background:var(--white);border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.n-one .n-vid,.n-aluma .n-vid{width:min(280px,76vw)}
+.n-vid video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#111}
+.n-vid figcaption{padding:10px 12px 12px;font-size:.88rem;line-height:1.5;text-align:right}
+.n-vid figcaption b{display:block;font-size:.95rem}.n-vid figcaption span{display:block;margin-top:2px}
+.n-wa{margin:0;width:min(250px,66vw);background:var(--white);border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
+.n-wa img{display:block;width:100%;height:auto}
+.n-was .n-wa{max-height:420px;overflow:hidden}
+.n-imagine{background:#191A2E;color:#fff}.n-imagine h2,.n-imagine .n-big{color:#fff!important}.n-imagine .eyebrow{color:#f7a8cf}
+.n-sign{font-weight:800;font-size:1.2rem!important}
 </style>
 </head>
 <body>
@@ -930,7 +984,7 @@ html.a11y-contrast .voucher{background:#b0125f}
   <div class="wrap">
     <h1 data-ret="הידע כבר אצלך.<br><span class=&quot;accent&quot;>מה שחסר זה סדר</span><br>על המספרים שלך">איך כל אמא בישראל יכולה להפוך כמה מאות שקלים אבודים בחודש<br><span class="accent">להון של מיליונים</span><br>ולסדר את העתיד של הילדים והמשפחה שלה</h1>
     <figure class="mockup">
-      <img src="../assets/mockup-livui.webp?v=2" alt="הליווי של אמא משקיעה: שיעור על שלושת הכדים במחשב, האזור האישי בטלפון, ועדי סומך" width="1600" height="1065" fetchpriority="high">
+      <img src="../assets/mockup-livui.webp?v=2" alt="הליווי של אמא משקיעה: שיעור על הכדים במחשב, האזור האישי בטלפון, ועדי סומך" width="1600" height="1065" fetchpriority="high">
     </figure>
     <p class="brandline hero-brand">״אמא משקיעה״</p>
     <p class="sub" data-ret="שיחה אישית אחת עם הצוות של אמא משקיעה: עוברות על מה שיש לך היום, מה המטרות, ומה הצעד הנכון הבא לך. בלי עלות ובלי התחייבות.">תכנית של חודשיים שעוזרת לנשים להתחיל להשקיע בשוק ההון בדרך הכי בטוחה שיש (כיום ב-2026) בלי לסכן חסכונות ובצורה אוטומטית שדורשת כמעט 0 התעסקות</p>
@@ -963,135 +1017,175 @@ html.a11y-contrast .voucher{background:#b0125f}
   </div>
 </section>
 
-<!-- ========== מי מאחורי הליווי ========== -->
-<section class="bio band-white">
+<!-- ========== הכאב ========== -->
+<section class="n-pain band-white">
+  <div class="wrap n-narrow">
+    <p class="n-big">הכסף יושב בעו״ש.<br>את יודעת שצריך לעשות איתו משהו.</p>
+    <p>וכל פעם שאת מנסה להתחיל, את נתקעת בים של מושגים, דעות סותרות, ואנשים שרוצים למכור לך משהו.</p>
+    <p>אז זה נדחה לעוד חודש. ועוד אחד.</p>
+    <p class="n-quote">ובלילה עולה המשפט הזה:<br><b>"אם אני אכנס לזה, אני עלולה לאבד את כל מה שחסכתי."</b></p>
+    <p class="n-turn">להשאיר את הכסף בעו״ש זה לא בטוח. ביטחון שנשען רק על המשכורת הוא ביטחון של דבר אחד. ברגע שההכנסה נעצרת, אין מה שיגבה אותה.</p>
+    <p><b>לקח לי סגר אחד להבין את זה על הבשר.</b></p>
+  </div>
+</section>
+<!-- ========== נעים להכיר ========== -->
+<section class="bio band-cream" id="adi">
   <div class="wrap">
     <div class="avatar"><img src="../assets/adi.webp" alt="עדי סומך" width="800" height="1200" loading="lazy"></div>
     <span class="eyebrow">נעים להכיר</span>
-    <h2 style="margin-bottom:18px">אני עדי סומך.<br>אמא, ולא יועצת השקעות.</h2>
-    <p>נשואה למני, אמא של אלה ואביב.</p>
-    <p>במרץ 2020, בהיריון הראשון ובסגר הראשון, העסק שלי נעצר ביום אחד, וכל הביטחון שחשבתי שיש לי נעלם ברגע.</p>
-    <p>יצאתי ללמוד את מה שאפילו לא ידעתי שאני לא יודעת, ומאז ההון של המשפחה שלנו צמח פי 8. מאותה הכנסה, באותה רמת חיים.</p>
-    <p>סגרתי את העסק הקודם ועברתי לשליחות אחת: לעזור לעוד אמהות לבנות לעצמן רשת ביטחון.</p>
-    <p style="margin:0 auto">מאז ליוויתי מעל 400 אמהות. מעל 200 מהן כבר פתחו תיק השקעות.</p>
+    <h2 style="margin-bottom:18px">אני עדי סומך.<br>גם אני הייתי בדיוק שם.</h2>
+    <ol class="n-tl">
+      <li><b>לפני 2020</b>היה לי עסק לכלות. מלא ועמוס. חשבתי שזה הביטחון של המשפחה שלנו.</li>
+      <li><b>מרץ 2020</b>הייתי בהיריון הראשון, ונכנסנו לסגר הראשון. העסק שלי נעצר ביום אחד, וכל הביטחון שחשבתי שיש לי נעלם ברגע.</li>
+      <li><b>אחרי הלידה</b>יצאתי ללמוד את מה שאפילו לא ידעתי שאני לא יודעת. וגיליתי שזה פשוט הרבה יותר ממה שחשבתי. אף אחד פשוט לא עשה לי סדר.</li>
+      <li><b>היום</b>אני נשואה למני, אמא של אלה ואביב. ההון של המשפחה שלנו צמח <b>פי 8</b>. מאותה הכנסה, באותה רמת חיים.</li>
+    </ol>
+    <div class="n-pics">
+      <img src="assets/preg2020.webp" alt="עדי בהיריון, 2020" loading="lazy">
+      <img src="assets/family.webp" alt="עדי, מני, אלה ואביב" loading="lazy">
+    </div>
+    <p class="n-lead">זה התחיל מלמצוא כספים אבודים שסתם נזלו בלי ששמתי לב. זה המשיך בהוראות קבע קטנות, 100 פה, 100 שם, בהשקעות. ומאז אני מראה למעל 20,000 נשים איך לעשות את זה בעצמן.</p>
     <div class="facts" aria-label="במספרים">
-      <div><b>2020</b><span>השנה שבה הכל התחיל</span></div>
       <div><b>400+</b><span>אמהות בתוכניות של אמא משקיעה</span></div>
       <div><b>200+</b><span>תיקי השקעות שנפתחו</span></div>
       <div><b>7M+ ₪</b><span>מושקעים על ידי הקהילה</span></div>
+      <div><b>פי 8</b><span>ההון של המשפחה שלנו מאז 2020</span></div>
     </div>
   </div>
 </section>
-
-<!-- ========== מה אפשר היום ========== -->
-<section class="today band-pink">
-  <div class="wrap">
-    <h2>היום נשים יכולות לסדר את המשפחה שלהן ואפילו לצבור הון של מאות אלפי שקלים רק מלקחת <mark>300 שקל בחודש</mark> שהן שמות על בגדים שהן לא צריכות, ולעשות הוראת קבע שלוקחת <mark>פחות מ-3 דקות</mark> לעשות.</h2>
-    <div class="circle-one"><img src="../assets/ph-family.webp" alt="עדי, מני והבנות" width="900" height="1200" loading="lazy"></div>
-    <p class="cape"><span>את יכולה להיות ״הגיבורת על״ של המשפחה,</span><span>זאת ששינתה את העתיד של המשפחה בלי לקחת ממה שיש היום…</span></p>
-    <ul class="nots">
-      <li>את לא צריכה לגעת בכסף שיש לך ולבעלך בעובר ושב…</li>
-      <li>את לא צריכה לגעת בכסף שחסכתם לדירה…</li>
-      <li>את לא צריכה להצטמצם…</li>
-    </ul>
+<!-- ========== הפחד להפסיד ========== -->
+<section class="n-fear band-white">
+  <div class="wrap n-narrow">
+    <span class="eyebrow">ומה עם הפחד להפסיד?</span>
+    <h2>הזמן הוא מה ששומר עלייך</h2>
+    <p class="lead">שוק ההון עולה ויורד כל שנה. אבל ככל שמחזיקות יותר זמן, הסיכוי לסיים בהפסד יורד. בכל תקופה של 20 שנה מאז 1928, לא הייתה אפילו אחת שהסתיימה בהפסד.</p>
+    <div class="n-chart"><h3>כמה מהתקופות הסתיימו בהפסד?<small>S&amp;P 500, 1928 עד 2025, לפי כמה שנים מחזיקות את ההשקעה</small></h3><ul><li><span class="n-bl">שנה</span><span class="n-bar"><i style="width:100%"></i></span><b>26.5%</b></li><li><span class="n-bl">3 שנים</span><span class="n-bar"><i style="width:59%"></i></span><b>15.6%</b></li><li><span class="n-bl">5 שנים</span><span class="n-bar"><i style="width:44%"></i></span><b>11.7%</b></li><li><span class="n-bl">10 שנים</span><span class="n-bar"><i style="width:21%"></i></span><b>5.6%</b></li><li><span class="n-bl">15 שנה</span><span class="n-bar"><i style="width:5%"></i></span><b>1.2%</b></li><li><span class="n-bl">20 שנה</span><span class="n-bar"><i style="width:2%"></i></span><b>0%</b></li><li><span class="n-bl">25 שנה</span><span class="n-bar"><i style="width:2%"></i></span><b>0%</b></li></ul></div>
+    <p class="n-src">מקור: Damodaran, NYU Stern, תשואות היסטוריות כולל דיבידנדים, עדכון ינואר 2026. ביצועי עבר אינם מבטיחים תשואה בעתיד.</p>
+    <div class="n-one"><figure class="n-vid"><video controls playsinline preload="none" poster="assets/v-shira.webp"><source src="video/shira.mp4" type="video/mp4"></video><figcaption><b>שירה שרף</b><span>"איפה הייתי אז ואיפה אני היום. קניתי דירה לילדים שעוד אין לי."</span></figcaption></figure></div>
   </div>
 </section>
-
-<!-- ========== חשיפת הליווי (נוסח הוובינר 4.10) ========== -->
-<section class="introp band-white" id="livui">
+<!-- ========== השיטה ========== -->
+<section class="n-method band-cream" id="method">
   <div class="wrap">
-    <span class="eyebrow">אז בניתי את קיצור הדרך הכי מטורף שאני מכירה</span>
-    <h2>הליווי של <span class="accent">אמא משקיעה</span></h2>
-    <p class="promise"><span>תוך חודשיים הכסף של המשפחה שלך מחולק, מושקע, ועובד. גם כשאת ישנה.</span><span>ואת מקבלת שליטה מלאה על הכל. מההבנה ועד הביצוע בפועל.</span></p>
-    <div class="chips4">
-      <div class="c-pink"><i aria-hidden="true">💰</i>216,000 ₪<small>מצאנו לאלומה</small></div>
-      <div class="c-vista"><i aria-hidden="true">🤝</i>פגישה אישית 1:1<small>עם מתכננת פיננסית</small></div>
-      <div class="c-sun"><i aria-hidden="true">🎬</i>שיעורים של 5–10 דק׳<small>בקצב שלך, מתי שנוח לך</small></div>
-      <div class="c-mint"><i aria-hidden="true">✓</i>הוראת הקבע יורדת<small>המנגנון עובד לבד</small></div>
+    <span class="eyebrow">השיטה של אמא משקיעה</span>
+    <h2>לוקחות את עולם ההשקעות<br>ומפרקות אותו לפעולות קטנות</h2>
+    <p class="lead">אז בניתי את הדרך שהייתי רוצה שמישהי תבנה לי. ארבעה שלבים, וכל פעם פעולה אחת.</p>
+    <ol class="n-stages">
+      <li><img src="../assets/step-stage-map.webp" alt="" loading="lazy"><span class="n-st-k">ממפות</span><h3>איפה הכסף שלי?</h3><p>רואות את כל התמונה במקום אחד: כמה יש לך, כמה נשאר בסוף החודש, וכסף שמגיע לך ולא ביקשת. החזרי מס, מענקים, קופות ממקומות עבודה ישנים.</p></li>
+      <li><img src="../assets/step-stage-protect.webp" alt="" loading="lazy"><span class="n-st-k">מגינות</span><h3>מה מגן עליי?</h3><p>קודם הגב: כמה להשאיר בעו״ש, וכרית ביטחון במקום הנכון, שנותנת שקט לפני שנוגעים בהשקעות.</p></li>
+      <li><img src="../assets/step-stage-split.webp" alt="" loading="lazy"><span class="n-st-k">מחלקות</span><h3>ארבעת הכדים</h3><p>כל שקל מקבל בית: העו״ש, כרית הביטחון, המטרות הקרובות והטווח הרחוק.</p></li>
+      <li><img src="../assets/step-stage-activate.webp" alt="" loading="lazy"><span class="n-st-k">מפעילות</span><h3>הכסף מתחיל לעבוד</h3><p>פותחות תיק, מקבלות הרכב תיק אישי, ומגדירות הוראת קבע אחת שעובדת מעצמה.</p></li>
+    </ol>
+    <div class="n-jars">
+      <span class="eyebrow">הלב של השיטה</span>
+      <h3>ארבעת הכדים: לכל שקל שלך יש בית</h3>
+      <p>"עדי, במה להשקיע?" זאת השאלה שאני מקבלת הכי הרבה. אבל כשמתחילות מהסוף, בונות מגדל על קרקע לא יציבה. ואז מגיע הבלת״ם: הרכב מתקלקל, יש קייטנה, חופשת לידה ארוכה. מי שלא בנתה חכם נכנסת ללחץ ומוכרת בהפסד, או שומרת הכל קרוב לכיס ומפסידה לאינפלציה.</p>
+      <ul class="n-4">
+        <li><i aria-hidden="true">🏦</i><b>1. העו״ש</b>הכסף של החודש. הלחם והחלב. נכנס כל חודש, יוצא כל חודש.</li>
+        <li><i aria-hidden="true">🛟</i><b>2. כרית הביטחון</b>הכסף לבלת״ם. יושב ומחכה כמו חייל: "רק תגידי מתי, ואני בא."</li>
+        <li><i aria-hidden="true">🎯</i><b>3. המטרות הקרובות</b>חופשה, שיפוץ, רכב, דירה. כסף שתצטרכי בקרוב, שמרוויח בינתיים ומוכן לך בשלוף.</li>
+        <li><i aria-hidden="true">🌱</i><b>4. הטווח הרחוק</b>כסף שאת לא בונה עליו בקרוב, גם סכומים קטנים. משם צומח ההון. וזה הכי כיף.</li>
+      </ul>
+      <p>ועכשיו למגדל יש על מה לעמוד. הרכב התקלקל? יש כרית. הגיעה החופשה? יש לה כד. ואת לא מוכרת כלום בלחץ.</p>
+      <p class="n-turn">מהיום השאלה שלך משתנה. לא "במה להשקיע?" אלא "לאיזה כד הכסף הזה שייך?"</p>
     </div>
-    <p class="first">יצרתי את התכנית הראשונה בישראל שעוזרת לנשים למצוא <b>כספים אבודים של בין <span dir="ltr">200-1,000</span> שקל בחודש</b> ולגלגל את הכסף הזה להון משפחתי של מיליונים…</p>
-    <div class="proof"><span class="proof-lbl">מהשטח</span><div class="proof-items">
-      <div class="vid"><div class="frame" data-vid="1167389559"><img src="../assets/v-aluma.webp" alt="" width="540" height="960" loading="lazy"><button class="play" type="button" aria-label="לצפייה בעדות של אלומה"><span><svg viewBox="0 0 24 24" fill="#191A2E" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button></div><blockquote>"מצאתי מעל 200 אלף ₪ שלא ידעתי שיש לי."<b>אלומה וייס</b></blockquote></div>
-    </div></div>
-    <div class="cta-row"><a class="btn go" data-cta="introp" href="#join">אני רוצה להצטרף לליווי</a></div>
+    <div class="n-aluma">
+      <figure class="n-vid"><video controls playsinline preload="none" poster="assets/v-aluma.webp"><source src="video/aluma.mp4" type="video/mp4"></video><figcaption><b>אלומה וייס</b> · בשלב ״ממפות״<span>"מצאתי מעל 200 אלף ₪ שלא ידעתי שיש לי."</span></figcaption></figure>
+      <div class="n-aluma-wa">
+        <figure class="n-wa"><img src="assets/aluma-1.webp" alt="הודעה: בעלי מצא 78,000 ש״ח באתר הר הכסף" loading="lazy"></figure>
+        <figure class="n-wa"><img src="assets/aluma-3.webp" alt="הודעה: 167,000 ש״ח בקופת גמל במסלול סיכון נמוך" loading="lazy"></figure>
+        <figure class="n-wa"><img src="assets/g03-taxback.webp" alt="הודעה: קיבלנו 17,205 ש״ח החזר מס" loading="lazy"></figure>
+      </div>
+    </div>
+    <div class="found" style="margin-top:22px"><span>בממוצע כל משתתפת מוצאת</span><b>כ-20,000 ₪</b><small>שהיא אפילו לא חשבה שיש לה</small></div>
+    <div class="cta-row"><a class="btn go" data-cta="method" href="#join">אני רוצה להצטרף לליווי</a></div>
   </div>
 </section>
-
-<!-- ========== ככה זה נראה מבפנים ========== -->
-<section class="road band-cream" id="road">
+<!-- ========== איך נראה הליווי ========== -->
+<section class="road band-white" id="road">
   <div class="wrap">
-    <span class="eyebrow">ככה זה נראה מבפנים</span>
-    <h2>מה נפתח לך<br>ביום שאת מצטרפת</h2>
-    <p class="lead">מיד אחרי התשלום מגיעה למייל הכניסה לאזור האישי. שם מחכה לך ההקדמה, ומשם נפתח שבוע חדש בכל שבוע.</p>
-    <div class="pa">
-      <div class="inc-vis pa-vis"><div class="phones">
-      <figure>
-        <div class="phone"><div class="scr"><img src="assets/inside-home.webp" alt="מסך הבית באזור האישי: לאסוף את המספרים שלך, כפתור אני מתחילה, והשלבים ממפות, מגינות, מחלקות, מפעילות" width="500" height="1000" loading="lazy"></div></div>
-        <figcaption>המסך שלך: הצעד הבא, אחד</figcaption>
-      </figure>
-      <figure>
-        <div class="phone"><div class="scr"><img src="assets/inside-week.webp" alt="רשימת השיעורים של שבוע 1, עם המדריך הכתוב של השבוע" width="500" height="1000" loading="lazy"></div></div>
-        <figcaption>השיעורים של השבוע, 2 עד 6 דקות</figcaption>
-      </figure>
-      <figure>
-        <div class="phone"><div class="scr"><img src="assets/inside-lesson.webp" alt="נגן השיעור: פתיחת שבוע 1, עם כפתורי מהירות" width="500" height="1000" loading="lazy"></div></div>
-        <figcaption>שיעור קצר, במהירות שנוחה לך</figcaption>
-      </figure>
-      <figure>
-        <div class="phone"><div class="scr"><img src="assets/inside-task.webp" alt="משימה אחרי שיעור: אוטם הנזילות, מוצאות כסף שנוזל בכל חודש" width="500" height="1000" loading="lazy"></div></div>
-        <figcaption>ואחרי השיעור עושות: אוטמות נזילות</figcaption>
-      </figure>
-      </div><p class="phones-hint">‹ החליקי לעוד מסכים</p></div>
-      <p class="micro" style="text-align:center;margin-top:8px">צילומי מסך אמיתיים מהליווי, עם משתתפת לדוגמה.</p>
-      <p class="pa-line">שיעור קצר. פעולה אחת. וזהו להיום.</p>
-      <p class="pa-sub">שיעורים של 5 עד 10 דקות, מתי שנוח לך. שיעור כזה נכנס בין ההשכבה לכלים בכיור. נתקעת? יש עוזרת אישית בצ'אט, וקבוצת ווטסאפ מנוהלת.</p>
-    </div>
-    <div class="found" style="margin-top:26px"><span>מצאנו לאלומה</span><b>216,000 ₪!</b><small>בממוצע כל משתתפת מוצאת כ-20,000 ₪ שהיא אפילו לא חשבה שיש לה</small></div>
+    <span class="eyebrow">איך נראה הליווי</span>
+    <h2>חודשיים.<br>מבלגן בראש לכסף שעובד.</h2>
+    <ol class="n-map">
+      <li><i aria-hidden="true">👋</i><div><span>מיד אחרי ההצטרפות</span><h3>הקדמה</h3><p>השיטה, ומה קורה בחודשיים הקרובים. נפתחת מיד אחרי התשלום.</p></div></li>
+      <li><i aria-hidden="true">🧭</i><div><span>חודש 1 · תכנון</span><h3>בונות את התוכנית שלך</h3><p>שבוע 1: איפה אני עומדת? · שבוע 2: מה מגן עליי? · שבוע 3: לאן אני רוצה להגיע? · שבוע 4: איפה הכסף שלי יעבוד? <em>יוצאת עם טיוטת תוכנית.</em></p></div></li>
+      <li><i aria-hidden="true">🤝</i><div><span>באמצע הדרך</span><h3>פגישה אישית עם מתכננת פיננסית</h3><p>אחת על אחת, על המספרים שלך. נכנסת עם טיוטה, יוצאת עם תוכנית בדף אחד: כמה לכל מטרה בכל חודש, ואיזה מוצר מתאים לכל מטרה.</p></div></li>
+      <li><i aria-hidden="true">🚀</i><div><span>חודש 2 · ביצוע</span><h3>עושות את זה בפועל</h3><p>פגישה עם סוכן פנסיוני שעושה סדר בכל התיק הפנסיוני · פתיחת תיק השקעות, מסך אחרי מסך · הרכב תיק אישי מהמערכת של יפתח וגנר, יועץ השקעות מוסמך, והוראת קבע חודשית. <em>יוצאת עם כסף שמושקע כל חודש.</em></p></div></li>
+      <li><i aria-hidden="true">🏁</i><div><span>והלאה</span><h3>הכסף שלך עובד, כל חודש, לבד</h3><p>3 חודשים בקבוצת הווטסאפ, לייב שאלות ותשובות פעם בחודש, ושנה של גישה לכל התכנים.</p></div></li>
+    </ol>
+    <div class="time-note"><b>וכמה זמן זה דורש ממך?</b><p>שיעורים של 5 עד 10 דקות, ופעולה אחת אחרי כל שיעור, מתי שנוח לך. שיעור כזה נכנס בין ההשכבה לכלים בכיור. אין מפגש בשעה קבועה בכל שבוע.</p></div>
+    <h3 class="n-sub">ככה זה נראה בטלפון שלך</h3>
+    <div class="pa"><div class="inc-vis pa-vis"><div class="phones">
+        <figure><div class="phone"><div class="scr"><img src="assets/inside-home.webp" alt="המסך שלך: הצעד הבא, אחד" width="500" height="1000" loading="lazy"></div></div><figcaption>המסך שלך: הצעד הבא, אחד</figcaption></figure>
+        <figure><div class="phone"><div class="scr"><img src="assets/inside-week.webp" alt="השיעורים של השבוע" width="500" height="1000" loading="lazy"></div></div><figcaption>השיעורים של השבוע</figcaption></figure>
+        <figure><div class="phone"><div class="scr"><img src="assets/inside-lesson.webp" alt="שיעור קצר, במהירות שנוחה לך" width="500" height="1000" loading="lazy"></div></div><figcaption>שיעור קצר, במהירות שנוחה לך</figcaption></figure>
+        <figure><div class="phone"><div class="scr"><img src="assets/inside-task.webp" alt="ואחרי השיעור עושות" width="500" height="1000" loading="lazy"></div></div><figcaption>ואחרי השיעור עושות</figcaption></figure>
+        <figure><div class="phone"><div class="scr"><img src="../assets/jdreams.webp" alt="החלומות שלך, עם סכום ותאריך" width="500" height="1000" loading="lazy"></div></div><figcaption>החלומות שלך, עם סכום ותאריך</figcaption></figure>
+    </div><p class="phones-hint">‹ החליקי לעוד מסכים</p></div>
+    <p class="micro" style="text-align:center;margin-top:6px">צילומי מסך אמיתיים מהליווי, עם משתתפת לדוגמה. ובכל מסך יש עוזרת אישית בצ'אט.</p></div>
     <div class="cta-row"><a class="btn go" data-cta="road" href="#join">אני רוצה להצטרף לליווי</a></div>
   </div>
 </section>
-
-<!-- ========== עדויות ========== -->
+<!-- ========== העדויות ========== -->
 <section class="testi band-sky" id="testimonials">
   <div class="wrap">
     <span class="eyebrow">מהשטח</span>
-    <h2>תשמעי אותן רגע. הן היו בדיוק במקום שלך.</h2>
-
-    <div class="vids">
-      <div class="vid">
-        <div class="frame" data-vid="1116565140"><img src="../assets/v-liron.webp" alt="" width="540" height="960" loading="lazy"><button class="play" type="button" aria-label="לצפייה בעדות של לירון"><span><svg viewBox="0 0 24 24" fill="#191A2E" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button></div>
-        <blockquote>"בעלי ואני היום מחליטים על השקעות ביחד, ופעם הייתי עוצרת אותו רק כי פחדתי."<b>לירון בצלאל</b></blockquote>
-      </div>
-      <div class="vid">
-        <div class="frame" data-vid="1116564122"><img src="../assets/v-noa.webp" alt="" width="540" height="960" loading="lazy"><button class="play" type="button" aria-label="לצפייה בעדות של נועה"><span><svg viewBox="0 0 24 24" fill="#191A2E" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button></div>
-        <blockquote>"קניתי עוד דירה להשקעה שלא חשבתי בחיים שבכלל רלוונטית אליי."<b>נועה דולגין</b></blockquote>
-      </div>
-      <div class="vid">
-        <div class="frame" data-vid="1167389384"><img src="../assets/v-shoshi.webp" alt="" width="540" height="960" loading="lazy"><button class="play" type="button" aria-label="לצפייה בעדות של שושי"><span><svg viewBox="0 0 24 24" fill="#191A2E" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button></div>
-        <blockquote>"הגדלתי הכנסות פי 2, קניתי דירה נוספת, והגשמתי חלומות."<b>שושי</b></blockquote>
-      </div>
-      <div class="vid">
-        <div class="frame" data-vid="1115441958"><img src="../assets/v-liat.webp" alt="" width="540" height="960" loading="lazy"><button class="play" type="button" aria-label="לצפייה בעדות של ליאת"><span><svg viewBox="0 0 24 24" fill="#191A2E" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button></div>
-        <blockquote>"פתח אותי ואת בעלי לעולם ההשקעות ושינה לנו את החיים."<b>ליאת לנג</b></blockquote>
-      </div>
-      <div class="vid">
-        <div class="frame" data-vid="1115442335"><img src="../assets/v-hadar.webp" alt="" width="540" height="960" loading="lazy"><button class="play" type="button" aria-label="לצפייה בעדות של הדר"><span><svg viewBox="0 0 24 24" fill="#191A2E" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button></div>
-        <blockquote>"בעלי ואני מדברים על כסף ומחליטים החלטות יחד."<b>הדר גלזר</b></blockquote>
-      </div>
-      <div class="vid">
-        <div class="frame" data-vid="1115442139"><img src="../assets/v-rotem.webp" alt="" width="540" height="960" loading="lazy"><button class="play" type="button" aria-label="לצפייה בעדות של רותם"><span><svg viewBox="0 0 24 24" fill="#191A2E" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button></div>
-        <blockquote>"הפקדתי גם לקרן השתלמות, גם לקופת גמל, וגם קנינו דירה להשקעה תוך כדי התכנית."<b>רותם</b></blockquote>
-      </div>
+    <h2>תשמעי אותן. הן היו בדיוק במקום שלך.</h2>
+    <p class="lead">13 נשים בווידאו (שירה ואלומה כבר פגשת למעלה), ועוד 33 הודעות שקיבלתי בווטסאפ.</p>
+    <div class="n-row n-vids">
+      <figure class="n-vid"><video controls playsinline preload="none" poster="video/adva.jpg"><source src="video/adva.mp4" type="video/mp4"></video><figcaption><b>אדוה ובעלה</b><span>"גילינו שאנחנו בתזרים החודשי בפלוס רציני."</span></figcaption></figure>
+      <figure class="n-vid"><video controls playsinline preload="none" poster="assets/v-noa.webp"><source src="video/noa.mp4" type="video/mp4"></video><figcaption><b>נועה דולגין</b><span>"קניתי עוד דירה להשקעה שלא חשבתי בחיים שבכלל רלוונטית אליי."</span></figcaption></figure>
+      <figure class="n-vid"><video controls playsinline preload="none" poster="assets/v-liat.webp"><source src="video/liat.mp4" type="video/mp4"></video><figcaption><b>ליאת לנג</b><span>"פתח אותי ואת בעלי לעולם ההשקעות ושינה לנו את החיים."</span></figcaption></figure>
+      <figure class="n-vid"><video controls playsinline preload="none" poster="assets/v-liron.webp"><source src="video/liron.mp4" type="video/mp4"></video><figcaption><b>לירון בצלאל</b><span>"בעלי ואני היום מחליטים על השקעות ביחד, ופעם הייתי עוצרת אותו רק כי פחדתי."</span></figcaption></figure>
+      <figure class="n-vid"><video controls playsinline preload="none" poster="assets/v-rotem.webp"><source src="video/rotem.mp4" type="video/mp4"></video><figcaption><b>רותם</b><span>"הפקדתי גם לקרן השתלמות, גם לקופת גמל, וגם קנינו דירה להשקעה תוך כדי התכנית."</span></figcaption></figure>
+      <figure class="n-vid"><video controls playsinline preload="none" poster="video/roni.jpg"><source src="video/roni.mp4" type="video/mp4"></video><figcaption><b>רוני אמסלם</b><span>"מתחילת הקורס הכפלתי את החיסכון שלי פי שתיים, ואני ובן זוגי חוסכים כל חודש לדירה."</span></figcaption></figure>
+      <figure class="n-vid"><video controls playsinline preload="none" poster="assets/v-shoshi.webp"><source src="video/shoshi.mp4" type="video/mp4"></video><figcaption><b>שושי</b><span>"הגדלתי הכנסות פי 2, קניתי דירה נוספת, והגשמתי חלומות."</span></figcaption></figure>
+      <figure class="n-vid"><video controls playsinline preload="none" poster="assets/v-hadar.webp"><source src="video/hadar.mp4" type="video/mp4"></video><figcaption><b>הדר גלזר</b><span>"בעלי ואני מדברים על כסף ומחליטים החלטות יחד."</span></figcaption></figure>
+      <figure class="n-vid"><video controls playsinline preload="none" poster="video/shira-yarhi.jpg"><source src="video/shira-yarhi.mp4" type="video/mp4"></video><figcaption><b>שירה ירחי</b><span>"התלבטתי אם שווה לי להוציא כסף גם על הליווי… ובליווי התחלתי להשקיע, הוראת קבע קבועה שתרד לי כל חודש."</span></figcaption></figure>
+      <figure class="n-vid"><video controls playsinline preload="none" poster="assets/v-racheli.webp"><source src="video/racheli.mp4" type="video/mp4"></video><figcaption><b>רחלי</b><span>"לא מאמינה שלא ידעתי את הדברים האלה לפני. כמה למדתי, אפילו רק בשיעור אחד."</span></figcaption></figure>
+      <figure class="n-vid"><video controls playsinline preload="none" poster="video/bar.jpg"><source src="video/bar.mp4" type="video/mp4"></video><figcaption><b>בר ישראלי</b><span>"אני עכשיו יודעת שאני יכולה לנהל את העתיד הכלכלי שלי, וזה לא מפחיד כמו שזה נשמע."</span></figcaption></figure>
     </div>
-
+    <p class="phones-hint">‹ החליקי לעוד עדויות</p>
     <h3 class="wall-title">ומה שהן כותבות לי בווטסאפ</h3>
-    <div class="wall">
-      <figure class="wa"><img src="../assets/wa-t-shira-hero.webp?v=u1" alt="הודעה משירה: אמאלה עדי קנינו דירה להשקעה. איפה הייתי לפני שנה בלי שום הבנה, זו מתנה ענקית לעתיד שלנו" width="900" height="493" loading="lazy"><figcaption>קנו דירה להשקעה. "איפה הייתי לפני שנה."</figcaption></figure>
+    <div class="n-row n-was">
+      <figure class="n-wa"><img src="assets/g07-apartment.webp" alt="הודעה של שירה: קנינו דירה להשקעה" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/g10-signed.webp" alt="הודעה: חתמנו על דירה להשקעה" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/g09-thailand.webp" alt="הודעה: דירה ותאילנד" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/new-wa/wa-new-01.webp" alt="הודעה: הפקדנו לתינוק בהוראת קבע לקופת גמל" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/g02-minus.webp" alt="הודעה: יצאתי מהמינוס" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/new-wa/wa-new-15.webp" alt="הודעה: זכאית למענק של 20 אלף שקל" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/new-wa/wa-new-03.webp" alt="הודעה: סדר בכל הביטוחים, קרן פנסיה וקופת גמל" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/g04-openacc.webp" alt="הודעה: פתחתי קרן השתלמות, פנסיה וקופת גמל להשקעה" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/g01-tik.webp" alt="הודעה: קיבלתי אומץ ופתחנו תיק" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/wa-t-tama.webp" alt="הודעה של תמה על קרן חירום" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/year-msg.webp" alt="הודעה של שושי: סיכום שנה" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/new-wa/wa-orly.webp" alt="הודעה של אורלי: הבסיס הערכי של כסף שמח סידר לי את הראש" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/new-wa/wa-new-09.webp" alt="הודעה של ליאת: כל הלחץ נובע מחוסר ידע" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/new-wa/wa-new-05.webp" alt="הודעה: תחושת שליטה וביטחון" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/new-wa/wa-new-04.webp" alt="הודעה: סוף סוף יודעת כמה יש בעובר ושב" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/g08-kids.webp" alt="הודעה: הילד שאל מה זו ריבית" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/g11-haim.webp" alt="הודעה: השתנו לנו החיים" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/g13-couple.webp" alt="הודעה: ההשקעה הכי טובה שעשינו" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/new-wa/wa-new-02.webp" alt="הודעה: דברים שכבר עשיתי בזכותך" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/new-wa/wa-new-06.webp" alt="הודעה של זוג: דרך חדשה עם הכסף שלנו" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/wa-t-meital.webp" alt="הודעה: הכל כל כך ברור" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/new-wa/wa-new-08.webp" alt="הודעה: מרגישה יותר חכמה ויעילה" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/new-wa/wa-new-10.webp" alt="הודעה: אחרי שתי פגישות מבינה דברים שהיו זרים ומפחידים" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/g12-aware.webp" alt="הודעה: שיניתי את התודעה" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/new-wa/wa-new-07.webp" alt="הודעה: להקשיב בלי החרדה" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/wa-t-liat.webp" alt="הודעה של ליאת: שיניתי את התודעה שלי לגמרי" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/wa-t-tama2.webp" alt="הודעה של תמה: משנה חיים" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/wa-t-group.webp" alt="הודעה: קבוצת בנות איכותית" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/new-wa/wa-new-12.webp" alt="הודעה: מתחילה לאהוב את זה" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/new-wa/wa-new-13.webp" alt="הודעה: עושה סדר, וכיף לדעת מה עשינו נכון" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/wa-t-hila.webp" alt="הודעה: בנוי בצורה גאונית" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/g06-180.webp" alt="הודעה: שינוי של 180 מעלות" loading="lazy"></figure>
+      <figure class="n-wa"><img src="assets/g14-gift.webp" alt="הודעה: שווה כל שקל" loading="lazy"></figure>
     </div>
+    <p class="phones-hint">‹ החליקי לעוד הודעות</p>
     <div class="cta-row"><a class="btn go" data-cta="testi" href="#join">אני רוצה להצטרף לליווי</a></div>
   </div>
 </section>
-
 <!-- ========== מה יש בפנים ========== -->
 <section class="included band-cream" id="included">
   <div class="wrap">
@@ -1128,6 +1222,18 @@ html.a11y-contrast .voucher{background:#b0125f}
 
 
 
+<!-- ========== תדמייני ========== -->
+<section class="n-imagine">
+  <div class="wrap n-narrow">
+    <span class="eyebrow">עוד חודשיים</span>
+    <h2>תדמייני רגע</h2>
+    <p>יום רגיל. בוקר. הטלפון מצפצף. הודעה מהבנק:<br><b>הוראת הקבע ירדה להשקעה.</b></p>
+    <p>את מחייכת לעצמך, כי את יודעת בדיוק לאן היא הלכה. לכל שקל יש תפקיד.</p>
+    <p>בערב, שיחה רגועה עם בן הזוג. בלי מתח. בלי ויכוחים.</p>
+    <p>הבת שלך שואלת: "מה זו ריבית?" ואת יודעת בדיוק מה לענות.</p>
+    <p class="n-big">את הגיבורת על של המשפחה.</p>
+  </div>
+</section>
 <!-- ========== למי זה מתאים ========== -->
 <section class="fitsec band-white">
   <div class="wrap">
@@ -1137,9 +1243,9 @@ html.a11y-contrast .voucher{background:#b0125f}
       <div class="fit">
         <h3>הליווי הזה נבנה בדיוק בשבילך אם:</h3>
         <ul class="checks">
-          <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>את רוצה לבנות עתיד כלכלי חכם למשפחה שלך.</span></li>
-          <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>את מבינה שהגיע הזמן להפסיק לדחות ולהתחיל לעשות סדר.</span></li>
-          <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>את רוצה לדעת בדיוק מה יש לך, מה נכון לך, ומה הצעד הבא.</span></li>
+          <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>יש לך כסף שיושב, ואת לא יודעת מה לעשות איתו.</span></li>
+          <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>את חוסכת לילדים, ורוצה לדעת שזה באמת הדבר הנכון.</span></li>
+          <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>אתם מרוויחים יפה, ובסוף החודש לא נשאר.</span></li>
           <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>את לא מחפשת סתם עוד ידע. את מחפשת דרך ברורה ליישם.</span></li>
           <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>אין לך ערב קבוע פנוי בשבוע, אבל יש לך כמה דקות פה ושם.</span></li>
           <li><span class="ck"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke="#191A2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>או שדווקא הכל אצלך עומד להשתנות, לימודים או עבודה חדשה, ואת רוצה להיכנס לתקופה הזו עם מסגרת מוכנה.</span></li>
@@ -1249,6 +1355,18 @@ html.a11y-contrast .voucher{background:#b0125f}
   </div>
 </section>
 
+<!-- ========== מילה אישית ========== -->
+<section class="n-letter band-cream">
+  <div class="wrap n-narrow">
+    <span class="eyebrow">מילה אישית</span>
+    <h2>למה בניתי את זה?</h2>
+    <p>כי הייתי שם. בהיריון, בסגר, בלי הכנסה, בטוחה שכולן יודעות משהו שאני לא.</p>
+    <p>ומאז ראיתי יותר מדי נשים חכמות ומוכשרות מסיימות עוד קורס, מבינות הכל, ונשארות באותו מקום.</p>
+    <p>אז את הליווי הזה בניתי סביב רגע אחד: הרגע שבו את אומרת "אני אמא משקיעה." לא כי למדת את זה. כי <b>עשית</b> את זה.</p>
+    <p>אישה שהכסף שלה עובד היא אישה רגועה יותר. אמא בטוחה יותר. וזה מגיע לך. לא בעוד עשור. עכשיו.</p>
+    <p class="n-sign">עדי 🩷</p>
+  </div>
+</section>
 <!-- ========== סגירה ========== -->
 <section class="close">
   <div class="wrap">
@@ -1262,6 +1380,7 @@ html.a11y-contrast .voucher{background:#b0125f}
     </div></div>
   </div>
 </section>
+
 
 </main>
 
