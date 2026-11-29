@@ -910,6 +910,31 @@ html.a11y-contrast .voucher{background:#b0125f}
 @media(min-width:820px){.fitsec#clear .fit-grid{grid-template-columns:1fr 1fr}}
 .six{grid-template-columns:1fr 1fr}
 @media(min-width:820px){.six{grid-template-columns:repeat(5,1fr)}}
+
+.vframe{position:relative;width:min(300px,78%);margin:30px auto 0;aspect-ratio:9/16;border-radius:24px;overflow:hidden;background:#191A2E;box-shadow:0 26px 50px -30px rgba(25,26,46,.6)}
+.vframe img{width:100%;height:100%;object-fit:cover;opacity:.55}
+.vframe .ov{position:absolute;inset:0;display:grid;place-content:center;gap:10px;color:#fff;text-align:center;padding:20px}
+.vframe .pb{width:68px;height:68px;border-radius:50%;background:var(--pink);margin:0 auto;display:grid;place-items:center;box-shadow:0 0 0 10px rgba(224,64,143,.25)}
+.vframe .pb::after{content:"";border-style:solid;border-width:12px 0 12px 19px;border-color:transparent transparent transparent #fff;margin-left:5px}
+.vframe b{font-size:18px}
+.vframe small{font-size:13px;opacity:.85}
+.vframe.real{width:min(680px,100%);aspect-ratio:16/9;border-radius:20px;background:#000;box-shadow:0 34px 70px -40px rgba(25,26,46,.45)}
+.vframe.real video,.vframe.real iframe{width:100%;height:100%;display:block;object-fit:cover;border:0}
+.vplayer video{background:#000 center/cover}
+.vplayer .vstart{position:absolute;inset:0;width:100%;height:100%;border:0;margin:0;padding:0 6% 4.5% 0;background:transparent;cursor:pointer;display:flex;align-items:flex-end;justify-content:flex-start;gap:10px;-webkit-tap-highlight-color:transparent}
+.vplayer .vpb{width:clamp(48px,9vw,72px);height:clamp(48px,9vw,72px);border-radius:50%;background:var(--pink);display:grid;place-items:center;box-shadow:0 0 0 8px rgba(224,64,143,.25),0 10px 24px -8px rgba(25,26,46,.5);transition:transform .15s;flex:none}
+.vplayer .vpb::after{content:"";border-style:solid;border-width:11px 0 11px 18px;border-color:transparent transparent transparent #fff;margin-left:5px}
+.vplayer .vlbl{background:rgba(25,26,46,.82);color:#fff;font-weight:800;font-size:clamp(13px,2.4vw,16px);padding:7px 14px;border-radius:999px;line-height:1.3}
+.vplayer .vstart:hover .vpb,.vplayer .vstart:focus-visible .vpb{transform:scale(1.08)}
+.vplayer .vstart:focus-visible{outline:3px solid var(--pink);outline-offset:-3px;border-radius:20px}
+.vplayer.on .vstart{display:none}
+.vspeed{position:absolute;top:10px;left:10px;z-index:3;display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(25,26,46,.72);direction:ltr}
+.vspeed button{font:inherit;font-weight:800;font-size:13px;border:0;background:transparent;color:#fff;border-radius:999px;padding:0 10px;min-width:40px;min-height:32px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.vspeed button[aria-pressed="true"]{background:var(--pink)}
+.vspeed button:focus-visible{outline:2px solid #fff;outline-offset:1px}
+(function(){var w=document.getElementById('heroVideo');if(!w)return;var v=w.querySelector('video'),b=w.querySelector('.vstart');if(!v||!b)return;
+    var local=/claude\.ai$/.test(location.hostname)||location.protocol==='file:',sent={}
+.hero-vid{margin:22px auto 0}
 </style>
 </head>
 <body>
@@ -925,9 +950,7 @@ html.a11y-contrast .voucher{background:#b0125f}
 <section class="hero band-cream" id="top">
   <div class="wrap">
     <h1 data-ret="הידע כבר אצלך.<br><span class=&quot;accent&quot;>מה שחסר זה סדר</span><br>על המספרים שלך">איך כל אמא בישראל יכולה להפוך כמה מאות שקלים אבודים בחודש<br><span class="accent">להון של מיליונים</span><br>ולסדר את העתיד של הילדים והמשפחה שלה</h1>
-    <figure class="mockup">
-      <img src="../assets/mockup-livui.webp?v=2" alt="הליווי של אמא משקיעה: שיעור על הכדים במחשב, האזור האישי בטלפון, ועדי סומך" width="1600" height="1065" fetchpriority="high">
-    </figure>
+    <div class="vframe real vplayer hero-vid" id="heroVideo"><video playsinline preload="none" poster="video/poster.jpg" controlslist="nodownload noremoteplayback" disablepictureinpicture disableremoteplayback oncontextmenu="return false"><source src="video/adi-livui-v2.mp4" type="video/mp4"></video><button class="vstart" type="button" aria-label="להפעלת הסרטון של עדי, 3.5 דקות"><span class="vpb" aria-hidden="true"></span><span class="vlbl">לצפייה בסרטון</span></button><div class="vspeed" id="vSpeed" role="group" aria-label="מהירות הסרטון"><button type="button" data-r="1" aria-pressed="true" aria-label="מהירות רגילה">1×</button><button type="button" data-r="1.5" aria-pressed="false">1.5×</button><button type="button" data-r="2" aria-pressed="false">2×</button></div></div>
     <p class="brandline hero-brand">״אמא משקיעה״</p>
     <p class="sub" data-ret="שיחה אישית אחת עם הצוות של אמא משקיעה: עוברות על מה שיש לך היום, מה המטרות, ומה הצעד הנכון הבא לך. בלי עלות ובלי התחייבות.">תכנית של חודשיים שעוזרת לנשים להתחיל להשקיע בשוק ההון בדרך הכי בטוחה שיש (כיום ב-2026) בלי לסכן חסכונות ובצורה אוטומטית שדורשת כמעט 0 התעסקות</p>
     <div class="cta-row"><a class="btn go" data-cta="hero" href="#join" data-ret="אני רוצה שיחת ייעוץ בלי עלות">אני רוצה לשריין מקום למחזור הקרוב</a></div>
@@ -1963,6 +1986,27 @@ html.a11y-contrast .voucher{background:#b0125f}
   });
 
 
+})();
+</script>
+<script>
+(function(){
+  (function(){var w=document.getElementById('heroVideo');if(!w)return;var v=w.querySelector('video'),b=w.querySelector('.vstart');if(!v||!b)return;
+    var local=/claude\.ai$/.test(location.hostname)||location.protocol==='file:',sent={};
+    function hit(ev){if(local||sent[ev])return;sent[ev]=1;try{var k='mi_hit_livui-premium-'+ev;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');}catch(e){}
+      try{var p=new URLSearchParams(window.miAttrib?window.miAttrib():{});p.set('page','livui-premium-'+ev);var body=p.toString(),T='https://academy.mominvest.co.il/guide-hit';
+        if(!navigator.sendBeacon||!navigator.sendBeacon(T,new Blob([body],{type:'application/x-www-form-urlencoded'})))fetch(T,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body,keepalive:true}).catch(function(){});}catch(e){}}
+    b.addEventListener('click',function(){w.classList.add('on');v.controls=true;v.preload='auto';hit('play');var pr=v.play();if(pr&&pr.catch)pr.catch(function(){});});
+    v.addEventListener('play',function(){if(!w.classList.contains('on')){w.classList.add('on');v.controls=true;}});
+    v.addEventListener('timeupdate',function(){if(!v.duration)return;var pc=v.currentTime/v.duration*100;[10,25,50,75,90].forEach(function(x){if(pc>=x)hit('p'+x);});});
+    v.addEventListener('ended',function(){hit('p100');});
+    /* כפתורי מהירות: בחירה לפני הפעלה גם מפעילה את הסרטון; הדפדפן לפעמים מאפס מהירות בטעינה, אז מחילים שוב */
+    var rate=1,sb=document.querySelectorAll('#vSpeed button');
+    function applyRate(){try{v.defaultPlaybackRate=rate;v.playbackRate=rate;}catch(e){}}
+    Array.prototype.forEach.call(sb,function(x){x.addEventListener('click',function(){rate=parseFloat(x.getAttribute('data-r'))||1;
+      Array.prototype.forEach.call(sb,function(y){y.setAttribute('aria-pressed',y===x?'true':'false');});applyRate();if(rate!==1)hit('x'+rate);
+      if(!w.classList.contains('on'))b.click();});});
+    v.addEventListener('loadedmetadata',applyRate);v.addEventListener('play',applyRate);
+  })();
 })();
 </script>
 </body>
