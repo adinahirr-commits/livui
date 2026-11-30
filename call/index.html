@@ -1840,7 +1840,7 @@ window.PAID=!window.RET&&/[?&]utm_medium=paid(&|$)/.test(location.search);if(win
       only(cal);
       cal.querySelector('.calName').textContent=o.first||'';
       var intl='+972'+(o.phone||'').replace(/^0/,'');
-      var qp={name:o.name,email:o.email,a1:intl,hide_gdpr_banner:'1',utm_source:'livui-call',utm_medium:(utm.utm_source||'site'),utm_content:o.fid||''};
+      var qp={name:o.name,email:o.email,a1:intl,hide_gdpr_banner:'1',hide_event_type_details:'1',utm_source:'livui-call',utm_medium:(utm.utm_source||'site'),utm_content:o.fid||''};
       var url=CAL+'?'+Object.keys(qp).map(function(k){ return k+'='+encodeURIComponent(qp[k]||''); }).join('&');
       function mount(){ var w=document.getElementById('calWidget'); w.innerHTML='';
         if(window.Calendly&&Calendly.initInlineWidget){ Calendly.initInlineWidget({url:url,parentElement:w}); }
