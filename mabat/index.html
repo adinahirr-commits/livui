@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>הליווי של אמא משקיעה במבט אחד</title>
+<meta name="description" content="חודש תכנון, פגישה אישית, חודש ביצוע.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="הליווי של אמא משקיעה במבט אחד">
+<meta property="og:description" content="חודש תכנון, פגישה אישית, חודש ביצוע.">
+<meta property="og:url" content="https://livui.mominvest.co.il/mabat/">
+<meta property="og:image" content="https://livui.mominvest.co.il/mabat/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="icon" href="../assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--canvas:#FBFAF7;--ink:#191A2E;--soft:#54556A;--pink:#EF55A5;--cta:#D2307F;--pt:#B92A74;--t-pink:#FDE8F2;--t-sky:#E3F2FA;--t-vista:#E9ECFF;--t-lime:#F2F5CF;--line:#E6E1D8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--canvas);color:var(--ink);font:400 17px/1.5 Heebo,"Segoe UI",Arial,sans-serif;text-align:center;padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.15;font-weight:900;letter-spacing:-.02em;text-wrap:balance}
+.w{max-width:600px;margin:0 auto;padding-inline:18px}
+section{padding-block:38px}
+h2{font-size:1.75rem;margin-bottom:22px}
+.btn{display:inline-block;background:var(--cta);color:#fff;text-decoration:none;font-weight:800;font-size:1.15rem;padding:15px 34px;border-radius:999px}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+/* פתיחה */
+.hero{padding-block:22px 34px}
+.hero .logo{width:132px;margin:0 auto 22px}
+h1{font-size:clamp(2.2rem,9.4vw,3.2rem)}
+h1 b{color:var(--cta);font-weight:900}
+.hero .mock{border-radius:24px;margin-top:24px;width:100%}
+/* המסלול */
+.path{background:#fff}
+.month{border-radius:28px;padding:22px 14px 20px}
+.month.a{background:var(--t-sky)}.month.b{background:var(--t-lime)}
+.tag{display:inline-block;background:var(--ink);color:#fff;border-radius:999px;padding:4px 16px;font-weight:700;font-size:.95rem}
+.month h3{font-size:1.5rem;margin:10px 0 16px}
+.g{display:grid;gap:10px}.g4{grid-template-columns:1fr 1fr}.g3{grid-template-columns:1fr 1fr 1fr}
+.s{background:var(--canvas);border-radius:20px;padding:10px 8px 14px;font-weight:700;line-height:1.25}
+.s img{width:100%;max-width:104px;margin:0 auto 6px;}
+.g3 .s{font-size:.95rem;padding-inline:6px}
+.out{margin-top:14px;font-weight:800;font-size:1.05rem}
+.link{width:4px;height:26px;background:var(--pink);margin:0 auto}
+.meet{background:var(--t-pink);border:3px solid var(--pink);border-radius:28px;padding:18px 16px;max-width:430px;margin:0 auto}
+.meet h3{font-size:1.4rem}.meet p{margin-top:5px}
+.fin{background:var(--ink);color:#fff;border-radius:28px;padding:20px 16px}
+.fin h3{font-size:1.45rem}.fin p{margin-top:5px;opacity:.9}
+/* מבפנים */
+.phones{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 18px 14px;-webkit-overflow-scrolling:touch}
+.phones figure{margin:0;flex:0 0 205px;scroll-snap-align:center}
+.phones img{border:7px solid var(--ink);border-radius:32px;width:100%;background:#fff}
+.phones figcaption{font-weight:700;margin-top:10px}
+@media(min-width:900px){.phones{justify-content:center}}
+.note{font-size:.88rem;color:var(--soft)}
+/* מה יש */
+.inc{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.inc div{border-radius:22px;padding:18px 10px;font-weight:700;line-height:1.3;background:var(--t-vista)}
+.inc div:nth-child(4n+2),.inc div:nth-child(4n+3){background:var(--t-pink)}
+.inc i{display:block;font-style:normal;font-size:2rem;line-height:1.2;margin-bottom:6px}
+.inc small{display:block;font-weight:400;font-size:.9rem;margin-top:2px}
+/* מחיר */
+.price{background:#fff}
+.box{border:3px solid var(--pink);border-radius:30px;padding:28px 18px}
+.num{font-size:3.6rem;font-weight:900;line-height:1.1;letter-spacing:-.03em}
+.box .when{margin:6px 0 20px;font-weight:700}
+.box .note{margin-top:14px}
+footer{padding:26px 0 10px;font-size:.8rem;color:var(--soft);line-height:1.55}
+footer p+p{margin-top:8px}footer a{color:inherit}
+.bar{position:fixed;inset-inline:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:11px 16px calc(11px + env(safe-area-inset-bottom,0px));display:flex;gap:14px;justify-content:center;align-items:center;z-index:5}
+.bar b{font-size:1.25rem;white-space:nowrap}.bar .btn{padding:12px 26px;font-size:1.08rem}
+</style>
+</head>
+<body>
+<main>
+<header class="w hero">
+  <img class="logo" src="../assets/logo.png" width="474" height="155" alt="אמא משקיעה">
+  <h1>חודשיים.<br>תוכנית אחת.<br><b>והכסף שלך עובד.</b></h1>
+  <img class="mock" src="../call/assets/mockup-inside.webp" width="1400" height="787" alt="עדי סומך והאזור האישי של הליווי, הדמיה">
+</header>
+
+<section class="path"><div class="w">
+  <h2>הדרך שלך</h2>
+  <div class="month a">
+    <span class="tag">חודש 1</span><h3>בונות את התוכנית</h3>
+    <div class="g g4">
+      <div class="s"><img src="../call/assets/step-stage-map.webp" width="640" height="640" alt="">איפה אני עומדת?</div>
+      <div class="s"><img src="../call/assets/step-stage-protect.webp" width="640" height="640" alt="">מה מגן עליי?</div>
+      <div class="s"><img src="../call/assets/step-stage-split.webp" width="640" height="640" alt="">לאן אני רוצה להגיע?</div>
+      <div class="s"><img src="../call/assets/step-stage-activate.webp" width="640" height="640" alt="">איפה הכסף יעבוד?</div>
+    </div>
+  </div>
+  <div class="link"></div>
+  <div class="meet"><h3>פגישה אישית</h3><p>אחת על אחת עם מתכננת פיננסית, ויוצאת עם תוכנית בדף אחד</p></div>
+  <div class="link"></div>
+  <div class="month b">
+    <span class="tag">חודש 2</span><h3>עושות את זה בפועל</h3>
+    <div class="g g3">
+      <div class="s"><span class="e" aria-hidden="true">🛡️</span>סדר בכל התיק הפנסיוני</div>
+      <div class="s"><span class="e" aria-hidden="true">📲</span>פותחת תיק השקעות</div>
+      <div class="s"><span class="e" aria-hidden="true">📈</span>מתחילה להשקיע</div>
+    </div>
+  </div>
+  <div class="link"></div>
+  <div class="fin"><h3>הכסף שלך עובד, כל חודש</h3><p>עם הוראת קבע להשקעה שרצה לבד</p></div>
+</div></section>
+
+<section>
+  <h2>ככה זה נראה מבפנים</h2>
+  <div class="phones" tabindex="0" role="group" aria-label="מסכים מהאזור האישי">
+    <figure><img src="../call/assets/inside-home.webp" width="500" height="1000" alt="מסך הבית: מה עושים היום"><figcaption>מה עושים היום</figcaption></figure>
+    <figure><img src="../call/assets/inside-week.webp" width="500" height="1000" alt="מסך השבוע: רשימת השיעורים"><figcaption>השבוע שלך</figcaption></figure>
+    <figure><img src="../call/assets/inside-lesson.webp" width="500" height="1000" alt="מסך שיעור קצר"><figcaption>שיעור קצר</figcaption></figure>
+    <figure><img src="../call/assets/inside-task.webp" width="500" height="1000" alt="מסך כלי לביצוע"><figcaption>ועושות תוך כדי</figcaption></figure>
+  </div>
+</section>
+
+<section style="padding-top:8px"><div class="w">
+  <h2>מה יש בפנים</h2>
+  <div class="inc">
+    <div><i aria-hidden="true">🎬</i>שיעורים קצרים<small>5 עד 10 דקות, בקצב שלך</small></div>
+    <div><i aria-hidden="true">📱</i>אזור אישי באפליקציה<small>ועוזרת אישית בצ'אט</small></div>
+    <div><i aria-hidden="true">🤝</i>פגישה עם מתכננת פיננסית</div>
+    <div><i aria-hidden="true">🛡️</i>פגישה עם סוכן פנסיוני</div>
+    <div><i aria-hidden="true">📊</i>הרכב תיק אישי<small>ממערכת של יועץ השקעות מוסמך</small></div>
+    <div><i aria-hidden="true">👭</i>3 חודשים בקבוצת ווטסאפ</div>
+    <div><i aria-hidden="true">🎥</i>לייב שאלות חודשי עם עדי</div>
+    <div><i aria-hidden="true">🗓️</i>שנה של גישה<small>לכל השיעורים והכלים</small></div>
+  </div>
+</div></section>
+
+<section class="price"><div class="w">
+  <div class="box">
+    <h2 style="margin-bottom:10px">מצטרפת?</h2>
+    <div class="num" data-price>3,400 ₪</div>
+    <p class="when" data-when>מתחילות ביום ראשון, 27.12</p>
+    <a class="btn" data-cta="price" href="https://academy.mominvest.co.il/mukla/pay?g=jan&amp;cta=mabat-price">אני מצטרפת לליווי</a>
+    <p class="note">תשלום מאובטח בקארדקום, ואפשר לחלק עד 3 תשלומים</p>
+    <p class="note">לומדת מתי שנוח לך, בלי מפגש קבוע בכל שבוע</p>
+  </div>
+</div></section>
+
+<footer class="w">
+  <p>המסכים בדף הם הדמיה, עם נתונים לדוגמה. עדי סומך ואמא משקיעה אינן בעלות רישיון לייעוץ השקעות, שיווק השקעות או ייעוץ פנסיוני. מענה אישי בתחומים אלה ניתן בליווי על ידי בעלי רישיון בלבד. אין הבטחת תשואה, וכל החלטה היא של המשתתפת בלבד.</p>
+  <p>גילוי נאות: חלק מאנשי המקצוע בליווי, וההטבה על פתיחת תיק, עשויים להעביר לאמא משקיעה תגמול. זה לא משנה את העלות למשתתפת.</p>
+  <p>עדי סומך · עוסק מורשה 204151658 · <a href="https://academy.mominvest.co.il/mukla/terms">תקנון</a> · <a href="../privacy.html">פרטיות</a> · <a href="../accessibility.html">נגישות</a></p>
+</footer>
+</main>
+<div class="bar"><b data-price>3,400 ₪</b><a class="btn" data-cta="bar" href="https://academy.mominvest.co.il/mukla/pay?g=jan&amp;cta=mabat-bar">אני מצטרפת</a></div>
+<style>.e{display:block;font-size:2.1rem;line-height:1.3;margin-bottom:4px}</style>
+<script>
+(function(){
+  // עד סוף 2.12 אפשר להצטרף לקבוצת דצמבר (2,800 ₪); אחר כך ינואר. ?g=jan = ינואר כבר עכשיו.
+  // מחיר ינואר (3,400) = PRICE_JAN ב-mukla.py; משתנה שם = לשנות גם כאן.
+  var q=new URLSearchParams(location.search);
+  var dec=q.get('g')!=='jan' && Date.now()<Date.parse('2026-12-03T00:00:00+02:00');
+  var all=function(s,f){document.querySelectorAll(s).forEach(f)};
+  if(dec){
+    all('[data-price]',function(e){e.textContent='2,800 ₪'});
+    all('[data-when]',function(e){e.textContent='קבוצת דצמבר התחילה ב-29.11, ואפשר להצטרף עד יום רביעי 2.12'});
+  }
+  all('[data-cta]',function(a){
+    a.href='https://academy.mominvest.co.il/mukla/pay?'+(dec?'':'g=jan&')+'cta=mabat-'+a.dataset.cta+(q.get('e')?'&e='+encodeURIComponent(q.get('e')):'');
+  });
+})();
+</script>
+</body>
+</html>
