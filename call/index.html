@@ -1760,6 +1760,18 @@ window.PAID=!window.RET&&/[?&]utm_medium=paid(&|$)/.test(location.search);if(win
     document.querySelectorAll('a[data-pay]').forEach(function(a){
       a.addEventListener('click', function(){ window.miHit('livui-pay'); });
     });
+    /* תחנות נוספות (עדי 01/12: "תעקוב אחרי אחוז ההמרה"): חצי דף, הגיעו לטופס, התחילו למלא, ניסו לשלוח */
+    window.addEventListener('scroll', function half(){
+      var d=document.documentElement; if((window.pageYOffset+window.innerHeight)/d.scrollHeight<.5) return;
+      window.miHit('livui-half'); window.removeEventListener('scroll', half);
+    }, {passive:true});
+    var jf=document.getElementById('j-name');
+    if(jf){
+      if('IntersectionObserver' in window){ var jo=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ window.miHit('livui-form-seen'); jo.disconnect(); } }); }); jo.observe(jf); }
+      var fm=jf.form;
+      fm.addEventListener('input', function(){ window.miHit('livui-form-start'); });
+      fm.addEventListener('submit', function(){ window.miHit('livui-form-send'); });
+    }
   })();
 
   /* 3) בר דביק במובייל אחרי גלילה מעבר להירו */
