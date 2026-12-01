@@ -79,7 +79,14 @@ section,header{padding-block:50px}
 .team{display:grid;gap:10px;margin-top:26px}
 .tm{display:flex;gap:14px;align-items:center;background:#fff;color:var(--ink);border-radius:22px;padding:14px 16px}
 .tm p{line-height:1.35;font-size:1.02rem}.ic{flex:none;width:52px;height:52px;border-radius:17px;background:var(--ink);color:#fff;display:grid;place-items:center}.ic svg{width:26px;height:26px}
-.wa{border-radius:26px;margin:26px auto 0;width:min(420px,100%);box-shadow:0 18px 40px -22px rgba(40,20,80,.5)}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;padding:28px 22px 16px;align-items:center}
+.was img{flex:0 0 min(290px,78vw);width:min(290px,78vw);border-radius:24px;scroll-snap-align:center;box-shadow:0 14px 30px -18px rgba(40,20,80,.5)}
+.vids{align-items:flex-start}.vids figure{margin:0;flex:0 0 220px;scroll-snap-align:center}
+.fr{position:relative;aspect-ratio:9/16;border-radius:26px;overflow:hidden;background:var(--ink)}
+.fr video{width:100%;height:100%;object-fit:cover;display:block}
+.fr button{position:absolute;inset:0;width:100%;border:0;background:rgba(28,24,56,.12);display:grid;place-items:center;cursor:pointer}
+.fr button[hidden]{display:none}.fr button svg{width:64px;height:64px;padding:17px;border-radius:50%;background:#fff}
+.vids figcaption{font-weight:700;line-height:1.35;margin-top:12px}.vids figcaption b{display:block;font-weight:500;margin-top:4px}
 /* מחיר */
 .box{background:#fff;color:var(--ink);border-radius:32px;padding:30px 22px;margin-top:28px;text-align:center}
 .num{font-weight:900;font-size:4rem;line-height:1.1;letter-spacing:-.03em;color:#e0357b}
@@ -162,9 +169,14 @@ footer{background:#17132f;color:#c9c4e0;font-size:.82rem;line-height:1.6;padding
 
 <section class="cream"><div class="w">
   <span class="tag">מהשטח</span>
-  <h2>״אין לתאר כמה שזה קרה<br><span class="hl">אך ורק בעקבות הקורס.״</span></h2>
-  <img class="wa" src="../assets/wa-t-openacc.webp" width="900" height="589" alt="הודעת ווטסאפ ממשתתפת: פתחתי קרן השתלמות, קרן פנסיה וקופת גמל להשקעה">
-</div></section>
+  <h2>ככה זה נשמע<br><span class="hl">מהצד השני.</span></h2></div>
+  <div class="strip was" tabindex="0" role="group" aria-label="הודעות ממשתתפות"><img src="../assets/wa-t-zug.webp?v=u1" width="900" height="1163" loading="lazy" alt="הודעה מזוג: בהחלט ההשקעה הכי טובה שעשינו. למדתי המון ושחר הרוויח שותפה לעניין הכלכלי. תודה שהיית קשובה לאורך התקופה"><img src="../assets/wa-t-haim.webp?v=u1" width="900" height="1124" loading="lazy" alt="הודעה: באמת השתנו לנו החיים. תפיסה שהשתנתה 180 מעלות, דיבור שונה לחלוטין. ומה שכיף שזה גרם גם לבעלי להיות איתי בזה"><img src="../assets/wa-t-wa1.webp?v=u1" width="900" height="1363" loading="lazy" alt="הודעה: תודה מעומק הלב על התכנית שלך שהעירה אותי והתחילה לגלגל אותי לאן שאני נמצאת היום. איפה הייתי לפני שנה והיום זה לא להאמין. במיינדסט, בפעולות, וגם בתזרים"><img src="../assets/wa-t-tama.webp?v=u1" width="900" height="1116" loading="lazy" alt="הודעה: רציתי להגיד ששמתי בקרן כספית סכום של 3 חודשי מחיה שלי, וזה עשה לי הרגשה כל כך טובה"><img src="../assets/wa-t-180.webp?v=u1" width="900" height="852" loading="lazy" alt="הודעה: שינוי של 180 מעלות באיך אני תופסת כסף. כספית נוסך בי ממש ביטחון, כי בסוף זה כסף שלא בעוש ולא פתאום יעלם לי. מעין שליטה על הכסף שלי"><img src="../assets/wa-t-17205.webp?v=u1" width="900" height="1043" loading="lazy" alt="הודעה: בזכות הקורס יצרתי קשר עם החזרי מס, ואתמול אני ובעלי קיבלנו 17,205 ש״ח לחשבון"><img src="../assets/wa-t-group.webp?v=u1" width="900" height="567" loading="lazy" alt="הודעה: המוח שלי מתפוצץ ואני מתה על זה. מרגיש באמת שיש קבוצת בנות איכותית וסביבה מקדמת"><img src="../assets/wa-t-ribit.webp?v=u1" width="900" height="714" loading="lazy" alt="הודעה: הילד ראה פרסומת על ריבית ושאל מה זו ריבית, ועשיתי לו שיעור בהשקעות. מרגש אותי שאני יכולה להעביר לילדים שלי התנהלות נכונה עם הכסף"></div>
+</section>
+
+<section class="mint"><div class="w">
+  <h2>ועכשיו הן מספרות<br>בעצמן.</h2></div>
+  <div class="strip vids" tabindex="0" role="group" aria-label="סרטוני עדויות"><figure><div class="fr"><video playsinline preload="none" poster="../assets/v-aluma.webp" src="../call/video/aluma.mp4"></video><button type="button" aria-label="לצפייה בעדות של אלומה וייס"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"מצאתי מעל 200 אלף ₪ שלא ידעתי שיש לי."<b>אלומה וייס</b></figcaption></figure><figure><div class="fr"><video playsinline preload="none" poster="../assets/v-liron.webp" src="../call/video/liron.mp4"></video><button type="button" aria-label="לצפייה בעדות של לירון בצלאל"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"בעלי ואני היום מחליטים על השקעות ביחד, ופעם הייתי עוצרת אותו רק כי פחדתי."<b>לירון בצלאל</b></figcaption></figure><figure><div class="fr"><video playsinline preload="none" poster="../assets/v-racheli.webp" src="../call/video/racheli.mp4"></video><button type="button" aria-label="לצפייה בעדות של רחלי"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"לא מאמינה שלא ידעתי את הדברים האלה לפני."<b>רחלי</b></figcaption></figure><figure><div class="fr"><video playsinline preload="none" poster="../assets/v-rotem.webp" src="../call/video/rotem.mp4"></video><button type="button" aria-label="לצפייה בעדות של רותם"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"הפקדתי גם לקרן השתלמות, גם לקופת גמל, וגם קנינו דירה להשקעה תוך כדי התכנית."<b>רותם</b></figcaption></figure><figure><div class="fr"><video playsinline preload="none" poster="../assets/v-shira.webp" src="../call/video/shira.mp4"></video><button type="button" aria-label="לצפייה בעדות של שירה שרף"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"איפה הייתי אז ואיפה אני היום. קניתי דירה לילדים שעוד אין לי."<b>שירה שרף</b></figcaption></figure><figure><div class="fr"><video playsinline preload="none" poster="../assets/v-noa.webp" src="../call/video/noa.mp4"></video><button type="button" aria-label="לצפייה בעדות של נועה דולגין"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"קניתי עוד דירה להשקעה שלא חשבתי בחיים שבכלל רלוונטית אליי."<b>נועה דולגין</b></figcaption></figure><figure><div class="fr"><video playsinline preload="none" poster="../assets/v-shoshi.webp" src="../call/video/shoshi.mp4"></video><button type="button" aria-label="לצפייה בעדות של שושי"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"הגדלתי הכנסות פי 2, קניתי דירה נוספת, והגשמתי חלומות."<b>שושי</b></figcaption></figure><figure><div class="fr"><video playsinline preload="none" poster="../assets/v-liat.webp" src="../call/video/liat.mp4"></video><button type="button" aria-label="לצפייה בעדות של ליאת לנג"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"פתח אותי ואת בעלי לעולם ההשקעות ושינה לנו את החיים."<b>ליאת לנג</b></figcaption></figure><figure><div class="fr"><video playsinline preload="none" poster="../assets/v-hadar.webp" src="../call/video/hadar.mp4"></video><button type="button" aria-label="לצפייה בעדות של הדר גלזר"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"בעלי ואני מדברים על כסף ומחליטים החלטות יחד."<b>הדר גלזר</b></figcaption></figure></div>
+</section>
 
 <section class="navy" id="join"><div class="w">
   <h2>בעוד חודשיים<br><span class="hl">יש לך ביד:</span></h2>
@@ -178,7 +190,7 @@ footer{background:#17132f;color:#c9c4e0;font-size:.82rem;line-height:1.6;padding
 </div></section>
 </main>
 <footer><div class="w">
-  <p>המסכים בדף הם הדמיה, עם נתונים לדוגמה. העדות היא חוויה אישית ואינה מעידה על תוצאה צפויה. עדי סומך ואמא משקיעה אינן בעלות רישיון לייעוץ השקעות, שיווק השקעות או ייעוץ פנסיוני. מענה אישי בתחומים אלה ניתן בליווי על ידי בעלי רישיון בלבד. אין הבטחת תשואה, וכל החלטה היא של המשתתפת בלבד.</p>
+  <p>המסכים בדף הם הדמיה, עם נתונים לדוגמה. העדויות הן חוויות אישיות ואינן מעידות על תוצאה צפויה. עדי סומך ואמא משקיעה אינן בעלות רישיון לייעוץ השקעות, שיווק השקעות או ייעוץ פנסיוני. מענה אישי בתחומים אלה ניתן בליווי על ידי בעלי רישיון בלבד. אין הבטחת תשואה, וכל החלטה היא של המשתתפת בלבד.</p>
   <p>גילוי נאות: חלק מאנשי המקצוע בליווי, וההטבה על פתיחת תיק, עשויים להעביר לאמא משקיעה תגמול. זה לא משנה את העלות למשתתפת.</p>
   <p>עדי סומך · עוסק מורשה 204151658 · <a href="https://academy.mominvest.co.il/mukla/terms">תקנון</a> · <a href="../privacy.html">פרטיות</a> · <a href="../accessibility.html">נגישות</a></p>
 </div></footer>
@@ -192,6 +204,12 @@ footer{background:#17132f;color:#c9c4e0;font-size:.82rem;line-height:1.6;padding
     box.classList.add('pick');
     box.querySelectorAll('.j').forEach(function(j){j.classList.toggle('on',j.dataset.j===b.dataset.j)});
     ans.textContent=b.dataset.a;
+  });
+  document.querySelectorAll('.fr button').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.fr video').forEach(function(v){v.pause()});
+      var v=b.previousElementSibling;v.controls=true;b.hidden=true;v.play();
+    });
   });
   document.querySelectorAll('.st').forEach(function(s,i){s.style.setProperty('--n',i)});
 })();
