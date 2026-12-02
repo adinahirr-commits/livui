@@ -101,6 +101,64 @@ footer{background:#17132f;color:#c9c4e0;font-size:.82rem;line-height:1.6;padding
 .bar b{font-weight:900;font-size:1.3rem;white-space:nowrap}.bar .btn{padding:11px 30px;font-size:1.1rem}
 @media(prefers-reduced-motion:reduce){.sway{animation:none;transform:rotate(-6deg)}.j{transition:none}}
 .cta{margin-top:30px}.cta.c{text-align:center}.cta.end{padding:8px 22px 40px;text-align:center}
+.faq{margin-top:22px;display:grid;gap:10px}.faq details{background:#fff;border-radius:18px;padding:16px 20px;box-shadow:0 2px 0 rgba(28,23,57,.06)}
+.faq summary{font-weight:900;font-size:1.08rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:#f75692;font-size:1.5rem;line-height:1}
+.faq details[open] summary::after{content:"–"}.faq details p{margin-top:10px;line-height:1.65}
+.ask{text-align:center;padding:0 22px 44px;font-size:1rem;line-height:1.6}.ask a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+</style>
+<style>
+/* שני השלבים + דפני + טופס (2.12) */
+.stages,.stages *,.dcard,.dcard *{box-sizing:border-box;min-width:0}
+#dafni [hidden]{display:none!important}
+.dname b span{display:inline;font-size:inherit;color:inherit;margin:0}
+.dform label{display:block;width:100%}
+.dform label.chip2{display:flex}
+.stages{display:flex;flex-direction:column;gap:12px;width:100%;text-align:right}
+.stage{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.2);border-radius:20px;padding:16px}
+.stage .sn{flex:none;width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:19px;background:rgba(255,255,255,.35)}
+.stage b{display:block;font-size:18px;line-height:1.3}
+.stage small{display:block;font-size:15.5px;opacity:.95;margin-top:4px;line-height:1.5}
+.stage.big{background:#17142E;color:#fff;border:3px solid #FFC24B}
+.stage.big .sn{background:#FFC24B;color:#17142E}
+.stage.big b{font-size:20px;color:#FFC24B}
+.dcard{background:#fff;color:#17142E;border-radius:26px;padding:22px 18px;width:100%;display:flex;flex-direction:column;gap:14px;align-items:center}
+.dpic{position:relative;width:96px;height:96px}
+.dpic img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:4px solid #FFB3D4}
+.dpic .cal{position:absolute;bottom:-4px;left:-6px;background:#fff;border-radius:50%;width:36px;height:36px;display:flex;align-items:center;justify-content:center;font-size:19px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.dname b{display:block;font-size:20px;line-height:1.3}
+.dname span{display:block;font-size:16px;color:#4A4468;margin-top:4px}
+.dsteps{display:flex;flex-direction:column;gap:8px;width:100%;text-align:right}
+.dsteps div{background:#FFF0F6;border-radius:14px;padding:10px 12px;font-size:15.5px;font-weight:700;display:flex;gap:10px;align-items:center}
+.dsteps i{font-style:normal}
+.dform{display:flex;flex-direction:column;gap:12px;width:100%;text-align:right}
+.dform label span{display:block;font-weight:800;font-size:15px;margin-bottom:5px}
+.dform input[type=text],.dform input[type=tel],.dform input[type=email]{width:100%;font-family:var(--f);font-size:17px;padding:13px 14px;border:2px solid #F3C8DA;border-radius:14px;background:#fff;color:#17142E}
+.dform textarea{width:100%;font-family:var(--f);font-size:16px;padding:12px 14px;border:2px solid #F3C8DA;border-radius:14px;background:#fff;color:#17142E;resize:vertical;line-height:1.5}
+.dform small.opt{display:block;font-weight:400;font-size:13.5px;opacity:.75;margin-top:2px}
+.dform input:focus,.dform textarea:focus{outline:none;border-color:#FF5FA2}
+.dform .sit{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.dform legend{font-weight:800;font-size:15px;margin-bottom:6px}
+.dform legend small{font-weight:400;opacity:.7}
+.chip2{display:flex;gap:10px;align-items:center;background:#FFF6EE;border:2px solid #F3E3D6;border-radius:14px;padding:10px 12px;font-size:15px;cursor:pointer}
+.chip2 input{accent-color:#FF5FA2;width:18px;height:18px;flex:none}
+.chip2:has(input:checked){border-color:#FF5FA2;background:#FFF0F6}
+.dform .hp{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);opacity:0;pointer-events:none}
+.dbtn{background:#FF4F8F;color:#fff;width:100%;text-align:center;font-size:19px;padding:17px 20px;cursor:pointer}
+.dbtn:disabled{opacity:.7}
+.derr{color:#C2316F;font-weight:800;font-size:15px}
+#dCal,#dDone{width:100%}
+.dcalw{width:100%;height:700px;margin-top:10px;border-radius:16px;overflow:hidden}
+</style>
+<style>
+#dafni .w{display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
+#dafni .dcard{max-width:480px}
+#dafni .dname b{color:var(--ink)}
+#dafni .dbtn{border:0;border-radius:18px;font-family:inherit;font-weight:900}
+#dafni .small{font-size:14px;color:#4A4468}
+#dafni .dform{--f:Heebo,"Segoe UI",Arial,sans-serif}
+.talk{text-align:center;margin-top:12px;font-size:1rem}
+.talk a{color:inherit;font-weight:800}
 </style>
 </head>
 <body>
@@ -182,6 +240,12 @@ footer{background:#17132f;color:#c9c4e0;font-size:.82rem;line-height:1.6;padding
   <p class="note">המחשה בלבד: 1,000 ₪ בסוף כל חודש, בהנחת תשואה ממוצעת של 10% בשנה עם ריבית דריבית, לפני מס ודמי ניהול. בסכום אחר ובתשואה אחרת התוצאה תהיה שונה. תשואת עבר אינה מבטיחה תשואה בעתיד.</p>
 </div></section>
 
+<section class="cream"><div class="w">
+  <span class="tag">שאלות ששואלות אותי</span>
+  <h2>לפני שאת מחליטה</h2>
+  <div class="faq"><details><summary>אין לי הרבה כסף. זה בשבילי?</summary><p>כן. מתחילות מהסכום שיש לך היום, לא מחכות ל״כשיהיה הרבה״. ובשבוע הראשון, כשעושות סדר, רוב הנשים מגלות שיש להן יותר ממה שחשבו.</p></details><details><summary>יש לי ילדים קטנים ואין לי זמן.</summary><p>השיעורים הם 5 עד 10 דקות, ואת רואה אותם מתי שנוח לך, גם בערב אחרי ההשכבה. אין מפגש קבוע שצריך להתפנות אליו בכל שבוע.</p></details><details><summary>אני לא מבינה כלום בכסף ובמספרים.</summary><p>לא צריך להבין מראש. כל שבוע יש שאלה אחת ופעולה אחת, ואת החלקים המקצועיים עושות איתך מתכננת פיננסית וסוכן פנסיוני בעלי רישיון. את מבינה מספיק כדי להחליט, הם דואגים לשאר.</p></details><details><summary>כבר נפגשתי עם יועץ ולא התקדמתי. מה שונה כאן?</summary><p>פגישה נותנת כיוון, ואז נשארים לבד עם הביצוע. כאן הולכות איתך עד הסוף: עד שהתיק פתוח, הכסף מושקע והוראת הקבע רצה לבד.</p></details><details><summary>אני מפחדת להפסיד כסף.</summary><p>קודם בונות כרית ביטחון, ורק הכסף לטווח הארוך הולך להשקעה. אין הבטחת תשואה, וכל החלטה נשארת שלך: אפשר להגדיל, להקטין או לעצור מתי שתרצי.</p></details><details><summary>לכמה זמן זה פתוח לי?</summary><p>לשנה שלמה. כל השיעורים והכלים פתוחים לך שנה מהיום שהקבוצה שלך נפתחת, ואפשר לחזור לכל שלב מתי שתצטרכי.</p></details><details><summary>מה אם אתחיל ולא אתמיד?</summary><p>בכל כניסה את רואה בדיוק מה הצעד הבא, ושום דבר לא נעלם אם עצרת לשבוע. ממשיכות מאותה נקודה.</p></details></div>
+</div></section>
+
 <section class="navy" id="join"><div class="w">
   <h2>בעוד חודשיים<br><span class="hl">יש לך ביד:</span></h2>
   <ul class="ok"><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#3dd6ac"/><path d="M7 12.5l3.4 3.4L17 9" fill="none" stroke="#1c1838" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>תוכנית אישית אחת, על המספרים שלך</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#3dd6ac"/><path d="M7 12.5l3.4 3.4L17 9" fill="none" stroke="#1c1838" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>תיק פנסיוני מסודר</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#3dd6ac"/><path d="M7 12.5l3.4 3.4L17 9" fill="none" stroke="#1c1838" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>תיק השקעות פתוח, והרכב תיק אישי</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#3dd6ac"/><path d="M7 12.5l3.4 3.4L17 9" fill="none" stroke="#1c1838" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>הוראת קבע להשקעה שרצה לבד</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#3dd6ac"/><path d="M7 12.5l3.4 3.4L17 9" fill="none" stroke="#1c1838" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>שנה של גישה לכל השיעורים והכלים</li></ul>
@@ -190,6 +254,7 @@ footer{background:#17132f;color:#c9c4e0;font-size:.82rem;line-height:1.6;padding
     <p class="alt" data-alt>אפשר לחלק עד 3 תשלומים</p>
     <p class="when" data-when>מתחילות ביום ראשון, 27.12</p>
     <a class="btn" data-cta="price" href="https://academy.mominvest.co.il/mukla/pay?g=jan&amp;cta=mabat-price">אני מצטרפת לליווי</a>
+    <p class="talk">רוצה לדבר קודם עם דפני? <a href="#dafni" data-cta-ask="mabat-price-dafni">לשיחה קצרה »</a></p>
     <p class="note">תשלום מאובטח בקארדקום. לומדת בזמן שלך, בלי מפגש קבוע בכל שבוע.</p>
   </div>
 </div></section>
@@ -204,7 +269,32 @@ footer{background:#17132f;color:#c9c4e0;font-size:.82rem;line-height:1.6;padding
   <h2>ועכשיו הן מספרות<br>בעצמן.</h2></div>
   <div class="strip vids" tabindex="0" role="group" aria-label="סרטוני עדויות"><figure><div class="fr"><video playsinline preload="none" poster="v-shira-yarhi.webp" src="../call/video/shira-yarhi.mp4"></video><button type="button" aria-label="לצפייה בעדות של שירה ירחי"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"התלבטתי אם שווה לי להוציא כסף גם על הליווי… ובליווי התחלתי להשקיע, הוראת קבע קבועה שתרד לי כל חודש, בסכום שהוא נוח לי."<b>שירה ירחי</b></figcaption></figure><figure><div class="fr"><video playsinline preload="none" poster="../assets/v-aluma.webp" src="../call/video/aluma.mp4"></video><button type="button" aria-label="לצפייה בעדות של אלומה וייס"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"מצאתי מעל 200 אלף ₪ שלא ידעתי שיש לי."<b>אלומה וייס</b></figcaption></figure><figure><div class="fr"><video playsinline preload="none" poster="v-bar.webp" src="../call/video/bar.mp4"></video><button type="button" aria-label="לצפייה בעדות של בר ישראלי"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"אני עכשיו יודעת שאני יכולה לנהל את העתיד הכלכלי שלי, וזה לא מפחיד כמו שזה נשמע. זה נתן לי פשוט ביטחון."<b>בר ישראלי</b></figcaption></figure><figure><div class="fr"><video playsinline preload="none" poster="../assets/v-liron.webp" src="../call/video/liron.mp4"></video><button type="button" aria-label="לצפייה בעדות של לירון בצלאל"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"בעלי ואני היום מחליטים על השקעות ביחד, ופעם הייתי עוצרת אותו רק כי פחדתי."<b>לירון בצלאל</b></figcaption></figure><figure><div class="fr"><video playsinline preload="none" poster="v-adva.webp" src="../call/video/adva-sub.mp4"></video><button type="button" aria-label="לצפייה בעדות של אדוה ובעלה"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"גילינו שאנחנו בתזרים החודשי בפלוס רציני."<b>אדוה ובעלה</b></figcaption></figure><figure><div class="fr"><video playsinline preload="none" poster="../assets/v-racheli.webp" src="../call/video/racheli.mp4"></video><button type="button" aria-label="לצפייה בעדות של רחלי"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"לא מאמינה שלא ידעתי את הדברים האלה לפני."<b>רחלי</b></figcaption></figure><figure><div class="fr"><video playsinline preload="none" poster="../assets/v-rotem.webp" src="../call/video/rotem.mp4"></video><button type="button" aria-label="לצפייה בעדות של רותם"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"הפקדתי גם לקרן השתלמות, גם לקופת גמל, וגם קנינו דירה להשקעה תוך כדי התכנית."<b>רותם</b></figcaption></figure><figure><div class="fr"><video playsinline preload="none" poster="v-amar.webp" src="../call/video/amar.mp4"></video><button type="button" aria-label="לצפייה בעדות של עמר סריה"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"לפני שפגשתי את עדי, היחסים שלי עם כסף היו מלא פחד… אני יכולה להגיד שהקורס תרם לי ידע על כסף."<b>עמר סריה</b></figcaption></figure><figure><div class="fr"><video playsinline preload="none" poster="v-roni.webp" src="../call/video/roni.mp4"></video><button type="button" aria-label="לצפייה בעדות של רוני אמסלם"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"מתחילת הקורס הכפלתי את החיסכון שלי פי שתיים, ואני ובן זוגי חוסכים כל חודש לדירה."<b>רוני אמסלם</b></figcaption></figure><figure><div class="fr"><video playsinline preload="none" poster="../assets/v-shira.webp" src="../call/video/shira.mp4"></video><button type="button" aria-label="לצפייה בעדות של שירה שרף"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"איפה הייתי אז ואיפה אני היום. קניתי דירה לילדים שעוד אין לי."<b>שירה שרף</b></figcaption></figure><figure><div class="fr"><video playsinline preload="none" poster="../assets/v-noa.webp" src="../call/video/noa.mp4"></video><button type="button" aria-label="לצפייה בעדות של נועה דולגין"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"קניתי עוד דירה להשקעה שלא חשבתי בחיים שבכלל רלוונטית אליי."<b>נועה דולגין</b></figcaption></figure><figure><div class="fr"><video playsinline preload="none" poster="../assets/v-shoshi.webp" src="../call/video/shoshi.mp4"></video><button type="button" aria-label="לצפייה בעדות של שושי"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"הגדלתי הכנסות פי 2, קניתי דירה נוספת, והגשמתי חלומות."<b>שושי</b></figcaption></figure><figure><div class="fr"><video playsinline preload="none" poster="../assets/v-liat.webp" src="../call/video/liat.mp4"></video><button type="button" aria-label="לצפייה בעדות של ליאת לנג"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"פתח אותי ואת בעלי לעולם ההשקעות ושינה לנו את החיים."<b>ליאת לנג</b></figcaption></figure><figure><div class="fr"><video playsinline preload="none" poster="../assets/v-hadar.webp" src="../call/video/hadar.mp4"></video><button type="button" aria-label="לצפייה בעדות של הדר גלזר"><svg viewBox="0 0 24 24" fill="#1c1838" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>"בעלי ואני מדברים על כסף ומחליטים החלטות יחד."<b>הדר גלזר</b></figcaption></figure></div>
   <div class="cta end"><a class="btn" data-cta="end" href="https://academy.mominvest.co.il/mukla/pay?g=jan&amp;cta=mabat-end">אני מצטרפת לליווי</a></div>
+  <p class="ask">נשארה לך שאלה? <a href="#dafni" data-cta-ask="mabat-dafni">אפשר לקבוע שיחה קצרה עם דפני מהצוות שלי</a></p>
 </section>
+<section class="pink" id="dafni"><div class="w">
+  <span class="tag">רוצה לדבר קודם?</span>
+  <h2>שיחה קצרה<br><span class="hl">עם דפני.</span></h2>
+  <div class="dcard">
+    <div class="dpic"><img src="dafni.webp" alt="דפני מהצוות של אמא משקיעה" width="96" height="96" loading="lazy"><span class="cal" aria-hidden="true">📅</span></div>
+    <p class="dname"><b>שיחה קצרה עם דפני מהצוות שלי</b><span>דפני תעזור לך להבין אם הליווי מתאים לך עכשיו. בחינם ובלי התחייבות.</span></p>
+    <div class="dsteps"><div><i>✍️</i>ממלאת שם וטלפון</div><div><i>👆</i>בוחרת יום ושעה ביומן של דפני</div><div><i>📞</i>דפני מתקשרת אלייך בזמן שבחרת</div></div>
+    <form class="dform" id="dForm" novalidate>
+      <label><span>השם שלך</span><input type="text" id="d-name" autocomplete="name" maxlength="80" placeholder="שם מלא" required></label>
+      <label><span>הטלפון שלך</span><input type="tel" id="d-phone" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="050-0000000" required></label>
+      <label><span>המייל שלך</span><input type="email" id="d-email" autocomplete="email" inputmode="email" maxlength="120" placeholder="name@gmail.com" dir="ltr" required></label>
+      <label><span>כדי שהשיחה תהיה ממוקדת עבורך, ספרי לי:<br>מה המצב שלך היום עם הכסף, ומה היית רוצה שיהיה אחרת? <small class="opt">לא חובה</small></span><textarea id="d-q1" rows="3" maxlength="400" placeholder="למשל: יש לנו כסף בעו״ש ואני לא יודעת מה לעשות איתו, ורוצה שלילדים תהיה התחלה טובה"></textarea></label>
+      <input type="text" class="hp" id="d-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit" class="cta dbtn" id="dBtn">לבחירת מועד לשיחה עם דפני »</button>
+      <p class="derr" id="dErr" role="alert" hidden></p>
+      <p class="small">הפרטים נשמרים אצלנו בלבד, כדי שדפני תוכל לחזור אלייך.</p>
+    </form>
+    <div id="dCal" hidden>
+      <p class="dname"><b>בחרי מועד לשיחה עם דפני, <span id="dCalName"></span> 🌸</b><span>השם, הטלפון והמייל כבר ממולאים. נשאר רק לבחור שעה.</span></p>
+      <div id="dCalWidget" class="dcalw"></div>
+    </div>
+    <div id="dDone" hidden><p class="dname"><b>נקבע, <span id="dDoneName"></span> 💛</b><span>דפני תתקשר אלייך בשעה שבחרת. אישור עם כל הפרטים מחכה לך במייל.</span></p></div>
+  </div>
+</div></section>
 </main>
 <footer><div class="w">
   <p>המסכים בדף הם הדמיה, עם נתונים לדוגמה. העדויות הן חוויות אישיות ואינן מעידות על תוצאה צפויה. עדי סומך ואמא משקיעה אינן בעלות רישיון לייעוץ השקעות, שיווק השקעות או ייעוץ פנסיוני. מענה אישי בתחומים אלה ניתן בליווי על ידי בעלי רישיון בלבד. אין הבטחת תשואה, וכל החלטה היא של המשתתפת בלבד.</p>
@@ -245,6 +335,127 @@ footer{background:#17132f;color:#c9c4e0;font-size:.82rem;line-height:1.6;padding
   }
   all('[data-cta]',function(a){
     a.href='https://academy.mominvest.co.il/mukla/pay?'+(dec?'':'g=jan&')+'cta=mabat-'+a.dataset.cta+(q.get('e')?'&e='+encodeURIComponent(q.get('e')):'');
+  });
+})();
+</script>
+<style>
+.prep{margin-top:16px;text-align:right;display:flex;flex-direction:column;gap:14px;width:100%;box-sizing:border-box}
+.prep *{box-sizing:border-box}
+.prep .ph{background:#FFF0F6;border-radius:16px;padding:14px;font-size:16px;line-height:1.5;color:#17142E}
+.prep .ph b{display:block;font-size:18px;margin-bottom:2px}
+.prep label.q{display:block;font-weight:800;font-size:15.5px;color:#17142E;line-height:1.45}
+.prep textarea{display:block;width:100%;margin-top:6px;font-family:inherit;font-size:16px;padding:11px 13px;border:2px solid #F3C8DA;border-radius:14px;background:#fff;color:#17142E;resize:vertical;line-height:1.5;font-weight:400}
+.prep textarea:focus{outline:none;border-color:#FF5FA2}
+.prep .ch{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.prep .ch button{font-family:inherit;font-size:15px;font-weight:700;background:#FFF6EE;color:#17142E;border:2px solid #F3E3D6;border-radius:999px;padding:9px 14px;cursor:pointer}
+.prep .ch button.on{border-color:#FF5FA2;background:#FF5FA2;color:#fff}
+.prep .tip{font-size:14.5px;color:#4A4468;margin-top:6px}
+.prep .go{font-family:inherit;background:#FF4F8F;color:#fff;border:0;border-radius:18px;padding:15px 20px;font-size:18px;font-weight:900;cursor:pointer;width:100%}
+.prep .go:disabled{opacity:.7}
+.prep .thx{background:#E8FBF4;border-radius:16px;padding:14px;font-weight:800;color:#17142E;text-align:center}
+</style>
+<script>
+window.miPrep=function(el,o){
+  if(!el||el.querySelector('.prep')) return;
+  var API='https://academy.mominvest.co.il/livui/api/fit-more';
+  var Q=[
+    ['q8','t','מה הכי מטריד אותך כשאת חושבת על הכסף של המשפחה?','למשל: שאנחנו חוסכים כל חודש, ובסוף זה לא מצטבר לשום דבר'],
+    ['q4','t','מה עצר אותך עד היום מלעשות עם זה משהו?','למשל: לא ידעתי מאיפה מתחילים, ופחדתי לטעות'],
+    ['q6','t','דמייני שבעוד כמה שנים הכסף כבר עובד בשבילכם. מה הדבר הראשון שהיית רואה שהשתנה בחיים שלכם?','למשל: טיול משפחתי בלי לחשב כל שקל, לדעת שלכל ילד יש התחלה טובה'],
+    ['q3','c','כמה בערך תוכלי להפנות לזה בחודש?',['עד 500 ₪','500 עד 1,000 ₪','1,000 עד 2,000 ₪','מעל 2,000 ₪','עוד לא יודעת']],
+    ['q9','c','ההחלטה להצטרף היא שלך, או גם של בן הזוג?',['שלי','ביחד עם בן הזוג']]
+  ];
+  var box=document.createElement('div'); box.className='prep';
+  var h='<div class="ph"><b>רוצה שדפני תגיע לשיחה מוכנה, רק בשבילך?</b>כמה שאלות קצרות. אפשר לענות רק על חלק.</div>';
+  Q.forEach(function(q){
+    if(q[1]==='t') h+='<label class="q">'+q[2]+'<textarea data-k="'+q[0]+'" rows="2" maxlength="400" placeholder="'+q[3]+'"></textarea></label>';
+    else h+='<div><span class="q" style="font-weight:800;font-size:15.5px">'+q[2]+'</span><div class="ch" data-k="'+q[0]+'">'+q[3].map(function(v){return '<button type="button">'+v+'</button>';}).join('')+'</div>'+(q[0]==='q9'?'<p class="tip" hidden>מעולה. אם הוא יכול להצטרף לשיחה, זה הכי טוב, ככה שניכם שומעים הכל.</p>':'')+'</div>';
+  });
+  h+='<button type="button" class="go">שליחה לדפני 💌</button>';
+  box.innerHTML=h; el.appendChild(box);
+  box.querySelectorAll('.ch').forEach(function(g){ g.addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b) return;
+    var was=b.classList.contains('on'); g.querySelectorAll('button').forEach(function(x){x.classList.remove('on');}); if(!was) b.classList.add('on');
+    if(g.getAttribute('data-k')==='q9'){ var t=g.parentNode.querySelector('.tip'); if(t) t.hidden=!(b.classList.contains('on')&&b.textContent.indexOf('בן הזוג')>-1); }
+  });});
+  var go=box.querySelector('.go');
+  go.addEventListener('click',function(){
+    var p={fid:o.fid||'',phone:o.phone||''}, n=0;
+    box.querySelectorAll('textarea').forEach(function(t){ var v=(t.value||'').trim(); if(v){p[t.getAttribute('data-k')]=v.slice(0,400); n++;} });
+    box.querySelectorAll('.ch').forEach(function(g){ var b=g.querySelector('.on'); if(b){p[g.getAttribute('data-k')]=b.textContent; n++;} });
+    if(!n){ go.textContent='אפשר לענות לפחות על שאלה אחת 🙂'; setTimeout(function(){go.textContent='שליחה לדפני 💌';},2200); return; }
+    go.disabled=true; go.textContent='שולחת...';
+    function done(){ box.innerHTML='<div class="thx">תודה! דפני תקרא את זה לפני השיחה 🌸</div>'; }
+    fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(p),keepalive:true}).then(done).catch(done);
+  });
+};
+</script>
+<script>
+/* טופס דפני → /livui/api/fit (source מתחיל ב-premium = זרימת /call: נכנסת למסך של דפני,
+   ואם לא שריינה ביומן תוך 20 דק' מקבלת תזכורת) → היומן של דפני בתוך הדף */
+(function(){
+  var form=document.getElementById('dForm'),cal=document.getElementById('dCal'),done=document.getElementById('dDone');
+  var btn=document.getElementById('dBtn'),err=document.getElementById('dErr');
+  if(!form) return;
+  var API='https://academy.mominvest.co.il/livui/api/fit',BOOKED='https://academy.mominvest.co.il/livui/api/fit-booked';
+  var CAL='https://calendly.com/daphneweiss1997/30min';
+  var q=new URLSearchParams(location.search),utm={};
+  ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){var v=q.get(k);if(v)utm[k]=v.slice(0,100);});
+  var lec=false;
+  var SRC='premium-mabat';
+  var KEY='mabat_dafni_lead';
+  function store(o){try{sessionStorage.setItem(KEY,JSON.stringify(o));}catch(e){}}
+  function load(){try{return JSON.parse(sessionStorage.getItem(KEY)||'null');}catch(e){return null;}}
+  function only(el){[form,cal,done].forEach(function(x){x.hidden=(x!==el);});}
+  function showCal(o,quiet){
+    only(cal);document.getElementById('dCalName').textContent=o.first||'';
+    var qp={name:o.name,email:o.email,a1:'+972'+(o.phone||'').replace(/^0/,''),hide_gdpr_banner:'1',hide_event_type_details:'1',
+      utm_source:utm.utm_source||'mabat',utm_medium:'mabat',utm_campaign:utm.utm_campaign||'mabat',utm_content:o.fid||''};
+    var url=CAL+'?'+Object.keys(qp).map(function(k){return k+'='+encodeURIComponent(qp[k]||'');}).join('&');
+    function mount(){var w=document.getElementById('dCalWidget');w.innerHTML='';
+      if(window.Calendly&&Calendly.initInlineWidget){Calendly.initInlineWidget({url:url,parentElement:w});}
+      else{var f=document.createElement('iframe');f.src=url+'&embed_type=Inline';f.title='היומן של דפני';f.style.cssText='width:100%;height:100%;border:0';w.appendChild(f);}}
+    if(window.Calendly)mount();else{var s=document.createElement('script');s.src='https://assets.calendly.com/assets/external/widget.js';s.async=true;s.onload=mount;s.onerror=mount;document.head.appendChild(s);}
+    if(!quiet)try{cal.scrollIntoView({behavior:'smooth',block:'start'});}catch(e){}
+  }
+  function showDone(o,quiet){only(done);document.getElementById('dDoneName').textContent=o.first||'';if(window.miPrep)window.miPrep(done,o);if(!quiet)try{done.scrollIntoView({behavior:'smooth',block:'center'});}catch(e){}}
+  window.addEventListener('message',function(e){
+    if(!e.data||typeof e.data!=='object'||e.data.event!=='calendly.event_scheduled')return;
+    var o=load()||{};o.booked=1;store(o);
+    if(o.fid)fetch(BOOKED,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({fid:o.fid}),keepalive:true}).catch(function(){});
+    try{if(window.fbq)fbq('track','Schedule',{content_name:'mabat-dafni'});}catch(x){}
+    showDone(o);
+  });
+  if(location.hash==='#prep-preview'){showDone({first:'(תצוגה מקדימה)',phone:''},true);setTimeout(function(){try{document.getElementById('dafni').scrollIntoView();}catch(e){}},300);}
+  else (function(){var prev=load();if(prev&&prev.first){if(prev.booked)showDone(prev,true);else showCal(prev,true);}})();
+  try{var sv=JSON.parse(localStorage.getItem('mi_contact')||'{}')||{};[['name','d-name'],['phone','d-phone'],['email','d-email']].forEach(function(f){var el=document.getElementById(f[1]);if(el&&!el.value&&sv[f[0]])el.value=String(sv[f[0]]).slice(0,120);});}catch(e){}
+  function fail(m,el){err.textContent=m;err.hidden=false;if(el)try{el.focus();}catch(e){}}
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();err.hidden=true;
+    var name=(document.getElementById('d-name').value||'').trim();
+    var phone=(document.getElementById('d-phone').value||'').trim().replace(/[^\d+]/g,'').replace(/^\+/,'').replace(/^00/,'');
+    if(phone.indexOf('972')===0&&phone.length>=11)phone='0'+phone.slice(3);
+    var email=(document.getElementById('d-email').value||'').trim().toLowerCase();
+    if(name.length<2)return fail('איך קוראים לך? שם מלא בבקשה.',document.getElementById('d-name'));
+    if(!/^0\d{8,9}$/.test(phone))return fail('הטלפון לא נראה תקין. 10 ספרות, למשל 050-0000000.',document.getElementById('d-phone'));
+    if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/.test(email))return fail('המייל לא נראה תקין. למשל name@gmail.com',document.getElementById('d-email'));
+    var q1=(document.getElementById('d-q1').value||'').trim().slice(0,400);
+    var o={first:name.split(' ')[0],name:name,phone:phone,email:email};
+    try{localStorage.setItem('mi_contact',JSON.stringify({name:name,phone:phone,email:email}));}catch(x){}
+    if(document.getElementById('d-hp').value){showCal(o);return;}
+    btn.disabled=true;var old=btn.textContent;btn.textContent='רגע, שומרת לך מקום...';
+    var payload=Object.assign({name:name,phone:phone,email:email,q1:q1,source:SRC,page:'mabat'},utm);
+    var fin=false;
+    function finish(res){if(fin)return;fin=true;o.fid=(res&&res.fid)||'';store(o);btn.disabled=false;btn.textContent=old;
+      try{if(window.fbq)fbq('track','Lead',{content_name:'mabat-dafni'});}catch(e){}
+      showCal(o);}
+    var to=setTimeout(function(){finish({});},8000);
+    fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),keepalive:true})
+      .then(function(r){return r.json().catch(function(){return{ok:r.ok};});})
+      .then(function(res){clearTimeout(to);
+        if(res&&res.ok===false&&res.error==='invalid'){fin=true;btn.disabled=false;btn.textContent=old;return fail('משהו בפרטים לא תקין. בדקי את השם והטלפון.',document.getElementById('d-phone'));}
+        finish(res);})
+      .catch(function(){clearTimeout(to);finish({});});
   });
 })();
 </script>
