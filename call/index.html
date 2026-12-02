@@ -1732,6 +1732,59 @@ window.PAID=!window.RET&&/[?&]utm_medium=paid(&|$)/.test(location.search);if(win
   <a class="btn go" data-cta="sticky" href="#join" tabindex="-1" data-paid="אני רוצה לקבוע שיחה קצרה, בלי עלות">אני רוצה לשריין מקום למחזור הקרוב</a>
 </div>
 
+<!-- שאלות הכנה אחרי שקבעה עם דפני (2/12) → /livui/api/fit-more -->
+<style>
+.prep{margin-top:16px;text-align:right;display:flex;flex-direction:column;gap:14px;width:100%;box-sizing:border-box}
+.prep *{box-sizing:border-box}
+.prep .ph{background:#FFF0F6;border-radius:16px;padding:14px;font-size:16px;line-height:1.5;color:#17142E}
+.prep .ph b{display:block;font-size:18px;margin-bottom:2px}
+.prep label.q{display:block;font-weight:800;font-size:15.5px;color:#17142E;line-height:1.45}
+.prep textarea{display:block;width:100%;margin-top:6px;font-family:inherit;font-size:16px;padding:11px 13px;border:2px solid #F3C8DA;border-radius:14px;background:#fff;color:#17142E;resize:vertical;line-height:1.5;font-weight:400}
+.prep textarea:focus{outline:none;border-color:#FF5FA2}
+.prep .ch{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.prep .ch button{font-family:inherit;font-size:15px;font-weight:700;background:#FFF6EE;color:#17142E;border:2px solid #F3E3D6;border-radius:999px;padding:9px 14px;cursor:pointer}
+.prep .ch button.on{border-color:#FF5FA2;background:#FF5FA2;color:#fff}
+.prep .tip{font-size:14.5px;color:#4A4468;margin-top:6px}
+.prep .go{font-family:inherit;background:#FF4F8F;color:#fff;border:0;border-radius:18px;padding:15px 20px;font-size:18px;font-weight:900;cursor:pointer;width:100%}
+.prep .go:disabled{opacity:.7}
+.prep .thx{background:#E8FBF4;border-radius:16px;padding:14px;font-weight:800;color:#17142E;text-align:center}
+</style>
+<script>
+window.miPrep=function(el,o){
+  if(!el||el.querySelector('.prep')) return;
+  var API='https://academy.mominvest.co.il/livui/api/fit-more';
+  var Q=[
+    ['q8','t','מה הכי מטריד אותך כשאת חושבת על הכסף של המשפחה?','למשל: שאנחנו חוסכים כל חודש, ובסוף זה לא מצטבר לשום דבר'],
+    ['q4','t','מה עצר אותך עד היום מלעשות עם זה משהו?','למשל: לא ידעתי מאיפה מתחילים, ופחדתי לטעות'],
+    ['q6','t','דמייני שבעוד כמה שנים הכסף כבר עובד בשבילכם. מה הדבר הראשון שהיית רואה שהשתנה בחיים שלכם?','למשל: טיול משפחתי בלי לחשב כל שקל, לדעת שלכל ילד יש התחלה טובה'],
+    ['q3','c','כמה בערך תוכלי להפנות לזה בחודש?',['עד 500 ₪','500 עד 1,000 ₪','1,000 עד 2,000 ₪','מעל 2,000 ₪','עוד לא יודעת']],
+    ['q9','c','ההחלטה להצטרף היא שלך, או גם של בן הזוג?',['שלי','ביחד עם בן הזוג']]
+  ];
+  var box=document.createElement('div'); box.className='prep';
+  var h='<div class="ph"><b>רוצה שדפני תגיע לשיחה מוכנה, רק בשבילך?</b>כמה שאלות קצרות. אפשר לענות רק על חלק.</div>';
+  Q.forEach(function(q){
+    if(q[1]==='t') h+='<label class="q">'+q[2]+'<textarea data-k="'+q[0]+'" rows="2" maxlength="400" placeholder="'+q[3]+'"></textarea></label>';
+    else h+='<div><span class="q" style="font-weight:800;font-size:15.5px">'+q[2]+'</span><div class="ch" data-k="'+q[0]+'">'+q[3].map(function(v){return '<button type="button">'+v+'</button>';}).join('')+'</div>'+(q[0]==='q9'?'<p class="tip" hidden>מעולה. אם הוא יכול להצטרף לשיחה, זה הכי טוב, ככה שניכם שומעים הכל.</p>':'')+'</div>';
+  });
+  h+='<button type="button" class="go">שליחה לדפני 💌</button>';
+  box.innerHTML=h; el.appendChild(box);
+  box.querySelectorAll('.ch').forEach(function(g){ g.addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b) return;
+    var was=b.classList.contains('on'); g.querySelectorAll('button').forEach(function(x){x.classList.remove('on');}); if(!was) b.classList.add('on');
+    if(g.getAttribute('data-k')==='q9'){ var t=g.parentNode.querySelector('.tip'); if(t) t.hidden=!(b.classList.contains('on')&&b.textContent.indexOf('בן הזוג')>-1); }
+  });});
+  var go=box.querySelector('.go');
+  go.addEventListener('click',function(){
+    var p={fid:o.fid||'',phone:o.phone||''}, n=0;
+    box.querySelectorAll('textarea').forEach(function(t){ var v=(t.value||'').trim(); if(v){p[t.getAttribute('data-k')]=v.slice(0,400); n++;} });
+    box.querySelectorAll('.ch').forEach(function(g){ var b=g.querySelector('.on'); if(b){p[g.getAttribute('data-k')]=b.textContent; n++;} });
+    if(!n){ go.textContent='אפשר לענות לפחות על שאלה אחת 🙂'; setTimeout(function(){go.textContent='שליחה לדפני 💌';},2200); return; }
+    go.disabled=true; go.textContent='שולחת...';
+    function done(){ box.innerHTML='<div class="thx">תודה! דפני תקרא את זה לפני השיחה 🌸</div>'; }
+    fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(p),keepalive:true}).then(done).catch(done);
+  });
+};
+</script>
 <script>
 (function(){
   /* 1) העברת פרמטרי UTM ללינקי הסליקה */
@@ -1878,7 +1931,7 @@ window.PAID=!window.RET&&/[?&]utm_medium=paid(&|$)/.test(location.search);if(win
       try{ if(window.miHit) window.miHit('livui-premium-cal'); }catch(e){}
       scrollTo(cal,quiet);
     }
-    function showDone(o,quiet){ only(done); document.getElementById('doneName').textContent=o.first||''; scrollTo(done,quiet); }
+    function showDone(o,quiet){ only(done); document.getElementById('doneName').textContent=o.first||''; if(window.miPrep) window.miPrep(done,o); scrollTo(done,quiet); }
     var tb=document.getElementById('talkBtn');
     if(tb) tb.addEventListener('click',function(){ var o=load()||{}; o.cal=1; store(o); showCal(o); });
     window.addEventListener('message',function(e){
