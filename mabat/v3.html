@@ -129,6 +129,22 @@ footer{background:#17132f;color:#c9c4e0;font-size:.82rem;line-height:1.6;padding
 .clear{font-size:1rem;line-height:1.6;margin-top:22px;color:#d9d4f0}
 .close{text-align:center}.close .ask{padding:18px 0 0;color:#fff}
 .faq{margin-top:22px;display:grid;gap:10px}.ask{text-align:center;font-size:1rem;line-height:1.6}.ask a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.inside{overflow:hidden}
+.dev{border-radius:30px;border:6px solid #0e0c1f;background:#0e0c1f;overflow:hidden;box-shadow:0 0 0 2px #4a4280,0 30px 50px -20px rgba(0,0,0,.7)}
+.dev img{width:100%;display:block}
+.fan{position:relative;height:clamp(380px,100vw,500px);margin:34px auto 10px;max-width:440px}
+.fan .dev{position:absolute;top:0;width:47%}
+.fan .c{left:26.5%;z-index:3;top:0}
+.fan .l{left:3%;top:44px;transform:rotate(-9deg);z-index:1;opacity:.92}
+.fan .r{right:3%;top:44px;transform:rotate(9deg);z-index:2;opacity:.92}
+.fan::before{content:"";position:absolute;inset:18% 6% 0;background:radial-gradient(closest-side,rgba(247,86,146,.55),transparent);filter:blur(24px);z-index:0}
+.feats{display:grid;gap:14px;margin-top:20px}
+.feat{display:flex;gap:16px;align-items:center;background:rgba(255,255,255,.07);border-radius:24px;padding:14px}
+.feat:nth-child(even){flex-direction:row-reverse}
+.dev.sm{flex:none;width:118px;border-width:4px;border-radius:20px;aspect-ratio:9/13}
+.dev.sm img{height:100%;object-fit:cover;object-position:top}
+.feat h3{font-size:1.25rem;color:#fff}.feat p{margin-top:4px;line-height:1.45;color:#d9d4f0}
+.fine{font-size:.85rem;color:#a9a3c9;margin-top:16px;text-align:center}
 </style>
 <style>
 /* שני השלבים + דפני + טופס (2.12) */
@@ -272,17 +288,14 @@ fbq('init','1820166155346211');fbq('track','PageView');
   <div class="cta c"><a class="btn" data-cta="road" href="https://academy.mominvest.co.il/mukla/pay?g=jan&amp;cta=mabat-road">אני רוצה לשריין מקום</a></div>
 </div></section>
 
-<section class="navy"><div class="w">
+<section class="navy inside"><div class="w">
   <span class="tag">ככה זה נראה מבפנים</span>
-  <h2>נכנסת, ורואה בדיוק<br><span class="hl">מה הצעד הבא.</span></h2>
-  <p class="sub">שיעורים של 5 עד 10 דקות, מתי שנוח לך.</p></div>
-  <div class="phones" tabindex="0" role="group" aria-label="מסכים מהאזור האישי">
-    <figure><img src="../call/assets/inside-home.webp" width="500" height="1000" alt="מסך הבית: מה עושים היום"><figcaption>מה עושים היום</figcaption></figure>
-    <figure><img src="../call/assets/inside-week.webp" width="500" height="1000" alt="מסך השבוע: רשימת השיעורים"><figcaption>השבוע שלך</figcaption></figure>
-    <figure><img src="../call/assets/inside-lesson.webp" width="500" height="1000" alt="מסך שיעור קצר"><figcaption>שיעור קצר</figcaption></figure>
-    <figure><img src="../call/assets/inside-task.webp" width="500" height="1000" alt="מסך כלי לביצוע"><figcaption>ועושות תוך כדי</figcaption></figure>
-  </div>
-</section>
+  <h2>מערכת אחת<br><span class="hl">שמובילה אותך.</span></h2>
+  <p class="sub">האזור האישי שלך באפליקציה: השיעורים, המספרים והצעד הבא, במקום אחד.</p>
+  <div class="fan" aria-hidden="true"><div class="dev l"><img src="sys/lesson.webp" alt="" width="600" height="1298" loading="lazy"></div><div class="dev r"><img src="sys/networth.webp" alt="" width="600" height="1298" loading="lazy"></div><div class="dev c"><img src="sys/home.webp" alt="" width="600" height="1298" loading="lazy"></div></div>
+  <div class="feats"><div class="feat"><div class="dev sm"><img src="sys/home.webp" alt="" width="600" height="1298" loading="lazy"></div><div><h3>מה עושים היום</h3><p>נכנסת, ורואה בדיוק את הצעד הבא שלך. אחד. בלי לזכור ובלי לחפש.</p></div></div><div class="feat"><div class="dev sm"><img src="sys/lesson.webp" alt="" width="600" height="1298" loading="lazy"></div><div><h3>שיעור קצר</h3><p>5 עד 10 דקות, מתי שנוח לך. ואחרי כל שיעור, פעולה אחת.</p></div></div><div class="feat"><div class="dev sm"><img src="sys/networth.webp" alt="" width="600" height="1298" loading="lazy"></div><div><h3>ההון שלך, במקום אחד</h3><p>כל מה שיש לך ומה שאת חייבת, בתמונה אחת. ככה רואים אותו גדל.</p></div></div><div class="feat"><div class="dev sm"><img src="sys/cashflow.webp" alt="" width="600" height="1298" loading="lazy"></div><div><h3>התזרים החודשי</h3><p>כמה נכנס, כמה יצא, וכמה נשאר לבנות ממנו נכסים.</p></div></div></div>
+  <p class="fine">המסכים הם הדמיה, עם משתתפת ונתונים לדוגמה.</p>
+</div></section>
 
 <section class="mint"><div class="w">
   <span class="tag">בסוף החודשיים</span>
