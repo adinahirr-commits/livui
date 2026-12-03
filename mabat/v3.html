@@ -106,7 +106,7 @@ footer{background:#17132f;color:#c9c4e0;font-size:.82rem;line-height:1.6;padding
 .faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:#f75692;font-size:1.5rem;line-height:1}
 .faq details[open] summary::after{content:"–"}.faq details p{margin-top:10px;line-height:1.65}
 .ask{text-align:center;padding:0 22px 44px;font-size:1rem;line-height:1.6}.ask a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
-.hv{margin:28px auto 0;border-radius:26px;overflow:hidden;background:#000;box-shadow:0 20px 40px -20px rgba(0,0,0,.7);aspect-ratio:16/9}.hv video{width:100%;height:100%;object-fit:cover;display:block}
+.hv{position:relative;margin:28px auto 0;border-radius:26px;overflow:hidden;background:#000;box-shadow:0 20px 40px -20px rgba(0,0,0,.7);aspect-ratio:16/9}.vspeed{position:absolute;top:10px;left:10px;z-index:3;display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(25,26,46,.72);direction:ltr}.vspeed button{font:inherit;font-weight:800;font-size:13px;border:0;background:transparent;color:#fff;border-radius:999px;padding:0 10px;min-width:40px;min-height:32px;cursor:pointer;-webkit-tap-highlight-color:transparent}.vspeed button[aria-pressed="true"]{background:#f75692}.vspeed button:focus-visible{outline:2px solid #fff;outline-offset:1px}.hv video{width:100%;height:100%;object-fit:cover;display:block}
 .sub.sm{font-size:1.08rem;opacity:.9;margin-top:22px}.when2{font-weight:700;margin-top:12px;text-align:center;color:var(--rose)}
 .hero .cta{text-align:center}.gapt{margin-top:40px}
 .callout{background:var(--ink);color:#fff;border-radius:26px;padding:22px 24px;font-weight:900;font-size:1.35rem;line-height:1.35}
@@ -241,7 +241,7 @@ fbq('init','1820166155346211');fbq('track','PageView');
   <span class="tag">״אמא משקיעה״</span>
   <h1>איך כל אמא בישראל יכולה להפוך כמה מאות שקלים אבודים בחודש <span class="hl">להון של מיליונים</span></h1>
   <p class="sub">ולהיות זו שאומרת לילדים ״כן״. לחוג, ללימודים, לדירה הראשונה, ולטיול איתם בעולם.</p>
-  <div class="hv"><video controls playsinline preload="none" poster="../call/video/poster.jpg" controlslist="nodownload"><source src="../call/video/adi-livui-v2.mp4" type="video/mp4"></video></div>
+  <div class="hv" id="heroVideo"><video controls playsinline preload="none" poster="../call/video/poster.jpg" controlslist="nodownload"><source src="../call/video/shita.mp4" type="video/mp4"></video><div class="vspeed" id="vSpeed" role="group" aria-label="מהירות הסרטון"><button type="button" data-r="1" aria-pressed="true" aria-label="מהירות רגילה">1×</button><button type="button" data-r="1.5" aria-pressed="false">1.5×</button><button type="button" data-r="2" aria-pressed="false">2×</button></div></div>
   <p class="sub sm">תכנית של חודשיים שעוזרת לאמהות להתחיל להשקיע בשוק ההון בדרך הכי בטוחה שיש, בלי לסכן חסכונות, ובצורה אוטומטית שדורשת כמעט אפס התעסקות.</p>
   <div class="cta c"><a class="btn" data-cta="top" href="https://academy.mominvest.co.il/mukla/pay?g=jan&amp;cta=mabat-top">אני רוצה לשריין מקום למחזור הקרוב</a></div>
   <p class="when2" data-when>הקבוצה הקרובה מתחילה ביום ראשון, 27.12</p>
@@ -641,6 +641,17 @@ window.miPrep=function(el,o){
   if(j&&'IntersectionObserver' in window){new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){window.miHit&&miHit('mabat-price');o.disconnect()}})},{threshold:.3}).observe(j)}
   document.querySelectorAll('[data-cta]').forEach(function(a){a.addEventListener('click',function(){window.miHit&&miHit('mabat-pay');try{fbq('track','InitiateCheckout',{content_name:'livui-mabat'})}catch(e){}})});
   var d=document.querySelector('[data-cta-ask]');if(d)d.addEventListener('click',function(){window.miHit&&miHit('mabat-dafni')});
+})();
+</script>
+<script>
+/* כפתורי מהירות לסרטון בראש הדף: בחירה לפני הפעלה גם מפעילה; הדפדפן לפעמים מאפס מהירות בטעינה, אז מחילים שוב */
+(function(){var w=document.getElementById('heroVideo');if(!w)return;var v=w.querySelector('video');if(!v)return;
+  var rate=1,sb=w.querySelectorAll('#vSpeed button');
+  function applyRate(){try{v.defaultPlaybackRate=rate;v.playbackRate=rate;}catch(e){}}
+  Array.prototype.forEach.call(sb,function(x){x.addEventListener('click',function(){rate=parseFloat(x.getAttribute('data-r'))||1;
+    Array.prototype.forEach.call(sb,function(y){y.setAttribute('aria-pressed',y===x?'true':'false');});applyRate();
+    if(v.paused){var pr=v.play();if(pr&&pr.catch)pr.catch(function(){});}});});
+  v.addEventListener('loadedmetadata',applyRate);v.addEventListener('play',applyRate);
 })();
 </script>
 </body>
