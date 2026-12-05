@@ -79,6 +79,10 @@ section,header{padding-block:50px}
 .team{display:grid;gap:10px;margin-top:26px}
 .tm{display:flex;gap:14px;align-items:center;background:#fff;color:var(--ink);border-radius:22px;padding:14px 16px}
 .tm p{line-height:1.35;font-size:1.02rem}.ic{flex:none;width:52px;height:52px;border-radius:17px;background:var(--ink);color:#fff;display:grid;place-items:center}.ic svg{width:26px;height:26px}
+.byl{margin:0 auto 14px;display:table;background:#FF4F8F;color:#fff;font-weight:800;border-radius:999px;padding:7px 18px;font-size:16px}
+.topq{max-width:430px;margin:26px auto 6px;display:flex;flex-direction:column;gap:12px}
+.topq p{margin:0 0 2px;font-weight:800;font-size:17px;text-align:center;opacity:.9}
+.topq img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 14px 30px -16px rgba(0,0,0,.55)}
 .strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;padding:28px 22px 16px;align-items:center}
 .was img{flex:0 0 min(290px,78vw);width:min(290px,78vw);border-radius:24px;scroll-snap-align:center;box-shadow:0 14px 30px -18px rgba(40,20,80,.5)}
 .vids{align-items:flex-start}.vids figure{margin:0;flex:0 0 220px;scroll-snap-align:center}
@@ -238,11 +242,17 @@ fbq('init','1820166155346211');fbq('track','PageView');
 <body>
 <main>
 <header class="navy hero"><div class="w">
+  <p class="byl" id="byL" hidden></p>
   <span class="tag">״אמא משקיעה״</span>
   <h1>איך כל אמא בישראל יכולה להפוך כמה מאות שקלים אבודים בחודש <span class="hl">להון של מיליונים</span></h1>
   <p class="sub">ולהיות זו שאומרת לילדים ״כן״. לחוג, ללימודים, לדירה הראשונה, ולטיול איתם בעולם.</p>
   <div class="hv" id="heroVideo"><video controls playsinline preload="none" poster="../call/video/poster.jpg" controlslist="nodownload"><source src="../call/video/shita.mp4" type="video/mp4"></video><div class="vspeed" id="vSpeed" role="group" aria-label="מהירות הסרטון"><button type="button" data-r="1" aria-pressed="true" aria-label="מהירות רגילה">1×</button><button type="button" data-r="1.5" aria-pressed="false">1.5×</button><button type="button" data-r="2" aria-pressed="false">2×</button></div></div>
   <p class="sub sm">תכנית של חודשיים שעוזרת לאמהות להתחיל להשקיע בשוק ההון בדרך הכי בטוחה שיש, בלי לסכן חסכונות, ובצורה אוטומטית שדורשת כמעט אפס התעסקות.</p>
+  <div class="topq"><p>מה כותבות לי מי שכבר בפנים</p>
+    <img src="proof/top-life.webp?v=1" width="881" height="240" alt="הודעה: בדיוק סיימתי שיחה עם אחי, חפרתי לו על הקורס שלך וכמה שזה שינה לי את החיים">
+    <img src="proof/top-system.webp?v=1" width="913" height="632" alt="הודעה: כל המערכת של אמא משקיעה שבנית מטורפת בעיניי. הכל היה לי סופר מונגש ומובן, עזר לי מעל ומעבר, באמת עד הסוף הכל היה מאה ממאה">
+    <img src="proof/top-advanced.webp?v=1" width="887" height="380" alt="הודעה: שתדעי שאני ממש מתבאסת שנגמר הקורס, ואם יהיה קורס למתקדמות אי פעם, תרשמי אותי ישר">
+  </div>
   <div class="cta c"><a class="btn" data-cta="top" href="https://academy.mominvest.co.il/mukla/pay?g=jan&amp;cta=mabat-top">אני רוצה לשריין מקום למחזור הקרוב</a></div>
   <p class="when2" data-when>הקבוצה הקרובה מתחילה ביום ראשון, 27.12</p>
 </div></header>
@@ -348,7 +358,6 @@ fbq('init','1820166155346211');fbq('track','PageView');
   <p class="sub">האזור האישי שלך באפליקציה: השיעורים, המספרים והצעד הבא, במקום אחד.</p>
   <div class="fan" aria-hidden="true"><div class="dev l"><img src="sys/lesson.webp" alt="" width="600" height="1298" loading="lazy"></div><div class="dev r"><img src="sys/networth.webp" alt="" width="600" height="1298" loading="lazy"></div><div class="dev c"><img src="sys/home.webp" alt="" width="600" height="1298" loading="lazy"></div></div>
   <div class="feats"><div class="feat"><div class="dev sm"><img src="sys/home.webp" alt="" width="600" height="1298" loading="lazy"></div><div><h3>מה עושים היום</h3><p>נכנסת, ורואה בדיוק את הצעד הבא שלך. אחד. בלי לזכור ובלי לחפש.</p></div></div><div class="feat"><div class="dev sm"><img src="sys/lesson.webp" alt="" width="600" height="1298" loading="lazy"></div><div><h3>שיעור קצר</h3><p>5 עד 10 דקות, מתי שנוח לך. ואחרי כל שיעור, פעולה אחת.</p></div></div><div class="feat"><div class="dev sm"><img src="sys/networth.webp" alt="" width="600" height="1298" loading="lazy"></div><div><h3>ההון שלך, במקום אחד</h3><p>כל מה שיש לך ומה שאת חייבת, בתמונה אחת. ככה רואים אותו גדל.</p></div></div><div class="feat"><div class="dev sm"><img src="sys/cashflow.webp" alt="" width="600" height="1298" loading="lazy"></div><div><h3>התזרים החודשי</h3><p>כמה נכנס, כמה יצא, וכמה נשאר לבנות ממנו נכסים.</p></div></div></div>
-  <figure class="pf"><img src="proof/system-love.webp" width="800" height="539" loading="lazy" alt="הודעה: שבנית מערכת מטורפת בעיניי, הכל היה סופר מונגש ומובן ומקסי מדהים"><figcaption>ומה אומרות מי שכבר בפנים</figcaption></figure>
   <p class="fine">המסכים הם הדמיה, עם משתתפת ונתונים לדוגמה.</p>
 </div></section>
 
@@ -504,13 +513,19 @@ fbq('init','1820166155346211');fbq('track','PageView');
   var q=new URLSearchParams(location.search);
   var dec=q.get('g')!=='jan' && Date.now()<Date.parse('2026-12-03T00:00:00+02:00');
   var all=function(s,f){document.querySelectorAll(s).forEach(f)};
+  // לינק של שגרירה (ambassador.py בפורטל): ?by=<שם פרטי> → "עומר שלחה לך את זה 🩷" בראש הדף
+  var by=(q.get('by')||'').replace(/[^\u0590-\u05FFa-zA-Z \-']/g,'').trim().slice(0,24);
+  if(by){var bl=document.getElementById('byL');if(bl){bl.textContent=by+' שלחה לך את זה 🩷';bl.hidden=false;}}
   if(dec){
     all('[data-price]',function(e){e.textContent='999 ₪ × 3'});
     all('[data-alt]',function(e){e.textContent='או תשלום אחד של 2,800 ₪'});
     all('[data-when]',function(e){e.textContent='קבוצת דצמבר התחילה ב-29.11, ואפשר להצטרף עד יום רביעי 2.12'});
   }
   all('[data-cta]',function(a){
-    a.href='https://academy.mominvest.co.il/mukla/pay?'+(dec?'':'g=jan&')+'cta=mabat-'+a.dataset.cta+(q.get('e')?'&e='+encodeURIComponent(q.get('e')):'');
+    // מאיפה הגיעה (ref מלינק אישי, למשל של שותפה, ו-utm) ומזהה הדפדפן עוברים לדף האישור בתשלום. שם היא משאירה מייל וטלפון,
+    // וככה רכישה בקארדקום משויכת ללינק שהביא אותה (attribution.py בפורטל).
+    var src='';['ref','utm_source','utm_medium','utm_campaign','utm_content','vid'].forEach(function(k){var v=q.get(k);if(!v){try{v=localStorage.getItem('mi_'+k)}catch(e){}}if(v&&!/^https?:/.test(v))src+='&'+k+'='+encodeURIComponent(v.slice(0,120));});
+    a.href='https://academy.mominvest.co.il/mukla/pay?'+(dec?'':'g=jan&')+'cta=mabat-'+a.dataset.cta+(q.get('e')?'&e='+encodeURIComponent(q.get('e')):'')+src;
   });
 })();
 </script>
