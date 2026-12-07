@@ -1574,15 +1574,16 @@ window.PAID=!window.RET&&/[?&]utm_medium=paid(&|$)/.test(location.search);if(win
     <h2 data-paid="קובעות שיחה קצרה עם דפני">שרייני את המקום שלך</h2>
     <p class="lead" data-paid="דפני מהצוות תעבור איתך על השאלות שלך, בלי עלות. לוקח דקה לקבוע.">3 צעדים ואת בפנים. לוקח דקה.</p>
     <ol class="steps3 nopaid" aria-label="3 צעדים ואת בפנים">
-      <li><b>1</b>משאירה שם, טלפון ומייל</li>
+      <li><b>1</b>משאירה שם וטלפון</li>
       <li><b>2</b>משלמת באתר מאובטח, או קובעת קודם שיחת התאמה עם דפני, בלי עלות</li>
       <li><b>3</b>ההקדמה נפתחת לך מיד אחרי התשלום, והגישה לאזור האישי מגיעה למייל</li>
     </ol>
     <form class="join-form" id="joinForm" novalidate>
       <label><span>השם שלך</span><input type="text" id="j-name" name="name" autocomplete="name" maxlength="80" placeholder="שם מלא" required></label>
       <label><span>הטלפון שלך</span><input type="tel" id="j-phone" name="phone" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="050-0000000" required></label>
-      <label><span>המייל שלך</span><input type="email" id="j-email" name="email" autocomplete="email" inputmode="email" maxlength="120" placeholder="name@gmail.com" dir="ltr" required></label>
-      <label><span>כדי שהשיחה תהיה ממוקדת עבורך, ספרי לי:<br>מה המצב שלך היום עם הכסף, ומה היית רוצה שיהיה אחרת? <small class="opt">לא חובה</small></span><textarea id="j-q1" name="q1" rows="3" maxlength="400" placeholder="למשל: יש לנו כסף בעו״ש ואני לא יודעת מה לעשות איתו, ורוצה שלילדים תהיה התחלה טובה"></textarea></label>
+      <!-- 7/12 עדי: "רק שם וטלפון". המייל נשאר שדה נסתר: מתמלא רק מקישור או מביקור קודם -->
+      <input type="hidden" id="j-email" name="email">
+      <!-- 7/12 עדי: "תוריד מהטופס" — השאלה הפתוחה ירדה; שאלות ההכנה נשאלות אחרי קביעת השיחה (miPrep) -->
       <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button type="submit" class="btn" id="joinBtn" data-cta="join-form" data-paid="לבחירת מועד לשיחה">ממשיכה להצטרפות</button>
       <p class="price-note nopaid"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M7 10V8a5 5 0 0 1 10 0v2h1a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h1zm2 0h6V8a3 3 0 0 0-6 0v2z" fill="currentColor"/></svg><b>3 × 1,213 ₪</b><span>· או תשלום אחד של 3,400 ₪ · תשלום מאובטח</span></p>
@@ -1969,10 +1970,10 @@ window.miPrep=function(el,o){
       if(phone.indexOf('972')===0&&phone.length>=11) phone='0'+phone.slice(3);
       if(name.length<2) return fail('איך קוראים לך? שם מלא בבקשה.',document.getElementById('j-name'));
       if(!/^0\d{8,9}$/.test(phone)) return fail('הטלפון לא נראה תקין. 10 ספרות, למשל 050-0000000.',document.getElementById('j-phone'));
-      if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/.test(email)) return fail('המייל לא נראה תקין. למשל name@gmail.com',document.getElementById('j-email'));
-      var q1=(document.getElementById('j-q1').value||'').trim().slice(0,400);
+      if(email && !/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/.test(email)) email='';
+      var q1el=document.getElementById('j-q1'), q1=q1el?(q1el.value||'').trim().slice(0,400):'';
       var o={first:name.split(' ')[0],name:name,phone:phone,email:email,t:Date.now()};
-      try{ localStorage.setItem('mi_contact',JSON.stringify({name:name,phone:phone,email:email})); }catch(x){}
+      try{ var pc=JSON.parse(localStorage.getItem('mi_contact')||'{}')||{}; localStorage.setItem('mi_contact',JSON.stringify({name:name,phone:phone,email:email||pc.email||''})); }catch(x){}
       if(form.querySelector('.hp').value){ (PAY_OPEN?showPay:showCal)(o); return; }
       btn.disabled=true; var old=btn.textContent; btn.textContent='רגע, שומרת לך מקום...';
       var payload=Object.assign({name:name,phone:phone,email:email,q1:q1,source:(window.RET?'premium-ret-next':'premium-next'),page:'livui-premium'},(window.miAttrib?window.miAttrib():{}),utm);
