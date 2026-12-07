@@ -1914,7 +1914,7 @@ window.miPrep=function(el,o){
     function load(){ try{ return JSON.parse(sessionStorage.getItem(KEY)||'null'); }catch(e){ return null; } }
     function noSticky(){ var s=document.getElementById('sticky'); if(s) s.style.display='none'; }
     function payHref(base,o){
-      try{ var u=new URL(base); if(o&&o.email) u.searchParams.set('e',o.email);
+      try{ var u=new URL(base); if(o&&o.email) u.searchParams.set('e',o.email); if(o&&o.phone) u.searchParams.set('phone',o.phone); /* 7/12: בלי זה דף 'רגע לפני התשלום' מבקש שוב טלפון */
         Object.keys(utm).forEach(function(k){ u.searchParams.set(k,utm[k]); }); return u.toString(); }catch(e){ return base; }
     }
     function only(el){ [form,step,cal,done].forEach(function(x){ if(x) x.hidden=(x!==el); }); noSticky(); }
