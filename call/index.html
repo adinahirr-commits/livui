@@ -2002,7 +2002,12 @@ window.miPrep=function(el,o){
   (function(){
     var OPEN_UNTIL=new Date('2026-12-20T23:59:00+02:00').getTime();
     if(Date.now()<=OPEN_UNTIL) return;
-    document.querySelectorAll('.grp-line').forEach(function(e){ e.textContent='מצטרפת עכשיו? ההקדמה נפתחת לך מיד אחרי התשלום'; });
+    /* עדי 13/12: הקבוצה הבאה 3.1, ב-3,400 ₪ (15 מקומות). הכפתורים כבר מובילים ל-/mukla/pay, שמתחלף לבד לדף התשלום של 3,400 */
+    window.MM_AFTER=true;
+    var NEXT=Date.now()<=new Date('2027-01-03T23:59:00+02:00').getTime() ? 'הקבוצה הבאה מתחילה ביום ראשון, 3.1' : 'מצטרפת עכשיו? ההקדמה נפתחת לך מיד אחרי התשלום';
+    document.querySelectorAll('.grp-line').forEach(function(e){ e.textContent=NEXT; });
+    var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null), n;
+    while((n=w.nextNode())){ if(n.nodeValue.indexOf('2,800 ₪')>-1) n.nodeValue=n.nodeValue.split('2,800 ₪').join('3,400 ₪'); }
   })();
 
   /* 7) מחשבון חיסכון מול השקעה */
@@ -2043,7 +2048,7 @@ window.miPrep=function(el,o){
         function nextPara(){
           if(k>=item.a.length){ done(); return; }
           var p=el('p'); b.appendChild(p);
-          var full=item.a[k++]; 
+          var full=item.a[k++]; if(window.MM_AFTER) full=full.split('2,800 ₪').join('3,400 ₪'); 
           if(reduce){ p.innerHTML=full; scrollEnd(); nextPara(); return; }
           // type plain text, then swap in the formatted html
           var tmp=el('div',null,full); var text=tmp.textContent; var c=0;
