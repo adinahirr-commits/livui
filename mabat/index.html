@@ -338,6 +338,8 @@ fbq('init','1820166155346211');fbq('track','PageView');
     all('[data-alt]',function(e){e.textContent='או תשלום אחד של 2,800 ₪'});
     all('[data-when]',function(e){e.textContent='קבוצת דצמבר התחילה ב-29.11, ואפשר להצטרף עד יום רביעי 2.12'});
   }
+  // כמו ב-/call (6c): אחרי 20.12 בלי תאריך שיתיישן
+  if(Date.now()>Date.parse('2026-12-20T23:59:00+02:00')){ all('[data-when]',function(e){e.textContent='מצטרפת עכשיו? ההקדמה נפתחת לך מיד אחרי התשלום'}); }
   all('[data-cta]',function(a){
     a.href='https://academy.mominvest.co.il/mukla/pay?'+''+'cta=mabat-'+a.dataset.cta+(q.get('e')?'&e='+encodeURIComponent(q.get('e')):'');
   });
