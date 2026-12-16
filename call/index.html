@@ -1612,7 +1612,7 @@ window.PAID=!window.RET&&/[?&]utm_medium=paid(&|$)/.test(location.search);if(win
       <p class="micro">הפרטים נשמרים אצלנו בלבד, כדי שנוכל לחזור אלייך אם משהו נתקע בדרך.</p>
     </form>
     <div class="pay-step" id="payStep" hidden>
-      <p class="pay-hi">תודה<span id="payName"></span> 💛 עוד צעד אחד והמקום שלך.</p>
+      <p class="pay-hi"><span id="payName"></span>תודה 💛 עוד צעד אחד והמקום שלך.</p>
       <p class="pay-when"><span class="grp-line">הקבוצה הקרובה מתחילה ביום ראשון, 20.12</span></p>
       <a class="btn" id="payBtn" data-cta="pay" data-pay="one" href="https://academy.mominvest.co.il/mukla/pay?cta=livui-call">לתשלום מאובטח</a>
       <p class="alt">2,800 ₪ · אפשר לחלק לעד 3 תשלומים</p>
@@ -1623,19 +1623,19 @@ window.PAID=!window.RET&&/[?&]utm_medium=paid(&|$)/.test(location.search);if(win
       </div>
     </div>
     <div class="pay-step" id="joinCal" hidden>
-      <p class="pay-hi"><span class="calName"></span>, בחרי מועד לשיחה עם דפני 🌸</p>
+      <p class="pay-hi"><span class="calName"></span>בחרי מועד לשיחה עם דפני 🌸</p>
       <p class="micro">השם, הטלפון והמייל כבר ממולאים. נשאר רק לבחור שעה.</p>
       <div id="calWidget" class="cal-widget"></div>
       <p class="micro" style="margin-top:12px">החלטת בינתיים? <a class="textlink" id="payBtn2" data-pay="one" href="https://academy.mominvest.co.il/mukla/pay?cta=livui-call-cal">אפשר להצטרף ישר כאן</a></p>
     </div>
     <div class="pay-step" id="joinLow" hidden>
-      <p class="pay-hi"><span class="lowName"></span>, תודה 💛</p>
+      <p class="pay-hi"><span class="lowName"></span>תודה 💛</p>
       <p>מה שהכי יעזור לך עכשיו זה להתחיל מהכסף שכבר מגיע לך. הכנתי לך מדריך חינמי שמראה איפה מחפשים כספים אבודים, ורוב הנשים מוצאות שם יותר ממה שחשבו.</p>
       <a class="btn" id="lowGuide" data-cta="low-guide" href="https://adinahirr-commits.github.io/mominvest-guides/guide1/?utm_source=livui-call&utm_medium=low-cap">למדריך החינמי</a>
       <p class="micro" style="margin-top:14px">ואם בכל זאת תרצי לדבר עם דפני, <a class="textlink" href="#join" id="lowCal">אפשר לקבוע שיחה כאן.</a></p>
     </div>
     <div class="pay-step" id="joinDone" hidden>
-      <p class="pay-hi"><span id="doneName"></span>, קבענו! 💛</p>
+      <p class="pay-hi"><span id="doneName"></span>קבענו! 💛</p>
       <p>דפני תתקשר אלייך בשעה שבחרת. אישור עם כל הפרטים מחכה לך במייל.</p>
     </div>
   </div>
@@ -1948,13 +1948,13 @@ window.miPrep=function(el,o){
     function scrollTo(el,quiet){ if(!quiet) try{ el.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){} }
     function showPay(o,quiet){
       only(step);
-      var pn=document.getElementById('payName'); if(pn) pn.textContent = o.first ? ' '+o.first : '';
+      var pn=document.getElementById('payName'); if(pn) pn.textContent = o.first ? o.first+', ' : '';
       ['payBtn','payBtn2'].forEach(function(id){ var a=document.getElementById(id); if(a) a.href=payHref(a.getAttribute('href'),o); });
       scrollTo(step,quiet);
     }
     function showCal(o,quiet){
       only(cal);
-      cal.querySelector('.calName').textContent=o.first||'';
+      cal.querySelector('.calName').textContent=o.first?o.first+', ':'';
       var intl='+972'+(o.phone||'').replace(/^0/,'');
       var qp={name:o.name,email:o.email,a1:intl,hide_gdpr_banner:'1',hide_event_type_details:'1',utm_source:'livui-call',utm_medium:(utm.utm_source||'site'),utm_content:o.fid||''};
       var url=CAL+'?'+Object.keys(qp).map(function(k){ return k+'='+encodeURIComponent(qp[k]||''); }).join('&');
@@ -1965,8 +1965,8 @@ window.miPrep=function(el,o){
       try{ if(window.miHit) window.miHit('livui-premium-cal'); }catch(e){}
       scrollTo(cal,quiet);
     }
-    function showDone(o,quiet){ only(done); document.getElementById('doneName').textContent=o.first||''; if(window.miPrep) window.miPrep(done,o); scrollTo(done,quiet); }
-    function showLow(o,quiet){ only(low); low.querySelector('.lowName').textContent=o.first||''; try{ if(window.miHit) window.miHit('livui-cap-low'); }catch(e){} scrollTo(low,quiet); }
+    function showDone(o,quiet){ only(done); document.getElementById('doneName').textContent=o.first?o.first+', ':''; if(window.miPrep) window.miPrep(done,o); scrollTo(done,quiet); }
+    function showLow(o,quiet){ only(low); low.querySelector('.lowName').textContent=o.first?o.first+', ':''; try{ if(window.miHit) window.miHit('livui-cap-low'); }catch(e){} scrollTo(low,quiet); }
     var lc=document.getElementById('lowCal'); if(lc) lc.addEventListener('click',function(ev){ ev.preventDefault(); var o=load()||{}; o.cal=1; o.low=0; store(o); showCal(o); });
     var tb=document.getElementById('talkBtn');
     if(tb) tb.addEventListener('click',function(){ var o=load()||{}; o.cal=1; store(o); showCal(o); });

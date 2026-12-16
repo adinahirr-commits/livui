@@ -563,7 +563,7 @@ window.miPrep=function(el,o){
     ['q9','c','ההחלטה להצטרף היא שלך, או גם של בן הזוג?',['שלי','ביחד עם בן הזוג']]
   ];
   var box=document.createElement('div'); box.className='prep';
-  var h='<div class="ph"><b>רוצה שדפני תגיע לשיחה מוכנה, רק בשבילך?</b>כמה שאלות קצרות. אפשר לענות רק על חלק.</div>';
+  var h='<div class="ph"><b>כדי להגיע הכי מוכנה לשיחה, הכנו שאלון קצרצר</b>אפשר לענות רק על חלק מהשאלות.</div>';
   Q.forEach(function(q){
     if(q[1]==='t') h+='<label class="q">'+q[2]+'<textarea data-k="'+q[0]+'" rows="2" maxlength="400" placeholder="'+q[3]+'"></textarea></label>';
     else h+='<div><span class="q" style="font-weight:800;font-size:15.5px">'+q[2]+'</span><div class="ch" data-k="'+q[0]+'">'+q[3].map(function(v){return '<button type="button">'+v+'</button>';}).join('')+'</div>'+(q[0]==='q9'?'<p class="tip" hidden>מעולה. אם הוא יכול להצטרף לשיחה, זה הכי טוב, ככה שניכם שומעים הכל.</p>':'')+'</div>';
@@ -605,7 +605,7 @@ window.miPrep=function(el,o){
   function load(){try{return JSON.parse(sessionStorage.getItem(KEY)||'null');}catch(e){return null;}}
   function only(el){[form,cal,done].forEach(function(x){x.hidden=(x!==el);});}
   function showCal(o,quiet){
-    only(cal);document.getElementById('dCalName').textContent=o.first||'';
+    only(cal);document.getElementById('dCalName').textContent=o.first?o.first+', ':'';
     var qp={name:o.name,email:o.email,a1:'+972'+(o.phone||'').replace(/^0/,''),hide_gdpr_banner:'1',hide_event_type_details:'1',
       utm_source:utm.utm_source||'mabat',utm_medium:'mabat',utm_campaign:utm.utm_campaign||'mabat',utm_content:o.fid||''};
     var url=CAL+'?'+Object.keys(qp).map(function(k){return k+'='+encodeURIComponent(qp[k]||'');}).join('&');
@@ -615,7 +615,7 @@ window.miPrep=function(el,o){
     if(window.Calendly)mount();else{var s=document.createElement('script');s.src='https://assets.calendly.com/assets/external/widget.js';s.async=true;s.onload=mount;s.onerror=mount;document.head.appendChild(s);}
     if(!quiet)try{cal.scrollIntoView({behavior:'smooth',block:'start'});}catch(e){}
   }
-  function showDone(o,quiet){only(done);document.getElementById('dDoneName').textContent=o.first||'';if(window.miPrep)window.miPrep(done,o);if(!quiet)try{done.scrollIntoView({behavior:'smooth',block:'center'});}catch(e){}}
+  function showDone(o,quiet){only(done);document.getElementById('dDoneName').textContent=o.first?o.first+', ':'';if(window.miPrep)window.miPrep(done,o);if(!quiet)try{done.scrollIntoView({behavior:'smooth',block:'center'});}catch(e){}}
   window.addEventListener('message',function(e){
     if(!e.data||typeof e.data!=='object'||e.data.event!=='calendly.event_scheduled')return;
     var o=load()||{};o.booked=1;store(o);
