@@ -1635,7 +1635,7 @@ window.PAID=!window.RET&&/[?&]utm_medium=paid(&|$)/.test(location.search);if(win
       <p class="micro" style="margin-top:14px">ואם בכל זאת תרצי לדבר עם דפני, <a class="textlink" href="#join" id="lowCal">אפשר לקבוע שיחה כאן.</a></p>
     </div>
     <div class="pay-step" id="joinDone" hidden>
-      <p class="pay-hi"><span id="doneName"></span>, השיחה נקבעה 💛</p>
+      <p class="pay-hi"><span id="doneName"></span>, קבענו! 💛</p>
       <p>דפני תתקשר אלייך בשעה שבחרת. אישור עם כל הפרטים מחכה לך במייל.</p>
     </div>
   </div>
@@ -1795,7 +1795,7 @@ window.miPrep=function(el,o){
     ['q9','c','ההחלטה להצטרף היא שלך, או גם של בן הזוג?',['שלי','ביחד עם בן הזוג']]
   ];
   var box=document.createElement('div'); box.className='prep';
-  var h='<div class="ph"><b>רוצה שדפני תגיע לשיחה מוכנה, רק בשבילך?</b>כמה שאלות קצרות. אפשר לענות רק על חלק.</div>';
+  var h='<div class="ph"><b>כדי להגיע הכי מוכנה לשיחה, הכנו שאלון קצרצר</b>אפשר לענות רק על חלק מהשאלות.</div>';
   Q.forEach(function(q){
     if(q[1]==='t') h+='<label class="q">'+q[2]+'<textarea data-k="'+q[0]+'" rows="2" maxlength="400" placeholder="'+q[3]+'"></textarea></label>';
     else h+='<div><span class="q" style="font-weight:800;font-size:15.5px">'+q[2]+'</span><div class="ch" data-k="'+q[0]+'">'+q[3].map(function(v){return '<button type="button">'+v+'</button>';}).join('')+'</div>'+(q[0]==='q9'?'<p class="tip" hidden>מעולה. אם הוא יכול להצטרף לשיחה, זה הכי טוב, ככה שניכם שומעים הכל.</p>':'')+'</div>';
