@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ההקלטה · איך לתת חצי מיליון לכל ילד</title>
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="ההקלטה · איך לתת חצי מיליון לכל ילד">
+<meta property="og:description" content="ההקלטה של ההדרכה מ-15.12 פתוחה עד ראשון 20.12 ב-22:00.">
+<meta property="og:image" content="https://academy.mominvest.co.il/static/replay/og-replay-620k.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<link rel="icon" href="https://academy.mominvest.co.il/static/icon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;500;700;800&display=swap">
+
+<!-- ═══ להחלפה כשהווידאו עולה (kit/post_1511.py עושה את זה) ═══
+     YT_ID   = מזהה הסרטון ביוטיוב (https://youtu.be/XXXXXXXXXXX → XXXXXXXXXXX)
+     HLS_URL = חלופה ליוטיוב: playlist של HLS (m3u8)
+     CLOSES  = רגע סגירת ההקלטה, שעון ישראל. הנגן יורד לבד; ההצעה נשארת.
+     SLUG    = שם ההקלטה במדידה (guide_events): SLUG לצפייה, SLUG-<data-t> לכל לחיצה.
+     עיצוב: כמו דף הליווי המוקלט /mukla (עדי 10/11: "כמו דף המוקלט + סרטון").
+-->
+<script>
+  var YT_ID   = "dotp18HkJh0";                             // ← מזהה יוטיוב של 15.12. אם מלא, הוא מנצח את HLS_URL
+  var HLS_URL = "";                             // ← חלופה: playlist של HLS (m3u8) כשאין יוטיוב
+  var CLOSES  = "2026-12-20T22:00:00+02:00";    // ← ההקלטה נסגרת: ראשון 20.12 22:00
+  var OFFER_AT = 0;                             // ← השנייה בהקלטה שבה מתחילה ההצעה (?t=offer מתחיל משם). 0 = מההתחלה
+  var SLUG    = "recording-1512-v3";               // ← שם ההקלטה במדידה
+  var LANDING = "https://academy.mominvest.co.il/mukla";       // דף הליווי המוקלט
+  var PAY     = "https://academy.mominvest.co.il/mukla/pay";   // סליקה ישירה (קארדקום) + רישום לחיצה לתור של דפני (עדי 25/11)
+  var CALL    = "https://calendly.com/daphneweiss1997/30min";  // שיחת ייעוץ עם דפני: רק בתחתית, למי שיש עוד שאלות (עדי 25/11)
+</script>
+
+<style>
+:root{
+  --canvas:#FBFAF7; --cream:#F6EFE4; --white:#FFFFFF; --night:#191A2E;
+  --ink:#191A2E; --ink-soft:#56586E; --muted:#6f7189; --line:#E8E2D6;
+  --pink:#E0408F; --pink-text:#B92A74; --pink-soft:#FCE6F1; --sage:#E7EEE2;
+  --f:"Noto Sans Hebrew","Heebo",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --t-xs:14px; --t-s:16px; --t-m:18px; --t-l:21px; --t-xl:clamp(27px,5.4vw,36px); --t-xxl:clamp(32px,7vw,48px);
+  --col:620px; --wide:820px; --r:18px;
+}
+html,body{direction:rtl}
+*{box-sizing:border-box}
+body{margin:0;background:var(--canvas);color:var(--ink);font-family:var(--f);font-size:var(--t-m);line-height:1.75;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+p{margin:0}
+h1,h2,h3{margin:0;font-weight:800;text-wrap:balance}
+.page{padding-inline:16px;overflow-x:clip}
+section{padding-block:64px}
+.col{max-width:var(--col);margin-inline:auto}
+.wide{max-width:var(--wide);margin-inline:auto}
+.band{margin-inline:-16px;padding-inline:16px}
+.b-white{background:var(--white)} .b-cream{background:var(--cream)} .b-night{background:var(--night);color:#F3F1EB}
+.hd{text-align:center;margin-bottom:30px}
+.eb{display:inline-block;font-size:var(--t-xs);font-weight:700;letter-spacing:.06em;color:var(--pink-text);margin-bottom:10px}
+.b-night .eb{color:#F5A3CB}
+.hd h2{font-size:var(--t-xl);line-height:1.3}
+.hd p{color:var(--ink-soft);margin-top:12px}
+.b-night .hd p{color:#C7C6D4}
+.lines{display:grid;gap:4px;font-size:var(--t-l);line-height:1.6;text-align:center}
+.lines .sp{height:14px}
+.lines b{font-weight:800}
+.b-night .lines{color:#E9E7F0}
+.act{display:grid;justify-items:center;gap:10px;margin-top:32px;text-align:center}
+.btn{display:inline-block;background:var(--pink);color:#fff;text-decoration:none;font-weight:800;font-size:19px;padding:17px 34px;border-radius:999px;box-shadow:0 14px 30px -16px rgba(224,64,143,.85);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.link2{font-weight:700;color:var(--pink-text)}
+.act small{font-size:var(--t-xs);color:var(--ink-soft)}
+.b-night .act small{color:#C7C6D4}
+.top{background:var(--night);color:#F3F1EB;text-align:center;font-size:15px;padding:10px 16px;margin-inline:-16px}
+.top b{color:#F5A3CB}
+/* hero + video */
+.hero{padding-block:36px 56px;text-align:center}
+.hero .tag{display:inline-block;background:var(--pink-soft);color:var(--pink-text);font-weight:800;font-size:15px;padding:6px 16px;border-radius:999px;margin-bottom:16px}
+.hero h1{font-size:var(--t-xxl);line-height:1.2}
+.hero h1 em{font-style:normal;color:var(--pink)}
+.player{margin-top:26px;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:8px;box-shadow:0 24px 50px -34px rgba(25,26,46,.55)}
+.video{position:relative;width:100%;aspect-ratio:16/9;background:var(--night);border-radius:12px;overflow:hidden}
+.video iframe,.video video{position:absolute;inset:0;width:100%;height:100%;border:0;background:var(--night)}
+.video .placeholder{position:absolute;inset:0;display:grid;place-items:center;padding:20px;color:#E9E7F0;font-weight:700;font-size:var(--t-l);line-height:1.5}
+.cc{font-size:var(--t-xs);color:var(--ink-soft);margin-top:12px}
+.timer{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:22px}
+.timer .lab{width:100%;font-weight:700;font-size:16px;color:var(--ink-soft)}
+.timer .u{background:var(--white);border:1px solid var(--line);border-radius:14px;min-width:66px;padding:6px 8px;text-align:center;font-variant-numeric:tabular-nums}
+.timer .u b{display:block;font-size:24px;line-height:1.2}
+.timer .u i{font-style:normal;font-size:13px;color:var(--muted)}
+.closed{display:none;margin-top:26px;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:28px 20px}
+.closed h2{font-size:var(--t-xl)}
+.closed p{color:var(--ink-soft);margin-top:10px}
+body.is-closed .player,body.is-closed .timer,body.is-closed .cc,body.is-closed .top .open{display:none}
+body.is-closed .closed{display:block}
+body:not(.is-closed) .top .shut{display:none}
+.who{display:grid;justify-items:center;gap:12px;text-align:center;margin-bottom:22px}
+.who img{width:132px;height:132px;border-radius:50%;object-fit:cover;border:4px solid var(--white);box-shadow:0 10px 26px -14px rgba(25,26,46,.55)}
+.who p{font-size:var(--t-m);color:var(--ink-soft)}
+.who b{color:var(--ink)}
+.mini{display:flex;align-items:center;justify-content:center;gap:12px;margin:16px 0 4px}
+.mini img{width:64px;height:64px;border-radius:50%;object-fit:cover}
+.mini span{font-weight:700;text-align:right;line-height:1.4}
+/* עדויות (מדף /call) */
+.vwall{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:700px){.vwall{grid-template-columns:1fr 1fr}}
+.vcard{display:block;background:var(--white);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;color:var(--ink);min-width:0}
+.vcard video{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:var(--night)}
+.vcard .cap{display:block;padding:10px 12px 12px;font-size:var(--t-xs);line-height:1.5;color:var(--ink-soft)}
+.vcard .cap b{display:block;color:var(--pink-text);font-size:15px;margin-bottom:2px}
+.shot{margin:0;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:8px;break-inside:avoid}
+.shot img{border-radius:12px;width:100%}
+.shot figcaption{font-size:var(--t-xs);color:var(--ink-soft);padding:9px 6px 3px;line-height:1.45}
+.shot figcaption b{color:var(--ink)}
+.wall{columns:2;column-gap:12px}
+.wall .shot{margin-bottom:12px}
+.cases{display:grid;gap:34px}
+.case{display:grid;gap:13px;padding-bottom:34px;border-bottom:1px solid var(--line)}
+.case:last-child{border-bottom:0;padding-bottom:0}
+.case .said{background:var(--pink-soft);border-radius:16px;padding:14px 18px;font-size:var(--t-s);line-height:1.6;color:var(--pink-text);font-weight:500;text-align:right}
+.case .why{font-size:var(--t-m);font-weight:700;line-height:1.55}
+.case .shot{width:100%;max-width:390px;margin-inline:auto}
+.morewall{margin-top:36px}
+.morewall summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:14px 22px;font-weight:700;font-size:var(--t-s)}
+.morewall summary::-webkit-details-marker{display:none}
+.morewall summary::after{content:"+";font-size:22px;color:var(--pink-text);font-weight:400;line-height:1}
+.morewall[open] summary::after{content:"−"}
+.morewall .wall{margin-top:18px}
+/* cards */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.cards{grid-template-columns:1fr}}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:18px;display:grid;gap:6px;align-content:start}
+.card .ic{font-size:26px;line-height:1}
+.card h3{font-size:19px;line-height:1.35}
+.card p{font-size:16px;color:var(--ink-soft);line-height:1.6}
+/* weeks */
+.weeks{display:grid;gap:12px}
+.wk{display:grid;grid-template-columns:76px 1fr;gap:14px;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}
+.wk img{width:76px;height:76px;object-fit:contain}
+.wk b{display:block;color:var(--pink-text);font-size:15px}
+.wk h3{font-size:19px}
+.wk p{font-size:16px;color:var(--ink-soft);line-height:1.55;margin-top:2px}
+/* yes / not */
+.two{display:grid;gap:14px}
+.box{border-radius:var(--r);padding:18px 20px}
+.box h3{font-size:19px;margin-bottom:10px}
+.box ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.box li{display:grid;grid-template-columns:26px 1fr;gap:6px;line-height:1.55;font-size:17px}
+.yes{background:var(--sage)} .yes li::before{content:"✓";font-weight:800;color:#2f6b3a}
+.how{background:var(--white);border:1px solid var(--line)} .how li::before{content:"✓";font-weight:800;color:var(--pink)}
+/* quotes */
+.q{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;text-align:right}
+.q p{font-weight:500;line-height:1.6}
+.q cite{display:block;font-style:normal;font-weight:700;font-size:var(--t-xs);color:var(--pink-text);margin-top:6px}
+.quotes{display:grid;gap:12px}
+/* price */
+.price{background:var(--white);border:2px solid var(--pink);border-radius:24px;padding:28px 22px;text-align:center}
+.price .amt{font-size:clamp(44px,10vw,60px);font-weight:800;line-height:1.1;margin-top:6px}
+.price .when{display:inline-block;margin-top:10px;background:var(--pink-soft);color:var(--pink-text);font-weight:800;padding:6px 16px;border-radius:999px}
+.price ul{list-style:none;margin:20px 0 0;padding:0;text-align:right;display:grid;gap:6px;font-size:16px}
+.price li::before{content:"✓ ";color:var(--pink);font-weight:800}
+.lock{font-size:var(--t-xs);color:var(--ink-soft);margin-top:10px}
+.dafni{margin-top:18px;font-size:17px;color:var(--ink-soft)}
+.dafni a{font-weight:800;color:var(--pink-text);text-decoration:none;white-space:nowrap}
+footer{padding:36px 0 110px;font-size:13.5px;color:var(--muted);line-height:1.6;text-align:center}
+footer .links{margin-top:10px;display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+/* sticky mobile bar */
+.sticky{position:fixed;inset-inline:0;bottom:0;background:rgba(255,255,255,.97);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:10px;z-index:20;transform:translateY(110%);transition:transform .25s}
+.sticky.on{transform:none}
+.sticky .btn{padding:12px 20px;font-size:16px}
+.sticky small{font-size:14px;color:var(--ink-soft);line-height:1.35}
+@media(min-width:900px){.sticky{display:none}}
+.diff{background:var(--white);border:1px solid var(--line)} .diff li::before{content:"○";font-weight:800;color:var(--muted)}
+.note{margin-top:16px;text-align:center;font-size:17px;color:var(--ink-soft)}
+/* מפת הליווי, בסגנון המדריכים (לילה ורוד, ~/mama-guide-style) */
+.jmap{--jn:#17142E;--jn2:#241E48;--jp:#FF5FA2;--jp2:#FFB3D4;--jm:#3DDBB0;--js:#FFC24B;--jk:#8AA6FF;
+  margin:6px 0 26px;border-radius:32px;padding:30px 20px 26px;color:#fff;position:relative;overflow:hidden;
+  background:radial-gradient(circle at 15% 8%,#5B2B7E 0%,transparent 50%),radial-gradient(circle at 90% 95%,#7A1F57 0%,transparent 45%),var(--jn2)}
+.jmap .jt{display:inline-flex;font-weight:800;font-size:14px;border-radius:999px;padding:6px 14px;background:rgba(255,95,162,.18);color:var(--jp2)}
+.jmap h3{font-size:clamp(26px,6vw,34px);font-weight:900;line-height:1.15;margin:12px 0 4px}
+.jmap h3 em{font-style:normal;color:var(--jp)}
+.jmap .jl{font-size:17px;opacity:.85;margin:0 0 20px}
+.road{position:relative;display:flex;flex-direction:column;gap:14px;padding-inline-start:46px}
+.road::before{content:"";position:absolute;inset-inline-start:19px;top:22px;bottom:30px;width:4px;border-radius:4px;
+  background:linear-gradient(var(--js),var(--jp) 30%,var(--jk) 55%,var(--jm) 80%,#fff)}
+.stn{position:relative;border-radius:22px;padding:14px 14px 14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1)}
+.stn .dot{position:absolute;inset-inline-start:-46px;top:12px;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-size:21px;box-shadow:0 0 0 5px var(--jn2)}
+.stn .k{display:block;font-weight:800;font-size:13px;letter-spacing:.02em}
+.stn h4{margin:2px 0 0;font-size:19px;font-weight:900;line-height:1.3}
+.stn p{margin:4px 0 0;font-size:15px;opacity:.82;line-height:1.5}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.chips span{display:flex;gap:7px;align-items:center;border-radius:14px;padding:8px 10px;font-size:14px;font-weight:700;line-height:1.3;background:rgba(255,255,255,.1)}
+.chips.c3{grid-template-columns:1fr}
+.out{display:inline-block;margin-top:10px;border-radius:999px;padding:5px 12px;font-size:14px;font-weight:800;color:var(--jn)}
+.s-in .dot{background:var(--js)} .s-in .k{color:var(--js)}
+.s-m1{background:rgba(255,95,162,.14);border-color:rgba(255,95,162,.35)} .s-m1 .dot{background:var(--jp)} .s-m1 .k{color:var(--jp2)} .s-m1 .out{background:var(--jp2)}
+.s-mt .dot{background:var(--jk)} .s-mt .k{color:var(--jk)}
+.s-m2{background:rgba(61,219,176,.13);border-color:rgba(61,219,176,.35)} .s-m2 .dot{background:var(--jm)} .s-m2 .k{color:var(--jm)} .s-m2 .out{background:var(--jm)}
+.s-end{background:#fff;color:var(--jn);border:0}
+.s-end .dot{background:#fff;color:var(--jn)} .s-end .k{color:#C2316F}
+.s-end svg{display:block;width:100%;height:auto;margin-top:8px}
+.s-end .gl{stroke-dasharray:420;stroke-dashoffset:420}
+.jmap.on .s-end .gl{animation:jdraw 2s .2s ease-out forwards}
+@keyframes jdraw{to{stroke-dashoffset:0}}
+.along{margin-top:18px;border-top:1px dashed rgba(255,255,255,.2);padding-top:14px}
+.along b{display:block;font-size:14px;color:var(--jp2);margin-bottom:8px}
+.along div{display:flex;flex-wrap:wrap;gap:8px}
+.along span{border-radius:999px;padding:6px 12px;font-size:14px;font-weight:700;background:rgba(255,255,255,.1)}
+.jmap .stn{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
+.jmap.on .stn{opacity:1;transform:none}
+.jmap.on .stn:nth-child(2){transition-delay:.12s}.jmap.on .stn:nth-child(3){transition-delay:.24s}.jmap.on .stn:nth-child(4){transition-delay:.36s}.jmap.on .stn:nth-child(5){transition-delay:.48s}
+@media(prefers-reduced-motion:reduce){.jmap .stn{opacity:1;transform:none}.jmap .gl{stroke-dashoffset:0!important;animation:none!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+
+/* ═══ v3 ═══ */
+.v3-prod{text-align:center;padding-block:56px 60px;background:radial-gradient(1000px 500px at 50% 0%,#2b2c52 0%,var(--night) 60%)}
+.v3-h{font-size:clamp(30px,6.4vw,50px);line-height:1.2;color:#fff;margin-top:4px}
+.v3-h em{font-style:normal;color:#F5A3CB}
+.v3-sub{color:#C7C6D4;font-size:var(--t-l);margin-top:12px}
+.v3-mock{width:100%;max-width:760px;margin:28px auto 8px;border-radius:22px;box-shadow:0 40px 80px -40px rgba(224,64,143,.7)}
+.v3-3{display:flex;justify-content:center;gap:12px;margin-top:22px;flex-wrap:wrap}
+.v3-3 div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:12px 18px;min-width:150px;display:grid;justify-items:center}
+.v3-3 span{font-size:26px}.v3-3 b{color:#fff;font-size:var(--t-m)}.v3-3 small{color:#C7C6D4;font-size:13px}
+.box8{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;background:var(--white);border-radius:24px;padding:18px;box-shadow:0 30px 60px -40px rgba(25,26,46,.35)}
+.box8 div{display:grid;justify-items:center;text-align:center;gap:2px;padding:16px 8px;border-radius:16px;background:var(--canvas)}
+.box8 i{font-style:normal;font-size:30px;width:58px;height:58px;display:grid;place-items:center;border-radius:50%;background:var(--pink-soft);margin-bottom:6px}
+.box8 b{font-size:var(--t-s);line-height:1.35}.box8 small{font-size:13px;color:var(--ink-soft);line-height:1.4}
+@media (max-width:700px){.box8{grid-template-columns:repeat(2,1fr)}}
+.phones{display:flex;justify-content:center;align-items:flex-end;gap:18px}
+.phones figure{margin:0;text-align:center;flex:0 1 220px}
+.phones .ph{border:9px solid var(--night);border-radius:34px;overflow:hidden;background:#000;box-shadow:0 30px 50px -30px rgba(25,26,46,.6);aspect-ratio:540/1100}
+.phones .ph img{width:100%;height:100%;object-fit:cover;object-position:top}
+.phones .mid{flex-basis:250px;transform:translateY(-18px)}
+.phones figcaption{margin-top:12px;font-weight:800;font-size:var(--t-s);line-height:1.4}
+.phones figcaption small{font-weight:500;color:var(--ink-soft);font-size:13px}
+@media (max-width:640px){.phones{gap:8px}.phones .ph{border-width:5px;border-radius:20px}.phones figcaption{font-size:13px}.phones figcaption small{display:none}.phones .mid{transform:translateY(-10px)}}
+.jars{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.jar-w{text-align:center}
+.jar{position:relative;width:96px;height:118px;margin:0 auto 12px;border:4px solid var(--night);border-top-width:0;border-radius:18px 18px 30px 30px;overflow:hidden;background:#fff}
+.jar .lid{position:absolute;top:0;left:-4px;right:-4px;height:12px;background:var(--night);border-radius:6px;z-index:2}
+.jar .liq{position:absolute;bottom:0;left:0;right:0}
+.j1 .liq{background:linear-gradient(#C9C8D8,#A9A8BA)}.j2 .liq{background:linear-gradient(#BFE3C8,#7FC394)}
+.j3 .liq{background:linear-gradient(#FFE3A3,#F5C04A)}.j4 .liq{background:linear-gradient(#F5A3CB,#E0408F)}
+.jar .jn{position:absolute;inset:0;display:grid;place-items:center;font-weight:900;font-size:34px;color:var(--night);z-index:1}
+.j4 .jn{color:#fff}.jar .grow{position:absolute;top:16px;left:8px;font-weight:900;color:var(--pink);font-size:20px;z-index:1}
+.jar-w h3{font-size:var(--t-m)}.jar-w small{display:block;color:var(--ink-soft);font-size:14px}
+@media (max-width:560px){.jars{grid-template-columns:repeat(2,1fr);gap:22px 10px}.jar{width:78px;height:96px}}
+.jar-you{text-align:center;margin-top:24px;font-size:var(--t-m)}
+.st8{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.st-ph{grid-column:1/-1;margin-top:10px}
+.st-ph span{display:inline-block;background:var(--night);color:#fff;font-weight:800;font-size:14px;border-radius:999px;padding:6px 14px}
+.st{display:grid;justify-items:center;text-align:center;gap:2px;background:var(--canvas);border:1px solid var(--line);border-radius:18px;padding:16px 10px}
+.st i{font-style:normal;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:19px;background:var(--pink-soft);color:var(--pink-text);margin-bottom:4px}
+.st b{font-size:var(--t-s);line-height:1.35}
+.st small{font-size:13px;font-weight:700;color:var(--pink-text)}
+.st.key{background:var(--night);border-color:var(--night)}.st.key b{color:#fff}.st.key i{background:var(--pink);color:#fff}.st.key small{color:#F5A3CB}
+.st8 .st:nth-child(7){grid-column:span 4}
+.st8 .st:nth-child(9),.st8 .st:nth-child(10){grid-column:span 1}
+.st8 .st:nth-child(11){grid-column:span 2}
+@media (max-width:560px){.st8{grid-template-columns:repeat(2,1fr)}.st8 .st:nth-child(7){grid-column:span 2}.st8 .st:nth-child(11){grid-column:span 2}}
+.bars{display:grid;gap:14px}
+.bar{display:grid;grid-template-columns:110px 1fr auto;gap:12px;align-items:center}
+.bl{font-weight:800;font-size:var(--t-s)}
+.bt{height:24px;border-radius:999px;overflow:hidden;display:block;background:rgba(255,255,255,.1)}
+.bf{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#F5A3CB,#E0408F)}
+.bf.f2{background:#C98AAE}.bf.f3{background:#8E90B0}
+.bar b{font-weight:900;min-width:92px;text-align:left;color:#fff}
+.bars.dark .bl{color:#E9E7F0}
+@media (max-width:480px){.bar{grid-template-columns:1fr auto}.bar .bt{grid-column:1/-1;order:3}}
+.quote{text-align:center;font-size:var(--t-l);font-weight:800;margin-top:26px;line-height:1.5}
+.fine{font-size:13px;color:var(--muted);text-align:center;margin-top:14px;line-height:1.6}
+.b-night .fine{color:#A9A8BA}
+.b-night .hd h2{color:#fff}
+.faq{display:grid;gap:10px}
+.faq details{background:var(--canvas);border:1px solid var(--line);border-radius:14px;padding:4px 18px}
+.faq summary{cursor:pointer;font-weight:800;font-size:var(--t-m);padding:12px 0;list-style:none;display:flex;justify-content:space-between;gap:10px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--pink);font-weight:900;font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq details p{padding-bottom:14px;font-size:var(--t-s);color:var(--ink-soft);line-height:1.7}
+</style>
+</head>
+<body>
+<div class="page">
+
+<div class="top"><span class="open">ההקלטה פתוחה עד <b>ראשון 20.12 ב-22:00</b></span><span class="shut">ההקלטה נסגרה · הקבוצה הבאה של הליווי מתחילה ב<b>יום ראשון, 3.1</b></span></div>
+
+<!-- 1. ההקלטה -->
+<section class="hero">
+  <div class="wide">
+    <span class="tag">ההקלטה של ההדרכה מ-15.12</span>
+    <h1>איך לתת חצי מיליון שקל<br><em>לכל ילד</em></h1>
+    <div class="player"><div class="video" id="video"><div class="placeholder">ההקלטה תעלה בדקות הקרובות 🩷</div></div></div>
+    <p class="cc">ההקלטה מתומללת: הכתוביות בעברית מופיעות אוטומטית, ואפשר לכבות אותן בכפתור CC שבנגן. אפשר לצפות בחלקים.</p>
+    <div class="timer" id="timer" aria-live="off">
+      <span class="lab">ההקלטה נסגרת בראשון 20.12 ב-22:00 · נשארו</span>
+      <span class="u"><b id="t-d">--</b><i>ימים</i></span>
+      <span class="u"><b id="t-h">--</b><i>שעות</i></span>
+      <span class="u"><b id="t-m">--</b><i>דקות</i></span>
+    </div>
+    <div class="closed">
+      <h2>ההקלטה נסגרה 💛</h2>
+      <p>תודה לכל מי שצפתה. הליווי של אמא משקיעה ממשיך: הקבוצה הבאה מתחילה ביום ראשון, 3.1.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2. הזמנה לשיחה -->
+<section class="band b-white">
+  <div class="col">
+    <div class="hd"><span class="eb">הליווי של אמא משקיעה</span><h2>רוצה לעשות את זה<br>יחד איתנו?</h2><p>הקבוצה הקרובה מתחילה ביום ראשון 20.12, וההקדמה נפתחת מיד אחרי ההצטרפות.</p></div>
+    <div class="act" style="margin-top:0">
+      <a class="btn" data-t="pay-top" href="https://academy.mominvest.co.il/mukla/pay">אני מצטרפת לליווי</a>
+      <small>מספר המקומות מוגבל</small>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ v3 · א. המוצר ═══ -->
+<section class="band b-night v3-prod" id="product">
+  <div class="wide">
+    <span class="eb">הליווי של אמא משקיעה</span>
+    <h2 class="v3-h">מכסף שיושב בעו״ש,<br>לכסף <em>מסודר ומושקע</em> שעובד לבד.</h2>
+    <p class="v3-sub">חודשיים. בקצב שלך. עם אנשי מקצוע לידך.</p>
+    <img class="v3-mock" src="https://academy.mominvest.co.il/static/mukla/img/mockup-inside.webp" alt="הליווי של אמא משקיעה: האפליקציה בטלפון, בטאבלט ובמחשב" width="1400" height="787" loading="lazy">
+    <div class="v3-3">
+      <div><span>📚</span><b>כל הידע</b><small>בשפה פשוטה</small></div>
+      <div><span>🧩</span><b>תוכנית שלך</b><small>מותאמת אישית</small></div>
+      <div><span>🚀</span><b>ביצוע בפועל</b><small>עד הוראת קבע</small></div>
+    </div>
+    <div class="act"><a class="btn" data-t="pay-product" href="https://academy.mominvest.co.il/mukla/pay">אני מצטרפת לליווי</a><small>מתחילות ביום ראשון 20.12 · 15 מקומות</small></div>
+  </div>
+</section>
+
+<!-- ═══ v3 · ב. מה בפנים ═══ -->
+<section class="band b-cream">
+  <div class="wide">
+    <div class="hd"><span class="eb">מה מקבלים</span><h2>הכל במקום אחד</h2></div>
+    <div class="box8">
+      <div><i>🎬</i><b>שיעורים קצרים</b><small>5–10 דקות ופעולה אחת</small></div>
+      <div><i>📱</i><b>האפליקציה שלך</b><small>כל המספרים והכלים</small></div>
+      <div><i>💬</i><b>עוזרת אישית בצ׳אט</b><small>זמינה בכל שעה</small></div>
+      <div><i>🤝</i><b>מתכננת פיננסית</b><small>פגישה אחת על אחת</small></div>
+      <div><i>🛡️</i><b>סוכן פנסיוני</b><small>פנסיה וביטוחים בסדר</small></div>
+      <div><i>📊</i><b>הרכב תיק אישי</b><small>מהמערכת של יועץ השקעות מוסמך</small></div>
+      <div><i>👭</i><b>קבוצת ווטסאפ</b><small>3 חודשים, מנוהלת</small></div>
+      <div><i>🎥</i><b>לייב חודשי עם עדי</b><small>ושנה של גישה לתכנים</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ v3 · ג. מבפנים ═══ -->
+<section class="band b-white">
+  <div class="wide">
+    <div class="hd"><span class="eb">ככה זה נראה מבפנים</span><h2>כל ערב, הצעד הבא<br>כבר מחכה לך</h2></div>
+    <div class="phones">
+      <figure><div class="ph"><img src="https://academy.mominvest.co.il/static/mukla/img/app-home.webp" alt="מסך הבית באפליקציה: המסע והצעד הבא" loading="lazy"></div><figcaption>המסע שלך<br><small>רואה איפה את, ומה הצעד הבא</small></figcaption></figure>
+      <figure class="mid"><div class="ph"><img src="https://academy.mominvest.co.il/static/mukla/img/app-start.webp" alt="כלי נקודת המוצא: שיעור קצר וכלי" loading="lazy"></div><figcaption>שיעור + כלי<br><small>לומדת, ומיד עושה</small></figcaption></figure>
+      <figure><div class="ph"><img src="https://academy.mominvest.co.il/static/mukla/img/app-safety.webp" alt="רשת הביטחון שלי: התמונה במספרים" loading="lazy"></div><figcaption>התוכנית שלך במספרים<br><small>הכרית, המסלול, הפנסיה</small></figcaption></figure>
+    </div>
+    <p class="fine">צילומי מסך מהאפליקציה, עם נתונים לדוגמה.</p>
+  </div>
+</section>
+
+<!-- ═══ v3 · ד. הכדים ═══ -->
+<section class="band b-cream" id="jars">
+  <div class="wide">
+    <div class="hd"><span class="eb">שיטת הכדים</span><h2>לכל שקל יש בית</h2><p>במקום שהכל יישב בעו״ש, הכסף מתחלק לארבעה, לפי מתי תצטרכי אותו.</p></div>
+    <div class="jars">
+      <div class="jar-w"><div class="jar j1"><span class="lid"></span><span class="liq" style="height:45%"></span><span class="jn">1</span></div><h3>עו״ש</h3><small>הכסף של החודש</small></div>
+      <div class="jar-w"><div class="jar j2"><span class="lid"></span><span class="liq" style="height:88%"></span><span class="jn">2</span></div><h3>כרית ביטחון</h3><small>לבלת״מים, ולשקט</small></div>
+      <div class="jar-w"><div class="jar j3"><span class="lid"></span><span class="liq" style="height:60%"></span><span class="jn">3</span></div><h3>מטרות קרובות</h3><small>חופשה, רכב, דירה</small></div>
+      <div class="jar-w"><div class="jar j4"><span class="lid"></span><span class="liq" style="height:72%"></span><span class="jn">4</span><span class="grow">↑</span></div><h3>טווח רחוק</h3><small>הילדים, הפרישה, החופש</small></div>
+    </div>
+    <p class="jar-you">בליווי את בונה <b>את הכדים שלך</b>, עם הסכומים שלך.</p>
+  </div>
+</section>
+
+<!-- ═══ v3 · ה. 8 המדרגות ═══ -->
+<section class="band b-white" id="steps">
+  <div class="wide">
+    <div class="hd"><span class="eb">חודשיים, 8 מדרגות</span><h2>מה את עושה,<br>ועם מה את יוצאת</h2></div>
+    <div class="st8">
+      <div class="st-ph"><span>חודש 1 · מבינה ומסדרת</span></div>
+      <div class="st"><i>1</i><b>ממפות</b><small>3 המספרים שלך</small></div>
+      <div class="st"><i>2</i><b>מגינות</b><small>כרית ביטחון</small></div>
+      <div class="st"><i>3</i><b>מחלקות</b><small>טבלת מטרות</small></div>
+      <div class="st"><i>4</i><b>משקיעות</b><small>טיוטת תוכנית</small></div>
+      <div class="st-ph"><span>באמצע · מתאימה אלייך</span></div>
+      <div class="st key"><i>5</i><b>פגישה עם מתכננת פיננסית</b><small>תוכנית אישית בדף אחד</small></div>
+      <div class="st-ph"><span>חודש 2 · עושה בפועל</span></div>
+      <div class="st"><i>6</i><b>סוכן פנסיוני</b><small>פנסיה מסודרת</small></div>
+      <div class="st"><i>7</i><b>פותחת תיק</b><small>על השם שלך</small></div>
+      <div class="st key"><i>8</i><b>מתחילה להשקיע</b><small>הוראת קבע שרצה</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ v3 · ו. למה עכשיו ═══ -->
+<section class="band b-night">
+  <div class="col">
+    <div class="hd"><span class="eb">למה עכשיו</span><h2>500 ₪ בחודש לילד,<br>מהלידה עד גיל 25:</h2></div>
+    <div class="bars dark">
+      <div class="bar"><span class="bl">מתחילה היום</span><span class="bt"><span class="bf" style="width:100%"></span></span><b>626,420 ₪</b></div>
+      <div class="bar"><span class="bl">מחכה שנתיים</span><span class="bt"><span class="bf f2" style="width:81.8%"></span></span><b>512,637 ₪</b></div>
+      <div class="bar"><span class="bl">מחכה 5 שנים</span><span class="bt"><span class="bf f3" style="width:60%"></span></span><b>376,007 ₪</b></div>
+    </div>
+    <p class="quote">כל שנה שמתחילות מוקדם,<br>עובדת בשבילה הכי הרבה.</p>
+    <p class="fine">המחשה: 7,000 ₪ בהתחלה ו-500 ₪ בחודש, 9% בשנה בממוצע, לפני מס ודמי ניהול. לא הבטחה לתשואה.</p>
+    <div class="act"><a class="btn" data-t="pay-now" href="https://academy.mominvest.co.il/mukla/pay">אני מצטרפת לליווי</a><small>מתחילות ביום ראשון 20.12 · 15 מקומות</small></div>
+  </div>
+</section>
+
+<!-- 6. עדויות וידאו (מדף /call) -->
+<section>
+  <div class="wide">
+    <div class="hd"><span class="eb">מהשטח</span><h2>תשמעי אותן.<br>הן היו בדיוק במקום שלך.</h2></div>
+    <div class="vwall">
+      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="https://livui.mominvest.co.il/call/assets/v-liat.webp"><source src="https://livui.mominvest.co.il/call/video/liat.mp4" type="video/mp4"></video><figcaption class="cap"><b>ליאת לנג</b>"פתח אותי ואת בעלי לעולם ההשקעות ושינה לנו את החיים."</figcaption></figure>
+      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="https://livui.mominvest.co.il/call/assets/v-liron.webp"><source src="https://livui.mominvest.co.il/call/video/liron.mp4" type="video/mp4"></video><figcaption class="cap"><b>לירון בצלאל</b>"בעלי ואני היום מחליטים על השקעות ביחד, ופעם הייתי עוצרת אותו רק כי פחדתי."</figcaption></figure>
+      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="https://livui.mominvest.co.il/call/assets/v-rotem.webp"><source src="https://livui.mominvest.co.il/call/video/rotem.mp4" type="video/mp4"></video><figcaption class="cap"><b>רותם</b>"הפקדתי גם לקרן השתלמות, גם לקופת גמל, וגם קנינו דירה להשקעה תוך כדי התכנית."</figcaption></figure>
+      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="https://livui.mominvest.co.il/call/video/roni.jpg"><source src="https://livui.mominvest.co.il/call/video/roni.mp4" type="video/mp4"></video><figcaption class="cap"><b>רוני אמסלם</b>שכירה במשאבי אנוש שהשפה הזאת הייתה "סינית" בשבילה. "מתחילת הקורס הכפלתי את החיסכון שלי פי שתיים, ואני ובן זוגי חוסכים כל חודש לדירה."</figcaption></figure>
+      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="https://livui.mominvest.co.il/call/assets/v-shoshi.webp"><source src="https://livui.mominvest.co.il/call/video/shoshi.mp4" type="video/mp4"></video><figcaption class="cap"><b>שושי</b>"הגדלתי הכנסות פי 2, קניתי דירה נוספת, והגשמתי חלומות."</figcaption></figure>
+      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="https://livui.mominvest.co.il/call/assets/v-hadar.webp"><source src="https://livui.mominvest.co.il/call/video/hadar.mp4" type="video/mp4"></video><figcaption class="cap"><b>הדר גלזר</b>"בעלי ואני מדברים על כסף ומחליטים החלטות יחד."</figcaption></figure>
+      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="https://livui.mominvest.co.il/call/video/shira-yarhi.jpg"><source src="https://livui.mominvest.co.il/call/video/shira-yarhi.mp4" type="video/mp4"></video><figcaption class="cap"><b>שירה ירחי</b>"התלבטתי אם שווה לי להוציא כסף גם על הליווי… ובליווי התחלתי להשקיע, הוראת קבע קבועה שתרד לי כל חודש, בסכום שהוא נוח לי."</figcaption></figure>
+      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="https://livui.mominvest.co.il/call/assets/v-racheli.webp"><source src="https://livui.mominvest.co.il/call/video/racheli.mp4" type="video/mp4"></video><figcaption class="cap"><b>רחלי</b>"לא מאמינה שלא ידעתי את הדברים האלה לפני. כמה למדתי, אפילו רק בשיעור אחד."</figcaption></figure>
+      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="https://livui.mominvest.co.il/call/assets/v-shira.webp"><source src="https://livui.mominvest.co.il/call/video/shira.mp4" type="video/mp4"></video><figcaption class="cap"><b>שירה שרף</b>"איפה הייתי אז ואיפה אני היום. קניתי דירה לילדים שעוד אין לי."</figcaption></figure>
+      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="https://livui.mominvest.co.il/call/assets/v-aluma.webp"><source src="https://livui.mominvest.co.il/call/video/aluma.mp4" type="video/mp4"></video><figcaption class="cap"><b>אלומה</b>"מצאתי מעל 200 אלף ₪ שלא ידעתי שיש לי."</figcaption></figure>
+      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="https://livui.mominvest.co.il/call/video/adva.jpg"><source src="https://livui.mominvest.co.il/call/video/adva.mp4" type="video/mp4"></video><figcaption class="cap"><b>אדוה ובעלה</b>אחרי "דייט זוגי" על התזרים: "גילינו שאנחנו בתזרים החודשי בפלוס רציני."</figcaption></figure>
+      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="https://livui.mominvest.co.il/call/assets/v-noa.webp"><source src="https://livui.mominvest.co.il/call/video/noa.mp4" type="video/mp4"></video><figcaption class="cap"><b>נועה דולגין</b>"קניתי עוד דירה להשקעה שלא חשבתי בחיים שבכלל רלוונטית אליי."</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 6ב. צילומי מסך (מדף /call) -->
+<section class="band b-white" id="proof">
+  <div class="col">
+    <div class="hd"><span class="eb">צילומי מסך אמיתיים</span><h2>מה שמעסיק אותך בכסף, ומה קרה למישהי שהרגישה בדיוק כמוך</h2></div>
+    <div class="cases">
+      <div class="case">
+        <p class="said">"אני יודעת כבר כמה שנים שאני צריכה להתחיל להשקיע ואני עוד לא עשיתי את זה, ממקום של חוסר ידע והבנה, ואני פשוט דוחה ודוחה."</p>
+        <p class="why">הפחד להתחיל נעלם ברגע שמבינים את השפה, ומגלים שזה הרבה יותר פשוט ממה שחשבת.</p>
+        <figure class="shot"><img src="https://academy.mominvest.co.il/static/replay/wa-liat.webp" alt="הודעה של ליאת: כל הלחץ נובע מחוסר ידע" loading="lazy" width="800" height="473"><figcaption>ליאת: "בתור אחת שזה ממש הלחיץ אותה לפני: עכשיו אני מבינה שכל הלחץ נובע <b>רק מחוסר ידע.</b>"</figcaption></figure>
+      </div>
+      <div class="case">
+        <p class="said">"מה שהכי מעסיק אותי בכסף זה עצם העובדה שהוא מעסיק אותי כל הזמן."</p>
+        <p class="why">השקט מגיע ברגע שמפרקים את הכל לפעולות פשוטות, והכסף מפסיק לנהל לך את המחשבות.</p>
+        <figure class="shot"><img src="https://livui.mominvest.co.il/call/assets/new-wa/wa-new-05.webp" alt="הודעה: תחושת שליטה וביטחון" loading="lazy"><figcaption>"הקורס בקושי התחיל וכבר אני מרגישה שיש סדר. משימות נסבלות, שיביאו לי <b>תחושת שליטה וביטחון.</b>"</figcaption></figure>
+      </div>
+      <div class="case">
+        <p class="said">"הכי מעסיק אותי שאני חוסכת לא יעיל. יש כסף, אבל הוא בפק״מים ולא נותן עבודה."</p>
+        <p class="why">כשעושים סדר אמיתי בכל מה שכבר צברת, הכסף מפסיק לעמוד במקום ומתחיל לעבוד.</p>
+        <figure class="shot"><img src="https://livui.mominvest.co.il/call/assets/new-wa/wa-new-03.webp" alt="הודעה: סדר בכל הביטוחים, קרן פנסיה וקופת גמל" loading="lazy"><figcaption>אחרי הפגישה האישית: "איזה סדר עשה לנו! <b>סדר בכל הביטוחים, קרן הפנסיה וקופת הגמל.</b>"</figcaption></figure>
+      </div>
+    </div>
+    <details class="morewall">
+      <summary>לפתוח עוד 11 צילומי מסך</summary>
+      <div class="wall">
+        <figure class="shot"><img src="https://livui.mominvest.co.il/call/assets/wa-t-shira-hero.webp" alt="הודעה של שירה: איפה הייתי לפני שנה" loading="lazy"><figcaption>שירה: "איפה הייתי לפני שנה, בלי שום הבנה והתנהלות נכונה. <b>היום אני יודעת כמה אני מוציאה וכמה אני מכניסה.</b>"</figcaption></figure>
+        <figure class="shot"><img src="https://livui.mominvest.co.il/call/assets/g11-haim.webp" alt="הודעה: השתנו לנו החיים" loading="lazy" width="800" height="999"><figcaption>"באמת <b>השתנו לנו החיים.</b>" וגם בעלה איתה בזה.</figcaption></figure>
+        <figure class="shot"><img src="https://livui.mominvest.co.il/call/assets/wa-t-livui.webp" alt="הודעה של רחלי אחרי הפגישה האישית" loading="lazy" width="800" height="1033"><figcaption>רחלי, אחרי הפגישה האישית: "<b>בהחלט ההשקעה הכי טובה שעשינו.</b> למדתי המון."</figcaption></figure>
+        <figure class="shot"><img src="https://livui.mominvest.co.il/call/assets/new-wa/wa-new-06.webp" alt="הודעה של זוג: דרך חדשה עם הכסף שלנו" loading="lazy"><figcaption>זוג: "למדנו המון. <b>כיף להתחיל דרך חדשה</b> בכל מה שקשור לכסף שלנו."</figcaption></figure>
+        <figure class="shot"><img src="https://livui.mominvest.co.il/call/assets/wa-t-meital.webp" alt="הודעה: הכל כל כך ברור" loading="lazy"><figcaption>"<b>הכל כל כך ברור ועוזר.</b> לא מאמינה שלא עשיתי את זה עד עכשיו."</figcaption></figure>
+        <figure class="shot"><img src="https://livui.mominvest.co.il/call/assets/new-wa/wa-new-08.webp" alt="הודעה: מרגישה יותר חכמה ויעילה" loading="lazy"><figcaption>אחרי הפגישה האישית: "עשה לי ממש סדר בסבלנות, וגיליתי שאני במסלולים טובים. <b>מרגישה יותר חכמה ויעילה.</b>"</figcaption></figure>
+        <figure class="shot"><img src="https://livui.mominvest.co.il/call/assets/new-wa/wa-new-10.webp" alt="הודעה: אחרי שתי פגישות מבינה דברים שהיו זרים ומפחידים" loading="lazy"><figcaption>"עברנו רק שתי פגישות, ו<b>סוף סוף מבינה</b> דברים שהרגישו לי כל כך זרים ומפחידים."</figcaption></figure>
+        <figure class="shot"><img src="https://livui.mominvest.co.il/call/assets/g12-aware.webp" alt="הודעה: שיניתי את התודעה" loading="lazy" width="800" height="524"><figcaption>"פתאום אני מבינה כמה אני לא מודעת… <b>איזה מזל שהצטרפתי!</b>"</figcaption></figure>
+        <figure class="shot"><img src="https://livui.mominvest.co.il/call/assets/new-wa/wa-new-07.webp" alt="הודעה: להקשיב בלי החרדה" loading="lazy"><figcaption>"משהו בשיעור של אתמול פתח לי סקרנות להקשיב <b>בלי החרדה שהייתה לי לפני.</b>"</figcaption></figure>
+        <figure class="shot"><img src="https://livui.mominvest.co.il/call/assets/wa-t-tama2.webp" alt="הודעה של תמה: משנה חיים" loading="lazy"><figcaption>תמה: "הקורס והליווי אחריו היו <b>סופר משמעותיים ובהחלט משנה חיים.</b>" והלכה ללמד את זה הלאה.</figcaption></figure>
+        <figure class="shot"><img src="https://livui.mominvest.co.il/call/assets/wa-t-group.webp" alt="הודעה: קבוצת בנות איכותית" loading="lazy"><figcaption>"מרגיש באמת שיש <b>קבוצת בנות איכותית וסביבה מקדמת.</b>"</figcaption></figure>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- ═══ חדש: מה שעובר לך בראש ═══ -->
+<section class="band b-white">
+  <div class="col">
+    <div class="hd"><span class="eb">רגע לפני שאת מחליטה</span><h2>מה שעובר לך בראש עכשיו</h2></div>
+    <div class="faq">
+      <details><summary>"אין לי עכשיו 500 ₪ לכל ילד"</summary><p>רוב המשפחות לא צריכות לחכות שההכנסה תגדל כדי להתחיל. כשההכנסה גדלה, בדרך כלל גדלות גם ההוצאות. מה שצריך זה מבנה, מתוך מה שכבר יש. אפשר להתחיל גם מ-50 ₪ בחודש: מה שעושה את ההבדל זה המבנה והזמן. ובמדרגה הראשונה בודקות איפה כבר יושב כסף שלא עובד בשבילך.</p></details>
+      <details><summary>"אני לא מבינה בזה כלום"</summary><p>מושלם. את לא צריכה להבין כמו אנליסטית, את צריכה לנהל כמו מנכ״לית. מפה פשוטה, החלטות שמתקבלות פעם אחת, ואנשי מקצוע לידך בביצוע. ומה בדיוק לקנות מגיע מהמערכת של יועץ השקעות מוסמך, אז לא צריך לנחש.</p></details>
+      <details><summary>"אין לי זמן לזה עכשיו"</summary><p>כאמא, הלו״ז רק נהיה עמוס יותר. בדיוק בשביל זה הליווי בנוי ככה: שיעורים של 5 עד 10 דקות, משימה אחת, בקצב שלך, ובסוף מנגנון אוטומטי. את לא נכנסת לעוד פרויקט, את יוצאת מפרויקט שנקרא "לחיות בערפל".</p></details>
+      <details><summary>"אני צריכה לדבר עם בעלי"</summary><p>מעולה שאתם מחליטים החלטות כאלה יחד. הרבה זוגות עוברים את הליווי ביחד, והוא מוזמן להיות שותף מלא. ואם הוא זה שמטפל בכסף אצלכם, את לא מחליפה אותו, את מצטרפת להנהלה. וכששניכם מדברים באותה שפה, ההחלטות נהיות קלות.</p></details>
+      <details><summary>"זה קבוצתי, ואני צריכה משהו אישי"</summary><p>הדרך משותפת, התוכנית שלך. יש פגישה אחת על אחת עם מתכננת פיננסית על המספרים שלך, והרכב תיק אישי לפי המטרות והסכומים שלך. כל אחת יוצאת עם תיק אחר.</p></details>
+      <details><summary>"אני מפחדת לטעות"</summary><p>בדיוק בשביל זה לא עושים את זה לבד: שיעור קצר, משימה אחת, 3 חודשים של מענה בקבוצת הווטסאפ, ולייב חודשי עם עדי. ומשקיעות רק במדרגה הרביעית, אחרי מפה, כרית וחלוקה, כדי שירידה בשוק לא תהפוך לבהלה.</p></details>
+      <details><summary>"אולי בקבוצה הבאה"</summary><p>מה יעלה לך יותר: תהליך מסודר עכשיו, או עוד שנתיים של דחייה? בדוגמה מההדרכה, שנתיים עולות לילד כ-114,000 ₪. הקבוצה מתחילה ביום ראשון 20.12, ויש בה 15 מקומות.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 5. מה מקבלים ומה לא -->
+<section class="band b-white">
+  <div class="col">
+    <div class="hd"><span class="eb">כדי שיהיה ברור</span><h2>מה מקבלים,<br>ואיך זה עובד</h2></div>
+    <div class="two">
+      <div class="box yes"><h3>מה מקבלים</h3><ul>
+        <li>חודש של תכנון: שיעורים קצרים וכלים באפליקציה, שבסופו יש לך טיוטת תוכנית.</li>
+        <li>פגישה אישית אחת על אחת עם מתכננת פיננסית, שמדייקת איתך את התוכנית על המספרים שלך.</li>
+        <li>חודש של ביצוע: פגישה עם סוכן פנסיוני, פתיחת תיק בשוק ההון, והרכב תיק אישי מהמערכת של יפתח וגנר, יועץ השקעות מוסמך.</li>
+        <li>3 חודשים בקבוצת ווטסאפ מנוהלת, לייב שאלות ותשובות חודשי בזום, ושנה של גישה לכל התכנים.</li>
+      </ul></div>
+      <div class="box diff"><h3>איך זה עובד, ומה לא</h3><ul>
+        <li>את לומדת מתי שנוח לך. אין מפגש לייב בכל שבוע, ופעם בחודש יש לייב שאלות ותשובות עם עדי.</li>
+        <li>הפגישה האישית היא תכנון פיננסי על המספרים שלך, והיא כלולה במחיר. היא לא ייעוץ השקעות.</li>
+        <li>הרכב התיק (מה בדיוק לקנות) מגיע מהמערכת של יועץ ההשקעות המוסמך. ההחלטה תמיד שלך.</li>
+      </ul></div>
+    </div>
+    <p class="note">כל הדרך, מהמספרים ועד הוראת הקבע, נמצאת כאן.</p>
+  </div>
+</section>
+
+<!-- 7. שיחת התאמה -->
+<section class="band b-cream" id="call">
+  <div class="col">
+    <div class="price">
+      <span class="eb">הליווי של אמא משקיעה</span>
+      <h2 style="font-size:var(--t-xl);line-height:1.3">מצטרפת לקבוצה של 20.12</h2>
+      <span class="when">מתחילות ביום ראשון 20.12 · 15 מקומות בלבד</span>
+      <ul>
+        <li>ההקדמה נפתחת מיד אחרי ההצטרפות</li>
+        <li>חודש תכנון, עם שיעורים קצרים וכלים באפליקציה</li>
+        <li>פגישה אישית עם מתכננת פיננסית</li>
+        <li>חודש ביצוע: סדר בתיק הפנסיוני, פתיחת תיק בשוק ההון, ומתחילות להשקיע</li>
+      </ul>
+      <div class="act" style="margin-top:22px">
+        <a class="btn" data-t="pay-box" href="https://academy.mominvest.co.il/mukla/pay">אני מצטרפת לליווי</a>
+        <a class="link2" data-t="landing" href="https://academy.mominvest.co.il/mukla">לכל הפרטים על הליווי</a>
+      </div>
+      <div class="mini" style="margin-top:26px"><img src="https://academy.mominvest.co.il/static/replay/dafni.webp" alt="" width="64" height="64"><span>יש לך שאלות נוספות?<br><a class="link2" data-t="call-box" href="https://calendly.com/daphneweiss1997/30min">כאן אפשר לתאם שיחת ייעוץ עם דפני</a></span></div>
+      <p class="dafni">מעדיפה לכתוב? דפני בווטסאפ: <a data-t="dafni" href="https://wa.me/972552471193?text=%D7%94%D7%99%D7%99%20%D7%93%D7%A4%D7%A0%D7%99%2C%20%D7%A6%D7%A4%D7%99%D7%AA%D7%99%20%D7%91%D7%94%D7%A7%D7%9C%D7%98%D7%94">055-247-1193</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="col">
+    אמא משקיעה · עדי סומך · עוסק מורשה 204151658 · mominvest10x@gmail.com<br>
+    עדי סומך ואמא משקיעה אינן בעלות רישיון לייעוץ השקעות, שיווק השקעות או ייעוץ פנסיוני, ואינן ממליצות על נייר ערך, קרן, מסלול או גוף ספציפי. מענה אישי בתחומים אלה ניתן בתוך התוכנית על ידי בעלי רישיון בלבד ובאחריותם. אין בליווי הבטחת תשואה, וכל החלטה על השקעה היא של המשתתפת בלבד.
+    <div class="links"><a href="https://academy.mominvest.co.il/mukla/terms">תקנון</a><a href="https://livui.mominvest.co.il/privacy.html">מדיניות פרטיות</a><a href="https://livui.mominvest.co.il/accessibility.html">הצהרת נגישות</a></div>
+    <div style="margin-top:8px">© 2026 אמא משקיעה · עדי סומך. כל הזכויות שמורות.</div>
+  </div>
+</footer>
+</div>
+<div class="sticky" id="sticky"><small><b>הקבוצה הקרובה</b><br>מתחילה ביום ראשון 20.12</small><a class="btn" data-t="pay-sticky" href="https://academy.mominvest.co.il/mukla/pay">אני מצטרפת</a></div>
+
+<script>
+(function(){
+  var deadline = new Date(CLOSES).getTime();
+  var dEl = document.getElementById('t-d'), hEl = document.getElementById('t-h'), mEl = document.getElementById('t-m');
+  var box = document.getElementById('video');
+  function pad(n){ return n < 10 ? '0' + n : '' + n; }
+  function closePage(){ document.body.classList.add('is-closed'); box.innerHTML = ''; }
+  function tick(){
+    var s = Math.floor((deadline - Date.now()) / 1000);
+    if (s <= 0) { if (!document.body.classList.contains('is-closed')) closePage(); return; }
+    dEl.textContent = Math.floor(s / 86400);
+    hEl.textContent = pad(Math.floor(s % 86400 / 3600));
+    mEl.textContent = pad(Math.floor(s % 3600 / 60));
+  }
+  // הווידאו נטען רק כל עוד ההקלטה פתוחה
+  if (deadline - Date.now() > 0) {
+    if (YT_ID) {
+      var fromOffer = OFFER_AT > 0 && /[?&]t=offer\b/.test(location.search);
+      if (fromOffer) { setTimeout(function(){ try{ window.recHit && window.recHit(SLUG + '-fromoffer'); }catch(e){} }, 1500); }
+      box.innerHTML = '<iframe src="https://www.youtube.com/embed/' + YT_ID +
+        '?rel=0&modestbranding=1&cc_load_policy=1&cc_lang_pref=iw&hl=iw' + (fromOffer ? '&start=' + OFFER_AT : '') + '" title="ההקלטה" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+    } else if (HLS_URL) {
+      box.innerHTML = '<video controls playsinline preload="metadata" title="ההקלטה"></video>';
+      var v = box.querySelector('video'), played = false;
+      v.addEventListener('play', function(){ if(!played){ played = true; try{ window.recHit && window.recHit(SLUG + '-play'); }catch(e){} } });
+      if (v.canPlayType('application/vnd.apple.mpegurl')) { v.src = HLS_URL; }
+      else {
+        var sc = document.createElement('script');
+        sc.src = 'https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js';
+        sc.onload = function(){
+          if (window.Hls && Hls.isSupported()) { var h = new Hls({maxBufferLength: 60}); h.loadSource(HLS_URL); h.attachMedia(v); }
+          else { box.innerHTML = '<div class="placeholder">הדפדפן הזה לא מנגן את ההקלטה. נסי לפתוח בכרום או בספארי.</div>'; }
+        };
+        sc.onerror = function(){ box.innerHTML = '<div class="placeholder">ההקלטה לא נטענה. רענני את הדף או נסי דפדפן אחר.</div>'; };
+        document.head.appendChild(sc);
+      }
+    }
+  } else { closePage(); }
+  tick(); setInterval(tick, 20000);
+
+  document.addEventListener('play', function(e){ document.querySelectorAll('video').forEach(function(v){ if (v !== e.target) v.pause(); }); }, true);
+  // הסרגל התחתון בטלפון מופיע אחרי שגוללים מעבר לנגן
+  var st = document.getElementById('sticky'), pl = document.querySelector('.hero');
+  if ('IntersectionObserver' in window && pl) {
+    new IntersectionObserver(function(es){ st.classList.toggle('on', !es[0].isIntersecting); }).observe(pl);
+  }
+})();
+</script>
+
+<script>
+  (function(){
+    var TRACK = "https://academy.mominvest.co.il/guide-hit";
+    var KEYS  = ['ref','utm_source','utm_medium','utm_campaign','utm_content'];
+    var q = new URLSearchParams(location.search), vid;
+    try {
+      vid = localStorage.getItem('mi_vid');
+      if(!vid){ vid = Date.now().toString(36) + Math.random().toString(36).slice(2,10); localStorage.setItem('mi_vid', vid); }
+      KEYS.forEach(function(k){ if(q.get(k)) localStorage.setItem('mi_'+k, q.get(k)); });
+    } catch(e){ vid = 'nostore'; }
+    function stored(k){ try { return localStorage.getItem('mi_'+k) || ''; } catch(e){ return ''; } }
+
+    // ביקון אחד. page הוא SLUG לצפייה, ו-SLUG-<data-t> לכל לחיצה.
+    function hit(page){
+      var p = new URLSearchParams();
+      p.set('page', page); p.set('guide', SLUG.replace(/-/g,'')); p.set('vid', vid || '');
+      KEYS.forEach(function(k){ var v = q.get(k) || stored(k); if(v) p.set(k, v); });
+      var b = p.toString();
+      try {
+        if(!navigator.sendBeacon || !navigator.sendBeacon(TRACK, new Blob([b], {type:'application/x-www-form-urlencoded'}))){
+          fetch(TRACK, {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:b, keepalive:true}).catch(function(){});
+        }
+      } catch(e){}
+    }
+    window.recHit = hit;
+    hit(SLUG);   // צפייה בדף
+
+    // כל כפתור: UTM של ההקלטה + ?e= (מהמייל) כדי שהלחיצה והרכישה ישויכו אליה, וביקון על הלחיצה
+    var me = q.get('e');
+    Array.prototype.forEach.call(document.querySelectorAll('[data-t]'), function(a){
+      var t = a.getAttribute('data-t');
+      var base = t.indexOf('call') === 0 ? CALL : (t.indexOf('pay') === 0 ? PAY : (t === 'landing' ? LANDING : ''));
+      if (base) {
+        var u = new URL(base);
+        u.searchParams.set('utm_source','recording'); u.searchParams.set('utm_medium','cta');
+        u.searchParams.set('utm_campaign', SLUG); u.searchParams.set('utm_content', t);
+        if (t.indexOf('pay') === 0) u.searchParams.set('cta', 'replay-' + t);
+        if (me && (t === 'landing' || t.indexOf('pay') === 0)) u.searchParams.set('e', me);   // קלנדלי לא צריך את המייל בכתובת
+        a.href = u.toString();
+      }
+      a.addEventListener('click', function(){ hit(SLUG + '-' + t); });
+    });
+  })();
+</script>
+<script>
+(function(){var m=document.getElementById('jmap');if(!m)return;
+ if(!('IntersectionObserver' in window)){m.classList.add('on');return;}
+ var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){m.classList.add('on');o.disconnect();}},{threshold:.15});o.observe(m);})();
+</script>
+</body>
+</html>
