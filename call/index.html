@@ -13,14 +13,14 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
 <meta property="og:site_name" content="אמא משקיעה">
-<meta property="og:title" content="״אמא משקיעה״ · מכמה מאות שקלים בחודש להון משפחתי">
+<meta property="og:title" content="״אמא משקיעה״ · שמרת בצד סכום כסף יפה. הגיע הזמן שיעבוד בשבילך">
 <meta property="og:description" content="חודש שבו בונים את התוכנית, פגישה אישית עם מתכננת פיננסית, וחודש שבו מבצעות. בסוף יש לך הוראת קבע להשקעה שרצה לבד.">
 <meta property="og:url" content="https://livui.mominvest.co.il/call/">
 <meta property="og:image" content="https://livui.mominvest.co.il/call/assets/og-call.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="״אמא משקיעה״ · מכמה מאות שקלים בחודש להון משפחתי">
+<meta name="twitter:title" content="״אמא משקיעה״ · שמרת בצד סכום כסף יפה. הגיע הזמן שיעבוד בשבילך">
 <meta name="twitter:description" content="חודש שבו בונים את התוכנית, פגישה אישית עם מתכננת פיננסית, וחודש שבו מבצעות. בסוף יש לך הוראת קבע להשקעה שרצה לבד.">
 <meta name="twitter:image" content="https://livui.mominvest.co.il/call/assets/og-call.jpg?v=2">
 <meta name="theme-color" content="#FBFAF7">
@@ -550,6 +550,15 @@ html.a11y-noanim *{animation:none!important;transition:none!important;scroll-beh
 .chat .q,.chat .b{margin-inline:auto}
 .chips{justify-content:center}
 .join-form label>span{display:block;text-align:center}
+.capq{border:0;margin:0;padding:0;display:grid;gap:8px}
+.capq legend{font-weight:700;font-size:.95rem;text-align:center;width:100%;margin-bottom:2px}
+.capq .caph{display:block;font-weight:400;font-size:.85rem;color:var(--muted,#666)}
+.capq .capopts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.capq .capopts label{display:flex;align-items:center;justify-content:center;min-height:50px;border:1.5px solid var(--line);border-radius:14px;background:var(--white);font-weight:700;font-size:1rem;cursor:pointer;padding:6px 8px;text-align:center}
+.capq .capopts input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;padding:0}
+.capq .capopts input:checked+span{color:var(--pink)}
+.capq .capopts label:has(input:checked){border-color:var(--pink);box-shadow:0 0 0 3px var(--pink-soft)}
+.capq .capnote{font-size:.82rem;text-align:center;margin:0;color:var(--muted,#666)}
 @media(max-width:600px){
   body{font-size:1.12rem;line-height:1.72}
   main small,main .lbl,main .when,main .tag,main .meet-lbl,main .online,.chatbox p,.chatbox small,.chat p,.chat small,.testi b,.bio span,.wa figcaption{font-size:.95rem!important}
@@ -955,11 +964,11 @@ window.PAID=!window.RET&&/[?&]utm_medium=paid(&|$)/.test(location.search);if(win
 <!-- ========== HERO ========== -->
 <section class="hero band-cream" id="top">
   <div class="wrap">
-    <h1 data-ret="הידע כבר אצלך.<br><span class=&quot;accent&quot;>מה שחסר זה סדר</span><br>על המספרים שלך">איך כל אמא בישראל יכולה להפוך כמה מאות שקלים אבודים בחודש<br><span class="accent">להון של מיליונים</span><br>ולסדר את העתיד של הילדים והמשפחה שלה</h1>
+    <h1 data-ret="הידע כבר אצלך.<br><span class=&quot;accent&quot;>מה שחסר זה סדר</span><br>על המספרים שלך">שמרת בצד סכום כסף יפה.<br><span class="accent">הגיע הזמן שיתחיל לייצר שפע</span><br>ורשת ביטחון אמיתית לילדים שלך</h1>
     <div class="cta-row paidonly"><a class="btn go" data-cta="hero-paid" href="#join">אני רוצה לקבוע שיחה קצרה, בלי עלות</a></div>
     <div class="vframe real vplayer hero-vid" id="heroVideo"><video playsinline preload="none" poster="video/poster.jpg" controlslist="nodownload noremoteplayback" disablepictureinpicture disableremoteplayback oncontextmenu="return false"><source src="video/shita.mp4" type="video/mp4"></video><button class="vstart" type="button" aria-label="להפעלת הסרטון של עדי, 6 דקות"><span class="vpb" aria-hidden="true"></span><span class="vlbl">לצפייה בסרטון</span></button><div class="vspeed" id="vSpeed" role="group" aria-label="מהירות הסרטון"><button type="button" data-r="1" aria-pressed="true" aria-label="מהירות רגילה">1×</button><button type="button" data-r="1.5" aria-pressed="false">1.5×</button><button type="button" data-r="2" aria-pressed="false">2×</button></div></div>
     <p class="brandline hero-brand">״אמא משקיעה״</p>
-    <p class="sub" data-ret="שיחה אישית אחת עם הצוות של אמא משקיעה: עוברות על מה שיש לך היום, מה המטרות, ומה הצעד הנכון הבא לך. בלי עלות ובלי התחייבות.">תכנית של חודשיים שעוזרת לנשים להתחיל להשקיע בשוק ההון בדרך הכי בטוחה שיש (כיום ב-2026) בלי לסכן חסכונות ובצורה אוטומטית שדורשת כמעט 0 התעסקות</p>
+    <p class="sub" data-ret="שיחה אישית אחת עם הצוות של אמא משקיעה: עוברות על מה שיש לך היום, מה המטרות, ומה הצעד הנכון הבא לך. בלי עלות ובלי התחייבות.">יש כל כך הרבה כסף שיושב ומעלה אבק. בחודשיים של תכנון וביצוע נסדר את מה שכבר יש לך, כדי שתישני סוף סוף בשקט.</p>
     <div class="cta-row"><a class="btn go" data-cta="hero" href="#join" data-ret="אני רוצה שיחת ייעוץ בלי עלות" data-paid="אני רוצה לקבוע שיחה קצרה, בלי עלות">אני רוצה לשריין מקום למחזור הקרוב</a></div>
     <p class="hero-grp nopaid"><span class="grp-line">הקבוצה הקרובה מתחילה ביום ראשון, 20.12</span></p>
   </div>
@@ -1018,12 +1027,12 @@ window.PAID=!window.RET&&/[?&]utm_medium=paid(&|$)/.test(location.search);if(win
 <!-- ========== מה אפשר היום ========== -->
 <section class="today band-pink">
   <div class="wrap">
-    <h2>היום נשים יכולות לסדר את המשפחה שלהן ואפילו לצבור הון של מאות אלפי שקלים רק מלקחת <mark>300 שקל בחודש</mark> שהן שמות על בגדים שהן לא צריכות, ולעשות הוראת קבע שלוקחת <mark>פחות מ-3 דקות</mark> לעשות.</h2>
+    <h2>במקום לתת ל<mark>עשרות אלפי שקלים</mark> שכבר שלך להעלות אבק בבנק, נגרום להם <mark>לעבוד</mark> בשביל העתיד של המשפחה.</h2>
     <div class="circle-one"><img src="../assets/ph-family.webp" alt="עדי, מני והבנות" width="900" height="1200" loading="lazy"></div>
     <p class="cape"><span>את יכולה להיות ״הגיבורת על״ של המשפחה,</span><span>זאת ששינתה את העתיד של המשפחה בלי לקחת ממה שיש היום…</span></p>
     <ul class="nots">
-      <li>את לא צריכה לגעת בכסף שיש לך ולבעלך בעובר ושב…</li>
-      <li>את לא צריכה לגעת בכסף שחסכתם לדירה…</li>
+      <li>את לא צריכה להפוך למומחית בשוק ההון…</li>
+      <li>את לא צריכה לשבת מול גרפים כל היום…</li>
       <li>את לא צריכה להצטמצם…</li>
     </ul>
     <div class="proof"><span class="proof-lbl">מהשטח</span><div class="proof-items two">
@@ -1583,6 +1592,17 @@ window.PAID=!window.RET&&/[?&]utm_medium=paid(&|$)/.test(location.search);if(win
       <label><span>הטלפון שלך</span><input type="tel" id="j-phone" name="phone" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="050-0000000" required></label>
       <!-- 7/12 עדי: "רק שם וטלפון". המייל נשאר שדה נסתר: מתמלא רק מקישור או מביקור קודם -->
       <input type="hidden" id="j-email" name="email">
+      <!-- 16/12 עדי: שאלת הון אחת. נשלחת כ-q2 (מוצג לדפני בכרטיס). Lead לפיקסל רק ל-100 אלף ומעלה -->
+      <fieldset class="capq" id="j-cap">
+        <legend>כמה כסף יש לך כרגע שלא נותן עבודה מספיק טובה?<span class="caph">(בחשבון הבנק, בחסכונות או בקופות שונות)</span></legend>
+        <div class="capopts">
+          <label><input type="radio" name="cap" value="1"><span>עד 50 אלף ₪</span></label>
+          <label><input type="radio" name="cap" value="2"><span>50–100 אלף ₪</span></label>
+          <label><input type="radio" name="cap" value="3"><span>100–300 אלף ₪</span></label>
+          <label><input type="radio" name="cap" value="4"><span>מעל 300 אלף ₪</span></label>
+        </div>
+        <p class="capnote">זה נשאר לגמרי בינינו, ונועד רק כדי שדפני תגיע מוכנה ומדויקת לשיחה שלך.</p>
+      </fieldset>
       <!-- 7/12 עדי: "תוריד מהטופס" — השאלה הפתוחה ירדה; שאלות ההכנה נשאלות אחרי קביעת השיחה (miPrep) -->
       <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button type="submit" class="btn" id="joinBtn" data-cta="join-form" data-paid="לבחירת מועד לשיחה">ממשיכה להצטרפות</button>
@@ -1607,6 +1627,12 @@ window.PAID=!window.RET&&/[?&]utm_medium=paid(&|$)/.test(location.search);if(win
       <p class="micro">השם, הטלפון והמייל כבר ממולאים. נשאר רק לבחור שעה.</p>
       <div id="calWidget" class="cal-widget"></div>
       <p class="micro" style="margin-top:12px">החלטת בינתיים? <a class="textlink" id="payBtn2" data-pay="one" href="https://academy.mominvest.co.il/mukla/pay?cta=livui-call-cal">אפשר להצטרף ישר כאן</a></p>
+    </div>
+    <div class="pay-step" id="joinLow" hidden>
+      <p class="pay-hi">תודה, <span class="lowName"></span> 💛</p>
+      <p>מה שהכי יעזור לך עכשיו זה להתחיל מהכסף שכבר מגיע לך. הכנתי לך מדריך חינמי שמראה איפה מחפשים כספים אבודים, ורוב הנשים מוצאות שם יותר ממה שחשבו.</p>
+      <a class="btn" id="lowGuide" data-cta="low-guide" href="https://adinahirr-commits.github.io/mominvest-guides/guide1/?utm_source=livui-call&utm_medium=low-cap">למדריך החינמי</a>
+      <p class="micro" style="margin-top:14px">ואם בכל זאת תרצי לדבר עם דפני, <a class="textlink" href="#join" id="lowCal">אפשר לקבוע שיחה כאן.</a></p>
     </div>
     <div class="pay-step" id="joinDone" hidden>
       <p class="pay-hi">נקבע, <span id="doneName"></span> 💛</p>
@@ -1902,7 +1928,7 @@ window.miPrep=function(el,o){
   /* 6b) טופס → /livui/api/fit (source=premium, כמו /call: התראה לדפני + הודעה אוטומטית
          למי שלא שילמה ולא קבעה שיחה תוך 20 דק') → שלב תשלום, או שיחה עם דפני */
   (function(){
-    var form=document.getElementById('joinForm'), step=document.getElementById('payStep'), cal=document.getElementById('joinCal'), done=document.getElementById('joinDone');
+    var form=document.getElementById('joinForm'), step=document.getElementById('payStep'), cal=document.getElementById('joinCal'), done=document.getElementById('joinDone'), low=document.getElementById('joinLow');
     var btn=document.getElementById('joinBtn'), err=document.getElementById('joinErr');
     if(!form||!step) return;
     var API='https://academy.mominvest.co.il/livui/api/fit', BOOKED='https://academy.mominvest.co.il/livui/api/fit-booked';
@@ -1918,7 +1944,7 @@ window.miPrep=function(el,o){
       try{ var u=new URL(base); if(o&&o.email) u.searchParams.set('e',o.email); if(o&&o.phone) u.searchParams.set('phone',o.phone); /* 7/12: בלי זה דף 'רגע לפני התשלום' מבקש שוב טלפון */
         Object.keys(utm).forEach(function(k){ u.searchParams.set(k,utm[k]); }); return u.toString(); }catch(e){ return base; }
     }
-    function only(el){ [form,step,cal,done].forEach(function(x){ if(x) x.hidden=(x!==el); }); noSticky(); }
+    function only(el){ [form,step,cal,done,low].forEach(function(x){ if(x) x.hidden=(x!==el); }); noSticky(); }
     function scrollTo(el,quiet){ if(!quiet) try{ el.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){} }
     function showPay(o,quiet){
       only(step);
@@ -1940,6 +1966,8 @@ window.miPrep=function(el,o){
       scrollTo(cal,quiet);
     }
     function showDone(o,quiet){ only(done); document.getElementById('doneName').textContent=o.first||''; if(window.miPrep) window.miPrep(done,o); scrollTo(done,quiet); }
+    function showLow(o,quiet){ only(low); low.querySelector('.lowName').textContent=o.first||''; try{ if(window.miHit) window.miHit('livui-cap-low'); }catch(e){} scrollTo(low,quiet); }
+    var lc=document.getElementById('lowCal'); if(lc) lc.addEventListener('click',function(ev){ ev.preventDefault(); var o=load()||{}; o.cal=1; o.low=0; store(o); showCal(o); });
     var tb=document.getElementById('talkBtn');
     if(tb) tb.addEventListener('click',function(){ var o=load()||{}; o.cal=1; store(o); showCal(o); });
     window.addEventListener('message',function(e){
@@ -1951,7 +1979,7 @@ window.miPrep=function(el,o){
       showDone(o);
     });
     /* ביקור חוזר באותה לשונית: חוזרות לשלב שבו היא עצרה, בלי לגלול */
-    var prev=load(); if(prev&&prev.first){ if(prev.booked) showDone(prev,true); else if(prev.cal||!PAY_OPEN) showCal(prev,true); else showPay(prev,true); }
+    var prev=load(); if(prev&&prev.first){ if(prev.booked) showDone(prev,true); else if(prev.low) showLow(prev,true); else if(prev.cal||!PAY_OPEN) showCal(prev,true); else showPay(prev,true); }
     /* מילוי אוטומטי מהקישור (?name=&phone=&email=) או מביקור קודם במכשיר */
     (function(){
       var q=new URLSearchParams(location.search), saved={}; try{ saved=JSON.parse(localStorage.getItem('mi_contact')||'{}')||{}; }catch(e){}
@@ -1970,18 +1998,23 @@ window.miPrep=function(el,o){
       if(phone.indexOf('972')===0&&phone.length>=11) phone='0'+phone.slice(3);
       if(name.length<2) return fail('איך קוראים לך? שם מלא בבקשה.',document.getElementById('j-name'));
       if(!/^0\d{8,9}$/.test(phone)) return fail('הטלפון לא נראה תקין. 10 ספרות, למשל 050-0000000.',document.getElementById('j-phone'));
+      var capEl=form.querySelector('input[name=cap]:checked'), cap=capEl?+capEl.value:0;
+      if(!cap) return fail('כמה כסף יש לך היום שלא עובד מספיק? בחרי טווח אחד.',document.getElementById('j-cap'));
+      var CAPT={1:'עד 50 אלף ₪',2:'50–100 אלף ₪',3:'100–300 אלף ₪',4:'מעל 300 אלף ₪'};
       if(email && !/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/.test(email)) email='';
       var q1el=document.getElementById('j-q1'), q1=q1el?(q1el.value||'').trim().slice(0,400):'';
-      var o={first:name.split(' ')[0],name:name,phone:phone,email:email,t:Date.now()};
+      var o={first:name.split(' ')[0],name:name,phone:phone,email:email,cap:cap,t:Date.now()};
       try{ var pc=JSON.parse(localStorage.getItem('mi_contact')||'{}')||{}; localStorage.setItem('mi_contact',JSON.stringify({name:name,phone:phone,email:email||pc.email||''})); }catch(x){}
       if(form.querySelector('.hp').value){ (PAY_OPEN?showPay:showCal)(o); return; }
       btn.disabled=true; var old=btn.textContent; btn.textContent='רגע, שומרת לך מקום...';
-      var payload=Object.assign({name:name,phone:phone,email:email,q1:q1,source:(window.RET?'premium-ret-next':'premium-next'),page:'livui-premium'},(window.miAttrib?window.miAttrib():{}),utm);
+      var payload=Object.assign({name:name,phone:phone,email:email,q1:q1,q2:'כסף שלא עובד מספיק: '+CAPT[cap]+(cap>=3?' 💎':''),source:(window.RET?'premium-ret-next':'premium-next'),page:'livui-premium'},(window.miAttrib?window.miAttrib():{}),utm);
       var fin=false;
       function finish(res){ if(fin) return; fin=true; o.fid=(res&&res.fid)||''; store(o);
-        try{ if(window.fbq) fbq('track','Lead',{content_name:'livui-premium'}); }catch(e){}
+        try{ if(window.fbq){ if(cap>=3) fbq('track','Lead',{content_name:'livui-premium',content_category:'cap'+cap}); else fbq('trackCustom','LeadLowCap',{content_name:'livui-premium',content_category:'cap'+cap}); } }catch(e){}
+        try{ if(window.miHit) window.miHit('livui-cap-'+cap); }catch(e){}
         try{ if(window.gtag) gtag('event','generate_lead',Object.assign({cta:'join-form'},utm)); }catch(e){}
         btn.disabled=false; btn.textContent=old;
+        if(cap===1){ o.low=1; store(o); showLow(o); return; }
         if(window.RET||window.PAID||!PAY_OPEN){ o.cal=1; store(o); showCal(o); } else showPay(o); }
       if(local){ finish({}); return; }
       var to=setTimeout(function(){ finish({}); },8000);
