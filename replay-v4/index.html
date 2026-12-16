@@ -179,6 +179,10 @@ body.is-closed .when,body.is-closed .seats,body.is-closed .sticky,body.is-closed
 .vplay{position:absolute;top:0;inset-inline:0;width:100%;aspect-ratio:4/5;border:0;background:linear-gradient(180deg,transparent 60%,rgba(25,26,46,.35));display:grid;place-items:center;cursor:pointer}
 .vplay::after{content:"";width:62px;height:62px;border-radius:50%;background:var(--pink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5.5v13l11-6.5z' fill='%23191A2E'/%3E%3C/svg%3E") 55% 50%/24px no-repeat;box-shadow:0 12px 26px -10px rgba(201,52,133,.7)}
 .vcard.playing .vplay{display:none}
+.msgs{columns:3;column-gap:14px;margin-top:36px}
+.msg{break-inside:avoid;margin:0 0 14px;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.msg img{width:100%}
+@media (max-width:820px){.msgs{columns:auto;display:flex;align-items:center;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-20px;padding:0 20px 12px;scrollbar-width:none}.msgs::-webkit-scrollbar{display:none}.msg{flex:0 0 82%;scroll-snap-align:center;margin:0}}
 .morebtn{display:block;margin:20px auto 0;background:#fff;border:1.5px solid var(--ink);border-radius:var(--pill);font:inherit;font-weight:800;font-size:16px;padding:12px 26px;cursor:pointer}
 .swipe{display:none;font-size:13.5px;color:var(--ink3);margin-top:6px}
 @media (max-width:820px){
@@ -408,6 +412,32 @@ footer .links{display:flex;gap:16px;justify-content:center;margin-top:8px}
     </div>
     <p class="swipe">החליקי לעוד עדויות ←</p>
     <p class="fine" style="margin-top:14px">חוויות אישיות של משתתפות. התוצאות של כל אחת שונות ואינן הבטחה.</p>
+  </div>
+</section>
+
+<!-- 5ב. הודעות מבוגרות -->
+<section class="center msgs-sec" style="padding-top:0">
+  <div class="wrap">
+    <span class="kick">מהווטסאפ שלי</span>
+    <h2 class="h2">ומה בוגרות כותבות לי</h2>
+    <div class="msgs">
+      <figure class="msg"><img src="img/wa/top-system.webp" alt="הודעה: חשוב לי לכתוב לך כי כל המערכת של אמא משקיעה שבנית מטורפת בעיניי. מקסי מדהים ועזר לי מעל ומעבר, באמת עד הסוף הכל היה מאה ממאה" width="913" height="632" loading="lazy"></figure>
+      <figure class="msg"><img src="img/wa/tax-47500.webp" alt="הודעה: קיבלתי הודעה שאני זכאית להחזר של 47,500 ש״ח" width="640" height="197" loading="lazy"></figure>
+      <figure class="msg"><img src="img/wa/zug.webp" alt="הודעה מזוג: בהחלט ההשקעה הכי טובה שעשינו. למדתי המון ושחר הרוויח שותפה לעניין הכלכלי" width="900" height="1163" loading="lazy"></figure>
+      <figure class="msg"><img src="img/wa/17205.webp" alt="הודעה: בזכות הקורס יצרתי קשר עם החזרי מס, ואתמול אני ובעלי קיבלנו 17,205 ש״ח לחשבון" width="900" height="1043" loading="lazy"></figure>
+      <figure class="msg"><img src="img/wa/top-life.webp" alt="הודעה: סיפרתי לו על הקורס שלך וכמה שזה שינה לי את החיים" width="881" height="240" loading="lazy"></figure>
+      <figure class="msg"><img src="img/wa/tama.webp" alt="הודעה: שמתי בקרן כספית סכום של 3 חודשי מחיה שלי, וזה עשה לי הרגשה כל כך טובה" width="900" height="1116" loading="lazy"></figure>
+      <figure class="msg"><img src="img/wa/openacc.webp" alt="הודעה: פתחתי קרן השתלמות, קרן פנסיה וקופת גמל להשקעה ממש היום" width="900" height="589" loading="lazy"></figure>
+      <figure class="msg"><img src="img/wa/tax-35000.webp" alt="הודעה: הנציגה מצאה לי זכאות של יותר מ-35,000 שקל" width="800" height="357" loading="lazy"></figure>
+      <figure class="msg"><img src="img/wa/haim.webp" alt="הודעה: באמת השתנו לנו החיים, ומה שכיף שזה גרם גם לבעלי להיות איתי בזה" width="900" height="1124" loading="lazy"></figure>
+      <figure class="msg"><img src="img/wa/tik.webp" alt="הודעה: מאז ההרצאה קיבלתי אומץ ופתחנו תיק בחברת השקעות ומשקיעים את כל הכסף שהצטבר בחיסכון ובעו״ש" width="900" height="765" loading="lazy"></figure>
+      <figure class="msg"><img src="img/wa/27000.webp" alt="הודעה: נכנס לנו 27,000 בזכות המענקים שמילאתי אחרי ההדרכה שלך" width="900" height="266" loading="lazy"></figure>
+      <figure class="msg"><img src="img/wa/thailand.webp" alt="הודעה: בעקבות הקורס השקענו כסף שסתם ישב וסיימנו עם הרכישה של דירה" width="900" height="772" loading="lazy"></figure>
+      <figure class="msg"><img src="img/wa/rich-kids.webp" alt="הודעה: גם הילדים שלי יהיו עשירים בזכותך" width="829" height="315" loading="lazy"></figure>
+      <figure class="msg"><img src="img/wa/top-advanced.webp" alt="הודעה: אני ממש מתבאסת שנגמר הקורס, ואם יהיה קורס למתקדמות תרשמי אותי ישר" width="887" height="380" loading="lazy"></figure>
+    </div>
+    <p class="swipe">החליקי לעוד הודעות ←</p>
+    <p class="fine" style="margin-top:14px">צילומי מסך של הודעות אמיתיות, בלי שמות. התוצאות של כל אחת שונות ואינן הבטחה.</p>
   </div>
 </section>
 
