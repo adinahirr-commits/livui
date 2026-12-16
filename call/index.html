@@ -1979,7 +1979,7 @@ window.miPrep=function(el,o){
       showDone(o);
     });
     /* ביקור חוזר באותה לשונית: חוזרות לשלב שבו היא עצרה, בלי לגלול */
-    var prev=load(); if(prev&&prev.first){ if(prev.booked) showDone(prev,true); else if(prev.low) showLow(prev,true); else if(prev.cal||!PAY_OPEN) showCal(prev,true); else showPay(prev,true); }
+    var prev=load(); if(prev&&prev.first){ if(prev.booked) showDone(prev,true); else if(prev.cal||!PAY_OPEN) showCal(prev,true); else showPay(prev,true); }
     /* מילוי אוטומטי מהקישור (?name=&phone=&email=) או מביקור קודם במכשיר */
     (function(){
       var q=new URLSearchParams(location.search), saved={}; try{ saved=JSON.parse(localStorage.getItem('mi_contact')||'{}')||{}; }catch(e){}
@@ -2014,7 +2014,6 @@ window.miPrep=function(el,o){
         try{ if(window.miHit) window.miHit('livui-cap-'+cap); }catch(e){}
         try{ if(window.gtag) gtag('event','generate_lead',Object.assign({cta:'join-form'},utm)); }catch(e){}
         btn.disabled=false; btn.textContent=old;
-        if(cap===1){ o.low=1; store(o); showLow(o); return; }
         if(window.RET||window.PAID||!PAY_OPEN){ o.cal=1; store(o); showCal(o); } else showPay(o); }
       if(local){ finish({}); return; }
       var to=setTimeout(function(){ finish({}); },8000);
