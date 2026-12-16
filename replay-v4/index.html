@@ -232,6 +232,22 @@ body.is-closed .when,body.is-closed .seats,body.is-closed .sticky,body.is-closed
 .pot{font-size:16px;font-weight:800;color:#F7A8CF;margin-bottom:6px}
 .slide input{width:100%;margin:12px 0 4px;accent-color:var(--pink);height:28px;cursor:pointer}
 .slide-hint{font-size:13.5px;color:#A3A2B6}
+.vs{display:grid;grid-template-columns:1fr 1.25fr;gap:12px;margin-top:10px;align-items:stretch}
+.vs>div{border-radius:22px;padding:18px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.vs small{font-size:15px;font-weight:800}
+.vs b{font-weight:900;line-height:1.1;white-space:nowrap;font-variant-numeric:tabular-nums}
+.vs span{font-size:13.5px}
+.vs-a{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
+.vs-a small{color:#E9E7F0}.vs-a b{font-size:clamp(26px,5vw,38px);color:#fff}.vs-a span{color:#A3A2B6}
+.vs-b{background:var(--pink);color:var(--ink)}
+.vs-b b{font-size:clamp(30px,6.4vw,52px)}.vs-b span{color:#3a1730}
+.ytab{width:100%;margin-top:18px;border-collapse:separate;border-spacing:0;border:1px solid rgba(255,255,255,.14);border-radius:18px;overflow:hidden;font-variant-numeric:tabular-nums}
+.ytab th{font-size:13.5px;font-weight:800;color:#A3A2B6;padding:10px 8px;background:rgba(255,255,255,.05)}
+.ytab td{padding:10px 8px;border-top:1px solid rgba(255,255,255,.1);font-weight:700;font-size:16px;color:#E9E7F0}
+.ytab td.g{color:var(--pink);font-weight:900}
+.ytab tr.hl td{background:rgba(239,85,165,.14);font-size:18px;font-weight:900;color:#fff}
+.ytab tr.hl td.g{color:var(--pink)}
+@media (max-width:520px){.vs{grid-template-columns:1fr}.ytab td{font-size:15px;padding:9px 5px}}
 .bars{display:grid;gap:16px;margin-top:34px;text-align:right}
 .bar{display:grid;grid-template-columns:120px 1fr 104px;gap:14px;align-items:center}
 .bar .bl{font-weight:800;font-size:16px;color:#E9E7F0}
@@ -482,15 +498,17 @@ footer .links{display:flex;gap:16px;justify-content:center;margin-top:8px}
       <input type="range" id="n-m" min="100" max="5000" step="50" value="1000">
       <span class="slide-hint">הזיזי ותראי מה קורה</span>
     </div>
-    <p class="pot">הפוטנציאל לילד אחד עד גיל 25</p>
-    <p class="hero-num" id="n-fv">-</p>
-    <div class="bars">
-      <div class="bar"><span class="bl">מתחילה היום</span><span class="bt"><span class="bf" id="n-b0" style="width:100%"></span></span><b id="n-v0">-</b></div>
-      <div class="bar"><span class="bl">בעוד שנתיים</span><span class="bt"><span class="bf f2" id="n-b2"></span></span><b id="n-v2">-</b></div>
-      <div class="bar"><span class="bl">בעוד 5 שנים</span><span class="bt"><span class="bf f3" id="n-b5"></span></span><b id="n-v5">-</b></div>
+    <p class="pot">עד שהילד בן 25</p>
+    <div class="vs">
+      <div class="vs-a"><small>סה״כ הסכום שתשימי מהכיס</small><b id="n-dep">-</b><span>אם רק חוסכים, זה מה שיש בסוף</span></div>
+      <div class="vs-b"><small>בהשקעה</small><b id="n-fv">-</b><span>אותו כסף בדיוק, מושקע</span></div>
     </div>
-    <p class="big">רק <span id="n-dep">-</span> ₪ מזה הן הפקדות.<br><em>כל השאר זה מה שהזמן מצמיח בשבילו, וכל שנה שמתחילים מוקדם יותר מוסיפה עוד.</em></p>
-    <p class="fine">בהנחת תשואה של 8% בשנה לפני מס רווחי הון.<br>*אין הבטחת תשואה, נועד להמחשה בלבד.<br>"בעוד שנתיים / 5 שנים" = מתחילה כשהילד בן 2 או 5, עד אותו גיל 25.</p>
+    <table class="ytab">
+      <thead><tr><th>אחרי</th><th>מהכיס</th><th>בהשקעה</th></tr></thead>
+      <tbody id="n-rows"></tbody>
+    </table>
+    <p class="big"><span id="n-gain">-</span> ₪ מזה הכסף הרוויח לבד.<br><em>זה כל ההבדל בין לחסוך לבין להשקיע.</em></p>
+    <p class="fine">בהנחת תשואה של 8% בשנה לפני מס רווחי הון.<br>*אין הבטחת תשואה, נועד להמחשה בלבד.</p>
     <a class="btn" data-t="pay-now" href="https://academy.mominvest.co.il/mukla/pay">אני מתחילה עכשיו</a>
   </div>
 </section>
@@ -608,7 +626,7 @@ footer .links{display:flex;gap:16px;justify-content:center;margin-top:8px}
   document.querySelectorAll('.vcard').forEach(function(c){ var v = c.querySelector('video'); v.controls = false;
     var b = document.createElement('button'); b.type = 'button'; b.className = 'vplay'; b.setAttribute('aria-label', 'לנגן את העדות');
     v.after(b); b.onclick = function(){ c.classList.add('playing'); v.controls = true; v.play(); }; });
-  // פסי ההזזה ב"למה עכשיו": סכום ראשוני + סכום חודשי, 8% בשנה עד גיל 25
+  // פסי ההזזה ב"למה עכשיו": מהכיס מול בהשקעה, 8% בשנה עד גיל 25
   (function(){
     var sp = document.getElementById('n-p'), sm = document.getElementById('n-m'); if (!sp || !sm) return;
     var used = false, r = 0.08 / 12;
@@ -616,12 +634,13 @@ footer .links{display:flex;gap:16px;justify-content:center;margin-top:8px}
     function f(n){ return Math.round(n).toLocaleString('en-US'); }
     function set(id, t){ document.getElementById(id).textContent = t; }
     function upd(u){
-      var P = +sp.value, M = +sm.value, a = fv(P, M, 300), b = fv(P, M, 276), c = fv(P, M, 240);
+      var P = +sp.value, M = +sm.value, a = fv(P, M, 300), d = P + M * 300, h = '';
       set('n-pv', f(P) + ' ₪'); set('n-mv', f(M) + ' ₪');
-      set('n-fv', f(a) + ' ₪'); set('n-v0', f(a) + ' ₪'); set('n-v2', f(b) + ' ₪'); set('n-v5', f(c) + ' ₪');
-      document.getElementById('n-b2').style.width = (b / a * 100) + '%';
-      document.getElementById('n-b5').style.width = (c / a * 100) + '%';
-      set('n-dep', f(P + M * 300));
+      set('n-dep', f(d) + ' ₪'); set('n-fv', f(a) + ' ₪'); set('n-gain', f(a - d));
+      [5,10,15,20,25].forEach(function(y){
+        h += '<tr' + (y === 25 ? ' class="hl"' : '') + '><td>' + y + ' שנים</td><td>' + f(P + M * y * 12) + ' ₪</td><td class="g">' + f(fv(P, M, y * 12)) + ' ₪</td></tr>';
+      });
+      document.getElementById('n-rows').innerHTML = h;
       if (u && !used) { used = true; try{ window.recHit && window.recHit(SLUG + '-slider-used'); }catch(e){} }
     }
     sp.addEventListener('input', function(){ upd(true); });
