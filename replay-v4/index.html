@@ -263,6 +263,11 @@ body.is-closed .when,body.is-closed .seats,body.is-closed .sticky,body.is-closed
 .faq summary::after{content:"";width:28px;height:28px;flex:none;border-radius:50%;background:var(--pinksoft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C93485' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/14px no-repeat;transition:transform .2s}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq details p{padding-bottom:18px;font-size:16px;color:var(--ink2);line-height:1.7}
+.calc{display:grid;grid-template-columns:1fr auto 1.4fr;gap:10px;align-items:center;margin:4px 0 14px;text-align:center}
+.calc span{background:var(--canvas);border:1px solid var(--line);border-radius:16px;padding:12px 10px;font-size:13.5px;color:var(--ink2);line-height:1.35}
+.calc span b{display:block;font-size:22px;font-weight:900;color:var(--ink);margin-bottom:2px}
+.calc .big2{background:var(--pinksoft);border-color:var(--pinksoft)}.calc .big2 b{color:var(--pinkd);font-size:26px}
+.calc i{font-style:normal;font-weight:800;font-size:14px;color:var(--ink3)}
 .end{text-align:center;margin-top:36px}
 .ask{display:flex;align-items:center;gap:14px;justify-content:center;margin-top:26px;flex-wrap:wrap;text-align:right}
 .ask img{width:56px;height:56px;border-radius:50%}
@@ -481,7 +486,7 @@ footer .links{display:flex;gap:16px;justify-content:center;margin-top:8px}
       <details><summary>"אני צריכה לדבר עם בעלי"</summary><p>מעולה שאתם מחליטים יחד. בן הזוג מוזמן להיות שותף מלא, וכמו אדוה, לירון והדר, הרבה זוגות מגלים פה לראשונה איך מדברים על כסף ביחד. ואם הוא זה שמטפל בכסף, את לא מחליפה אותו, את מצטרפת להנהלה.</p></details>
       <details><summary>"אני לא מבינה בזה כלום"</summary><p>זו נקודת ההתחלה של רוב הנשים בליווי, והוא נבנה בדיוק בשבילן. את לא צריכה להבין כמו אנליסטית, את צריכה לנהל כמו מנכ״לית: מפה פשוטה, החלטות שמתקבלות פעם אחת, ואנשי מקצוע לידך בביצוע. ומה בדיוק לקנות מגיע מהמערכת של יועץ השקעות מוסמך.</p></details>
       <details><summary>"לא צפיתי בהדרכה. זה בשבילי?"</summary><p>כן. הליווי מתחיל מההתחלה, בלי שום ידע מוקדם, וההקדמה נפתחת מיד אחרי ההצטרפות.</p></details>
-      <details><summary>"2,800 ₪ זה הרבה כסף בשבילי עכשיו"</summary><p>זו בדיוק השאלה שהליווי עונה עליה: לאן כל שקל שלך הולך. כבר במדרגה הראשונה בודקות איפה יושב כסף שלא עובד בשבילך. אפשר לחלק עד 3 תשלומים, והפגישות והרכב התיק כלולים בלי תשלום נוסף. ושירה ירחי, שהתלבטה בדיוק על זה, התחילה בליווי להשקיע כל חודש.</p></details>
+      <details><summary>"2,800 ₪ זה הרבה כסף בשבילי עכשיו"</summary><div class="calc"><span><b>2,800 ₪</b>הליווי, פעם אחת</span><i>מול</i><span class="big2"><b>כ-114,000 ₪</b>מה ששנתיים של "אחר כך" עולות לילד אחד</span></div><p>בואי נעשה את החשבון. בהמחשה שראית למעלה, שנתיים של "אחר כך" עולות לילד אחד כ-114,000 ₪. זה פי 40 ממחיר הליווי, וזה רק על ילד אחד.<br><br>ואם יש לך 50,000 ₪ שיושבים בעו״ש, אינפלציה של 3% שוחקת מהם כ-1,500 ₪ בשנה. תוך פחות משנתיים הם מאבדים יותר ממחיר הליווי, בלי שעשית שום דבר. כבר במדרגה הראשונה בודקות איפה יושב אצלך כסף כזה.<br><br>אפשר לחלק עד 3 תשלומים, והפגישות והרכב התיק כלולים בלי תשלום נוסף. ושירה ירחי, שהתלבטה בדיוק על זה, התחילה בליווי להשקיע כל חודש.<br><small class="fine">המחשה: 9% בשנה בממוצע ואינפלציה של 3%, לפני מס ודמי ניהול. לא הבטחה לתשואה.</small></p></details>
       <details><summary>"אין לי עכשיו 500 ₪ לכל ילד"</summary><p>לא צריך לחכות שההכנסה תגדל. מתחילים ממה שכבר יש, גם בסכום קטן, כי מה שעושה את ההבדל זה המבנה והזמן. ובמדרגה הראשונה ממפות את כל הכסף שלך, כולל כסף שמחכה לך.</p></details>
       <details><summary>"אין לי זמן לזה"</summary><p>בגלל זה בנינו אותו קצר: שיעור של 5 עד 10 דקות, משימה אחת, בקצב שלך. ובסוף יש מנגנון שעובד לבד. את לא נכנסת לעוד פרויקט, את יוצאת מפרויקט שנקרא "לחיות בערפל".</p></details>
       <details><summary>"זה קבוצתי, ואני צריכה משהו אישי"</summary><p>הדרך משותפת, התכנית שלך. פגישה אחת על אחת עם מתכננת פיננסית על המספרים שלך, והרכב תיק לפי המטרות והסכומים שלך. כל אחת יוצאת עם תכנית אחרת.</p></details>
