@@ -239,44 +239,29 @@ body.is-closed .when,body.is-closed .seats,body.is-closed .sticky,body.is-closed
 @media (max-width:520px){.bar{grid-template-columns:1fr auto}.bar .bt{grid-column:1/-1;order:3}}
 
 /* ── חיסכון מול השקעה ── */
-.cmp{display:grid;grid-template-columns:1fr 220px;gap:18px;align-items:center;max-width:760px;margin:34px auto 0}
-.ctab{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;font-size:16px}
-.ctab th{background:var(--ink);color:#fff;font-weight:800;padding:12px 10px;font-size:14px}
-.ctab td{padding:11px 10px;border-top:1px solid var(--line);font-weight:700;font-variant-numeric:tabular-nums}
+.ccard{max-width:640px;margin:30px auto 0;background:#fff;border:1px solid var(--line);border-radius:28px;padding:24px 22px;box-shadow:var(--shadow)}
+.camt{display:grid;gap:10px;margin-bottom:18px}
+.camt label{font-size:17px;font-weight:900;color:var(--ink)}
+.camt label small{font-size:13px;font-weight:700;color:var(--pinkd);margin-inline-start:6px}
+.cin{display:flex;align-items:center;gap:8px;background:var(--canvas);border:1.5px solid var(--pink);border-radius:16px;padding:0 16px;min-height:58px;max-width:320px;margin:0 auto;width:100%}
+.cin input{flex:1;border:0;background:transparent;font:inherit;font-size:26px;font-weight:900;color:var(--ink);min-width:0;outline:none;direction:ltr;text-align:right}
+.cin i{font-style:normal;font-weight:800;color:var(--ink2);white-space:nowrap}
+.chips{display:flex;gap:8px;justify-content:center}
+.chips button{min-width:64px;min-height:44px;border-radius:var(--pill);border:1.5px solid var(--line);background:var(--canvas);font:inherit;font-weight:900;font-size:16px;color:var(--ink);cursor:pointer;padding:0 12px}
+.chips button.on{background:var(--pink);border-color:var(--pink)}
+.ctab{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:20px;overflow:hidden;font-size:16px}
+.ctab th{background:var(--ink);color:#fff;font-weight:800;padding:12px 8px;font-size:14px}
+.ctab td{padding:10px 8px;border-top:1px solid var(--line);font-weight:700;font-variant-numeric:tabular-nums;color:var(--ink)}
 .ctab td:first-child{font-weight:900}
 .ctab td.g{color:var(--pinkd);font-weight:900}
-.ctab tr.hl td{background:var(--pinksoft);color:var(--ink);font-size:18px;font-weight:900}
-.ctab tr.hl td.g{color:var(--pinkd);font-size:21px}
-.x6{background:var(--ink);color:#fff;border-radius:24px;padding:24px 16px}
-.x6 b{display:block;font-size:64px;font-weight:900;color:var(--pink);line-height:1}
-.x6 span{font-size:15px;color:#C9C8D6;line-height:1.4;display:block;margin-top:8px}
-.calc-box{max-width:760px;margin:44px auto 0;background:#fff;border:1px solid var(--line);border-radius:28px;padding:28px 26px;box-shadow:var(--shadow);text-align:right}
-.calc-box h3{font-size:24px;text-align:center;margin-bottom:18px}
-.cfields{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
-.cfields label,.crate{display:grid;gap:6px;font-size:14.5px;font-weight:700;color:var(--ink2)}
-.cin{display:flex;align-items:center;gap:8px;background:var(--canvas);border:1.5px solid var(--line);border-radius:14px;padding:0 14px;min-height:52px}
-.cin:focus-within{border-color:var(--pink)}
-.cin input[type=text]{flex:1;border:0;background:transparent;font:inherit;font-size:20px;font-weight:900;color:var(--ink);min-width:0;outline:none;direction:ltr;text-align:right}
-.cin i{font-style:normal;font-weight:800;color:var(--ink2)}
-.cin input[type=range]{flex:1;accent-color:var(--pink)}
-.cin b{font-size:20px;font-weight:900;color:var(--ink);min-width:28px;text-align:center}
-.chips{display:flex;gap:8px}
-.chips button{flex:1;min-height:52px;border-radius:14px;border:1.5px solid var(--line);background:var(--canvas);font:inherit;font-weight:900;font-size:17px;color:var(--ink);cursor:pointer}
-.chips button.on{background:var(--pink);border-color:var(--pink)}
-.cres{margin-top:22px;background:var(--canvas);border-radius:20px;padding:18px}
-.cbar{display:flex;height:26px;border-radius:var(--pill);overflow:hidden;background:#eee}
-.cbar .dep{background:#D9D8E4;transition:width .3s}.cbar .grow{background:var(--pink);transition:width .3s}
-.cnums{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:10px;margin-top:14px;text-align:center}
-.cnums small{display:block;font-size:13px;color:var(--ink2);font-weight:700}
-.cnums b{font-size:20px;font-weight:900;font-variant-numeric:tabular-nums}
-.cnums b.pk{color:var(--pinkd)}
-.cnums .tot b{font-size:26px}
-.calc-box .fine{margin-top:12px;text-align:center}
-.calc-box .btn{display:flex;margin:16px auto 0;max-width:420px}
-@media (max-width:640px){.cmp{grid-template-columns:1fr}.x6{display:flex;align-items:center;gap:14px;text-align:right;padding:16px 18px}.x6 b{font-size:48px}.x6 span{margin-top:0}
- .ctab{font-size:14px}.ctab th{font-size:12.5px;padding:10px 6px}.ctab td{padding:9px 6px}
- .calc-box .btn{font-size:16.5px;padding-inline:14px;white-space:nowrap}
- .calc-box{padding:22px 16px}.cfields{grid-template-columns:1fr}.cnums{grid-template-columns:1fr 1fr}.cnums .tot{grid-column:1/-1}}
+.ctab tr.hl td{background:var(--pinksoft);font-size:18px;font-weight:900}
+.ctab tr.hl td.g{font-size:21px}
+.x6{display:flex;align-items:center;justify-content:center;gap:14px;background:var(--ink);color:#fff;border-radius:20px;padding:14px 18px;margin-top:14px}
+.x6 b{font-size:44px;font-weight:900;color:var(--pink);line-height:1;white-space:nowrap}
+.x6 span{font-size:15px;color:#C9C8D6;line-height:1.4;text-align:right}
+.ccard .fine{margin-top:12px}
+.ccard .btn{display:flex;margin:16px auto 0;max-width:420px}
+@media (max-width:640px){.ccard{padding:20px 14px}.ctab{font-size:14.5px}.ctab th{font-size:12.5px;padding:10px 5px}.ctab td{padding:9px 5px}.ctab tr.hl td{font-size:16px}.ctab tr.hl td.g{font-size:18px}.ccard .btn{font-size:16.5px;padding-inline:14px;white-space:nowrap}}
 
 /* ── 8. למי ── */
 .fit{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:32px;text-align:right}
@@ -523,33 +508,19 @@ footer .links{display:flex;gap:16px;justify-content:center;margin-top:8px}
 <section class="center calc-sec" id="calc">
   <div class="wrap">
     <span class="kick">חיסכון מול השקעה</span>
-    <h2 class="h2">1,000 ₪ בחודש.<br>אותו כסף, שתי דרכים.</h2>
-    <div class="cmp">
+    <h2 class="h2">אותו כסף, שתי דרכים.</h2>
+    <div class="ccard">
+      <div class="camt">
+        <label for="c-month">כמה בחודש? <small>אפשר לשנות</small></label>
+        <div class="cin"><input type="text" inputmode="numeric" id="c-month" value="1,000" aria-label="סכום חודשי"><i>₪ בחודש</i></div>
+        <div class="chips"><button type="button" data-m="200">200</button><button type="button" data-m="500">500</button><button type="button" data-m="1000" class="on">1,000</button><button type="button" data-m="2000">2,000</button></div>
+      </div>
       <table class="ctab">
-        <thead><tr><th>שנים</th><th>מה שהפקדת</th><th>אותו סכום, מושקע</th></tr></thead>
-        <tbody><tr><td>5</td><td>60,000 ₪</td><td class="g">78,082 ₪</td></tr><tr><td>10</td><td>120,000 ₪</td><td class="g">206,552 ₪</td></tr><tr><td>15</td><td>180,000 ₪</td><td class="g">417,924 ₪</td></tr><tr><td>20</td><td>240,000 ₪</td><td class="g">765,697 ₪</td></tr><tr><td>25</td><td>300,000 ₪</td><td class="g">1,337,890 ₪</td></tr><tr class="hl"><td>30</td><td>360,000 ₪</td><td class="g">2,279,325 ₪</td></tr></tbody>
+        <thead><tr><th>שנים</th><th>אם רק חוסכים</th><th>אם משקיעים</th></tr></thead>
+        <tbody id="c-rows"></tbody>
       </table>
-      <div class="x6"><b>פי 6</b><span>יותר ממה שהפקדת,<br>אחרי 30 שנה</span></div>
-    </div>
-    <p class="fine" style="margin-top:12px">המחשה: הפקדה בתחילת כל חודש, 10% בשנה בממוצע, לפני מס ודמי ניהול. תשואת עבר אינה מבטיחה תשואה בעתיד.</p>
-
-    <div class="calc-box" id="calcbox">
-      <h3>ועכשיו, עם הסכומים שלך</h3>
-      <div class="cfields">
-        <label><span>כמה יש לך היום להתחיל איתו</span><div class="cin"><input type="text" inputmode="numeric" id="c-start" value="0"><i>₪</i></div></label>
-        <label><span>כמה תשקיעי כל חודש</span><div class="cin"><input type="text" inputmode="numeric" id="c-month" value="1,000"><i>₪</i></div></label>
-        <label><span>לכמה שנים</span><div class="cin"><input type="range" id="c-years" min="5" max="40" step="1" value="30"><b id="c-yv">30</b></div></label>
-        <div class="crate"><span>תשואה שנתית ממוצעת</span><div class="chips"><button type="button" data-r="6">6%</button><button type="button" data-r="8">8%</button><button type="button" data-r="10" class="on">10%</button></div></div>
-      </div>
-      <div class="cres">
-        <div class="cbar"><span class="dep" id="c-bdep"></span><span class="grow" id="c-bgrow"></span></div>
-        <div class="cnums">
-          <div><small>מה שהפקדת</small><b id="c-dep">-</b></div>
-          <div><small>מה שהכסף הרוויח לבד</small><b id="c-gain" class="pk">-</b></div>
-          <div class="tot"><small>בסוף התקופה</small><b id="c-tot">-</b></div>
-        </div>
-      </div>
-      <p class="fine">מחשבון להמחשה בלבד: הפקדה בתחילת כל חודש, לפני מס ודמי ניהול. לא ייעוץ השקעות ולא הבטחה לתשואה.</p>
+      <div class="x6"><b id="c-x">פי 6</b><span>יותר ממה שהפקדת, אחרי 30 שנה</span></div>
+      <p class="fine">המחשה: הפקדה בתחילת כל חודש, 10% בשנה בממוצע, לפני מס ודמי ניהול. לא ייעוץ השקעות, ותשואת עבר אינה מבטיחה תשואה בעתיד.</p>
       <a class="btn" data-t="pay-calc" href="https://academy.mominvest.co.il/mukla/pay">אני רוצה תכנית על המספרים שלי</a>
     </div>
   </div>
@@ -668,26 +639,25 @@ footer .links{display:flex;gap:16px;justify-content:center;margin-top:8px}
   document.querySelectorAll('.vcard').forEach(function(c){ var v = c.querySelector('video'); v.controls = false;
     var b = document.createElement('button'); b.type = 'button'; b.className = 'vplay'; b.setAttribute('aria-label', 'לנגן את העדות');
     v.after(b); b.onclick = function(){ c.classList.add('playing'); v.controls = true; v.play(); }; });
-  // מחשבון
+  // מחשבון: הטבלה מתעדכנת לפי הסכום החודשי
   (function(){
-    var st = document.getElementById('c-start'), mo = document.getElementById('c-month'), yr = document.getElementById('c-years'), yv = document.getElementById('c-yv');
-    var rate = 10, used = false;
-    function num(el){ var v = parseInt((el.value || '').replace(/[^0-9]/g, ''), 10); return isNaN(v) ? 0 : Math.min(v, 100000000); }
-    function fmt(n){ return Math.round(n).toLocaleString('en-US') + ' ₪'; }
+    var mo = document.getElementById('c-month'), rows = document.getElementById('c-rows'), used = false;
+    function num(){ var v = parseInt((mo.value || '').replace(/[^0-9]/g, ''), 10); return isNaN(v) ? 0 : Math.min(v, 1000000); }
+    function f(n){ return Math.round(n).toLocaleString('en-US') + ' ₪'; }
     function calc(u){
-      var P = num(st), M = num(mo), n = parseInt(yr.value, 10) * 12, r = rate / 100 / 12;
-      yv.textContent = yr.value;
-      var g = Math.pow(1 + r, n), fv = P * g + M * ((g - 1) / r) * (1 + r), dep = P + M * n, gain = Math.max(0, fv - dep);
-      document.getElementById('c-dep').textContent = fmt(dep);
-      document.getElementById('c-gain').textContent = fmt(gain);
-      document.getElementById('c-tot').textContent = fmt(fv);
-      var dp = fv > 0 ? dep / fv * 100 : 100;
-      document.getElementById('c-bdep').style.width = dp + '%'; document.getElementById('c-bgrow').style.width = (100 - dp) + '%';
-      if (!used && u === true) { used = true; try{ window.recHit && window.recHit(SLUG + '-calc-used'); }catch(e){} }
+      var M = num(), r = 0.10 / 12, h = '', last = 0;
+      [5,10,15,20,25,30].forEach(function(y){
+        var n = y * 12, g = Math.pow(1 + r, n), fv = M * ((g - 1) / r) * (1 + r);
+        h += '<tr' + (y === 30 ? ' class="hl"' : '') + '><td>' + y + '</td><td>' + f(M * n) + '</td><td class="g">' + f(fv) + '</td></tr>';
+        if (y === 30) last = M ? fv / (M * n) : 0;
+      });
+      rows.innerHTML = h;
+      document.getElementById('c-x').textContent = 'פי ' + (last ? Math.floor(last) : 6);
+      document.querySelectorAll('.camt .chips button').forEach(function(b){ b.classList.toggle('on', +b.getAttribute('data-m') === M); });
+      if (u && !used) { used = true; try{ window.recHit && window.recHit(SLUG + '-calc-used'); }catch(e){} }
     }
-    [st, mo].forEach(function(el){ el.addEventListener('input', function(){ var v = num(el); el.value = v ? v.toLocaleString('en-US') : ''; calc(true); }); });
-    yr.addEventListener('input', function(){ calc(true); });
-    document.querySelectorAll('.chips button').forEach(function(b){ b.addEventListener('click', function(){ document.querySelectorAll('.chips button').forEach(function(x){ x.classList.remove('on'); }); b.classList.add('on'); rate = parseFloat(b.getAttribute('data-r')); calc(true); }); });
+    mo.addEventListener('input', function(){ var v = num(); mo.value = v ? v.toLocaleString('en-US') : ''; calc(true); });
+    document.querySelectorAll('.camt .chips button').forEach(function(b){ b.addEventListener('click', function(){ mo.value = (+b.getAttribute('data-m')).toLocaleString('en-US'); calc(true); }); });
     calc();
   })();
   document.querySelectorAll('.faq details').forEach(function(d, i){ d.addEventListener('toggle', function(){ if (d.open) try{ window.recHit && window.recHit(SLUG + '-faq-' + (i + 1)); }catch(e){} }); });
