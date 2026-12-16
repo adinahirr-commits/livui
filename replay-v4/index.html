@@ -228,7 +228,9 @@ body.is-closed .when,body.is-closed .seats,body.is-closed .sticky,body.is-closed
 .slide{max-width:460px;margin:22px auto 26px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:16px 20px 14px}
 .slide label{display:block;font-size:17px;font-weight:800;color:#E9E7F0}
 .slide label b{color:var(--pink);font-size:24px;font-weight:900;margin-inline-start:6px}
-.slide input{width:100%;margin:14px 0 6px;accent-color:var(--pink);height:28px;cursor:pointer}
+.slide .l2{margin-top:14px}
+.pot{font-size:16px;font-weight:800;color:#F7A8CF;margin-bottom:6px}
+.slide input{width:100%;margin:12px 0 4px;accent-color:var(--pink);height:28px;cursor:pointer}
 .slide-hint{font-size:13.5px;color:#A3A2B6}
 .bars{display:grid;gap:16px;margin-top:34px;text-align:right}
 .bar{display:grid;grid-template-columns:120px 1fr 104px;gap:14px;align-items:center}
@@ -474,19 +476,21 @@ footer .links{display:flex;gap:16px;justify-content:center;margin-top:8px}
   <div class="narrow center">
     <span class="kick">למה עכשיו</span>
     <div class="slide">
-      <label for="n-m">כמה תשקיעי בחודש? <b id="n-mv">500 ₪</b></label>
-      <input type="range" id="n-m" min="100" max="3000" step="50" value="500">
+      <label for="n-p">מה הסכום הראשוני שיש לך להשקיע? <b id="n-pv">20,000 ₪</b></label>
+      <input type="range" id="n-p" min="0" max="200000" step="1000" value="20000">
+      <label for="n-m" class="l2">כמה תשקיעי כל חודש? <b id="n-mv">1,000 ₪</b></label>
+      <input type="range" id="n-m" min="100" max="5000" step="50" value="1000">
       <span class="slide-hint">הזיזי ותראי מה קורה</span>
     </div>
-    <p class="hero-num" id="n-fv">626,420 ₪</p>
-    <h2>זה מה ש-7,000 ₪ ועוד <span id="n-m2">500</span> ₪ בחודש<br>יכולים להצמיח לילד אחד עד גיל 25</h2>
+    <p class="pot">הפוטנציאל לילד אחד עד גיל 25</p>
+    <p class="hero-num" id="n-fv">-</p>
     <div class="bars">
-      <div class="bar"><span class="bl">מתחילה היום</span><span class="bt"><span class="bf" id="n-b0" style="width:100%"></span></span><b id="n-v0">626,420 ₪</b></div>
-      <div class="bar"><span class="bl">בעוד שנתיים</span><span class="bt"><span class="bf f2" id="n-b2" style="width:81.8%"></span></span><b id="n-v2">512,637 ₪</b></div>
-      <div class="bar"><span class="bl">בעוד 5 שנים</span><span class="bt"><span class="bf f3" id="n-b5" style="width:60%"></span></span><b id="n-v5">376,007 ₪</b></div>
+      <div class="bar"><span class="bl">מתחילה היום</span><span class="bt"><span class="bf" id="n-b0" style="width:100%"></span></span><b id="n-v0">-</b></div>
+      <div class="bar"><span class="bl">בעוד שנתיים</span><span class="bt"><span class="bf f2" id="n-b2"></span></span><b id="n-v2">-</b></div>
+      <div class="bar"><span class="bl">בעוד 5 שנים</span><span class="bt"><span class="bf f3" id="n-b5"></span></span><b id="n-v5">-</b></div>
     </div>
-    <p class="big">רק <span id="n-dep">157,000</span> ₪ מזה הן הפקדות.<br><em>כל השאר זה מה שהזמן מצמיח בשבילו, וכל שנה שמתחילים מוקדם יותר מוסיפה עוד.</em></p>
-    <p class="fine">המחשה: 7,000 ₪ בהתחלה והסכום החודשי שבחרת, מהלידה ועד גיל 25, 9% בשנה בממוצע, לפני מס ודמי ניהול. "בעוד שנתיים / 5 שנים" = מתחילה כשהילד בן 2 או 5, עד אותו גיל 25. תשואת עבר אינה מבטיחה תשואה בעתיד.</p>
+    <p class="big">רק <span id="n-dep">-</span> ₪ מזה הן הפקדות.<br><em>כל השאר זה מה שהזמן מצמיח בשבילו, וכל שנה שמתחילים מוקדם יותר מוסיפה עוד.</em></p>
+    <p class="fine">בהנחת תשואה של 8% בשנה לפני מס רווחי הון.<br>*אין הבטחת תשואה, נועד להמחשה בלבד.<br>"בעוד שנתיים / 5 שנים" = מתחילה כשהילד בן 2 או 5, עד אותו גיל 25.</p>
     <a class="btn" data-t="pay-now" href="https://academy.mominvest.co.il/mukla/pay">אני מתחילה עכשיו</a>
   </div>
 </section>
@@ -544,8 +548,8 @@ footer .links{display:flex;gap:16px;justify-content:center;margin-top:8px}
       <details><summary>"אני צריכה לדבר עם בעלי"</summary><p>מעולה שאתם מחליטים יחד. בן הזוג מוזמן להיות שותף מלא, וכמו אדוה, לירון והדר, הרבה זוגות מגלים פה לראשונה איך מדברים על כסף ביחד. ואם הוא זה שמטפל בכסף, את לא מחליפה אותו, את מצטרפת להנהלה.</p></details>
       <details><summary>"אני לא מבינה בזה כלום"</summary><p>זו נקודת ההתחלה של רוב הנשים בליווי, והוא נבנה בדיוק בשבילן. את לא צריכה להבין כמו אנליסטית, את צריכה לנהל כמו מנכ״לית: מפה פשוטה, החלטות שמתקבלות פעם אחת, ואנשי מקצוע לידך בביצוע. ומה בדיוק לקנות מגיע מהמערכת של יועץ השקעות מוסמך.</p></details>
       <details><summary>"לא צפיתי בהדרכה. זה בשבילי?"</summary><p>כן. הליווי מתחיל מההתחלה, בלי שום ידע מוקדם, וההקדמה נפתחת מיד אחרי ההצטרפות.</p></details>
-      <details><summary>"2,800 ₪ זה הרבה כסף בשבילי&nbsp;עכשיו"</summary><div class="calc"><span><b>2,800 ₪</b>הליווי, פעם אחת</span><i>מול</i><span class="big2"><b>כ-626,000 ₪</b>מה שהכסף יכול להצמיח לילד אחד עד גיל 25</span></div><p>בואי נעשה את החשבון. בהמחשה שראית למעלה, 7,000 ₪ בהתחלה ועוד 500 ₪ בחודש יכולים לצמוח לכ-626,000 ₪ עד שהילד בן 25. מחיר הליווי הוא פחות מחצי אחוז מהסכום הזה, וזה רק על ילד אחד.</p><p>ואם יש לך 50,000 ₪ שיושבים היום בעו״ש: מושקעים לאורך 20 שנה, בהמחשה הם יכולים לצמוח לכ-300,000 ₪. כבר במדרגה הראשונה בודקות איפה יושב אצלך כסף כזה, ואיך הוא יכול להתחיל לעבוד בשבילך.</p><p>ואפשר גם 3 תשלומים של 999 ₪. הפגישות והרכב התיק כלולים בלי תשלום נוסף. ושירה ירחי, שהתלבטה בדיוק על זה, התחילה בליווי להשקיע כל חודש.</p><p class="fine">המחשה: 9% בשנה בממוצע, לפני מס ודמי ניהול. לא הבטחה לתשואה.</p></details>
-      <details><summary>"אין לי עכשיו 500 ₪ לכל ילד"</summary><div class="calc"><span><b>200 ₪</b>בחודש, מהלידה ועד גיל 25</span><i>←</i><span class="big2"><b>כ-224,000 ₪</b>מתוכם רק 60,000 ₪ הפקדות</span></div><p>500 ₪ זו רק דוגמה מספרית שממחישה את הפוטנציאל. אפשר להתחיל להשקיע מכל סכום.</p><p>גם 200 ₪ בחודש, מהלידה ועד גיל 25, מגיעים בהמחשה לכ-224,000 ₪. ו-100 ₪ בחודש מגיעים לכ-112,000 ₪. מה שעושה את ההבדל הוא לא גודל הסכום, אלא המבנה והזמן.</p><p>ובמדרגה הראשונה ממפות את כל הכסף שלך, כולל כסף שמחכה לך. הרבה פעמים מתגלה שיש יותר ממה שחשבת.</p><p class="fine">המחשה: 9% בשנה בממוצע, לפני מס ודמי ניהול. לא הבטחה לתשואה.</p></details>
+      <details><summary>"2,800 ₪ זה הרבה כסף בשבילי&nbsp;עכשיו"</summary><div class="calc"><span><b>2,800 ₪</b>הליווי, פעם אחת</span><i>מול</i><span class="big2"><b>כ-1,100,000 ₪</b>מה שהכסף יכול להצמיח לילד אחד עד גיל 25</span></div><p>בואי נעשה את החשבון. בהמחשה שראית למעלה, 20,000 ₪ בהתחלה ועוד 1,000 ₪ בחודש יכולים לצמוח לכ-1,100,000 ₪ עד שהילד בן 25. מחיר הליווי הוא כרבע אחוז מהסכום הזה, וזה רק על ילד אחד.</p><p>ואם יש לך 50,000 ₪ שיושבים היום בעו״ש: מושקעים לאורך 20 שנה, בהמחשה הם יכולים לצמוח לכ-246,000 ₪. כבר במדרגה הראשונה בודקות איפה יושב אצלך כסף כזה, ואיך הוא יכול להתחיל לעבוד בשבילך.</p><p>ואפשר גם 3 תשלומים של 999 ₪. הפגישות והרכב התיק כלולים בלי תשלום נוסף. ושירה ירחי, שהתלבטה בדיוק על זה, התחילה בליווי להשקיע כל חודש.</p><p class="fine">בהנחת תשואה של 8% בשנה לפני מס רווחי הון. *אין הבטחת תשואה, נועד להמחשה בלבד.</p></details>
+      <details><summary>"אין לי עכשיו 1,000 ₪ בחודש לכל ילד"</summary><div class="calc"><span><b>200 ₪</b>בחודש, מהלידה ועד גיל 25</span><i>←</i><span class="big2"><b>כ-190,000 ₪</b>מתוכם רק 60,000 ₪ הפקדות</span></div><p>1,000 ₪ זו רק דוגמה מספרית שממחישה את הפוטנציאל. אפשר להתחיל להשקיע מכל סכום.</p><p>גם 200 ₪ בחודש, מהלידה ועד גיל 25, מגיעים בהמחשה לכ-190,000 ₪. ו-100 ₪ בחודש מגיעים לכ-95,000 ₪. מה שעושה את ההבדל הוא לא גודל הסכום, אלא המבנה והזמן.</p><p>ובמדרגה הראשונה ממפות את כל הכסף שלך, כולל כסף שמחכה לך. הרבה פעמים מתגלה שיש יותר ממה שחשבת.</p><p class="fine">בהנחת תשואה של 8% בשנה לפני מס רווחי הון. *אין הבטחת תשואה, נועד להמחשה בלבד.</p></details>
       <details><summary>"אין לי זמן לזה"</summary><p>בגלל זה בנינו אותו קצר: שיעור של 5 עד 10 דקות, משימה אחת, בקצב שלך. ובסוף יש מנגנון שעובד לבד. את לא נכנסת לעוד פרויקט, את יוצאת מפרויקט שנקרא "לחיות בערפל".</p></details>
       <details><summary>"זה קבוצתי, ואני צריכה משהו&nbsp;אישי"</summary><p>הדרך משותפת, התכנית שלך. פגישה אחת על אחת עם מתכננת פיננסית על המספרים שלך, והרכב תיק לפי המטרות והסכומים שלך. כל אחת יוצאת עם תכנית אחרת.</p></details>
       <details><summary>"אני מפחדת לטעות"</summary><p>בגלל זה לא עושים את זה לבד, ובגלל זה ההשקעה עצמה מגיעה רק בחודש השני: אחרי מפה, כרית, מטרות ופגישה אישית עם מתכננת פיננסית. כל צעד עם הדרכה, עם מענה בקבוצה ועם לייב חודשי.</p></details>
@@ -604,26 +608,24 @@ footer .links{display:flex;gap:16px;justify-content:center;margin-top:8px}
   document.querySelectorAll('.vcard').forEach(function(c){ var v = c.querySelector('video'); v.controls = false;
     var b = document.createElement('button'); b.type = 'button'; b.className = 'vplay'; b.setAttribute('aria-label', 'לנגן את העדות');
     v.after(b); b.onclick = function(){ c.classList.add('playing'); v.controls = true; v.play(); }; });
-  // פס ההזזה ב"למה עכשיו": 7,000 בהתחלה + סכום חודשי, 9% עד גיל 25
+  // פסי ההזזה ב"למה עכשיו": סכום ראשוני + סכום חודשי, 8% בשנה עד גיל 25
   (function(){
-    var sl = document.getElementById('n-m'); if (!sl) return;
-    var used = false, r = 0.09 / 12;
-    function fv(M, n){ var g = Math.pow(1 + r, n); return 7000 * g + M * (g - 1) / r; }
+    var sp = document.getElementById('n-p'), sm = document.getElementById('n-m'); if (!sp || !sm) return;
+    var used = false, r = 0.08 / 12;
+    function fv(P, M, n){ var g = Math.pow(1 + r, n); return P * g + M * (g - 1) / r; }
     function f(n){ return Math.round(n).toLocaleString('en-US'); }
+    function set(id, t){ document.getElementById(id).textContent = t; }
     function upd(u){
-      var M = +sl.value, a = fv(M, 300), b = fv(M, 276), c = fv(M, 240);
-      document.getElementById('n-mv').textContent = f(M) + ' ₪';
-      document.getElementById('n-m2').textContent = f(M);
-      document.getElementById('n-fv').textContent = f(a) + ' ₪';
-      document.getElementById('n-v0').textContent = f(a) + ' ₪';
-      document.getElementById('n-v2').textContent = f(b) + ' ₪';
-      document.getElementById('n-v5').textContent = f(c) + ' ₪';
+      var P = +sp.value, M = +sm.value, a = fv(P, M, 300), b = fv(P, M, 276), c = fv(P, M, 240);
+      set('n-pv', f(P) + ' ₪'); set('n-mv', f(M) + ' ₪');
+      set('n-fv', f(a) + ' ₪'); set('n-v0', f(a) + ' ₪'); set('n-v2', f(b) + ' ₪'); set('n-v5', f(c) + ' ₪');
       document.getElementById('n-b2').style.width = (b / a * 100) + '%';
       document.getElementById('n-b5').style.width = (c / a * 100) + '%';
-      document.getElementById('n-dep').textContent = f(7000 + M * 300);
+      set('n-dep', f(P + M * 300));
       if (u && !used) { used = true; try{ window.recHit && window.recHit(SLUG + '-slider-used'); }catch(e){} }
     }
-    sl.addEventListener('input', function(){ upd(true); });
+    sp.addEventListener('input', function(){ upd(true); });
+    sm.addEventListener('input', function(){ upd(true); });
     upd();
   })();
   document.querySelectorAll('.faq details').forEach(function(d, i){ d.addEventListener('toggle', function(){ if (d.open) try{ window.recHit && window.recHit(SLUG + '-faq-' + (i + 1)); }catch(e){} }); });
