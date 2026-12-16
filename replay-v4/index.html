@@ -85,7 +85,7 @@ body.is-closed .when,body.is-closed .seats,body.is-closed .sticky,body.is-closed
 .closed h2{font-size:26px}.closed p{color:var(--ink2);margin-top:8px}
 
 /* ── 2. המוצר ── */
-.prod{background:linear-gradient(180deg,var(--canvas) 0%,#FFF5FA 40%,#F5F7FF 100%);overflow:hidden}
+.prod{background:linear-gradient(180deg,var(--canvas) 0%,#FFF5FA 30%,#F5F7FF 75%,var(--canvas) 100%);overflow:hidden}
 .brand{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:var(--pill);padding:6px 16px 6px 8px;font-weight:900;font-size:15px}
 .brand img{width:30px;height:30px;border-radius:50%}
 .name{font-size:clamp(36px,6.4vw,60px);line-height:1.06;margin:18px auto 0;max-width:13ch}
@@ -100,16 +100,16 @@ body.is-closed .when,body.is-closed .seats,body.is-closed .sticky,body.is-closed
 .scr{height:100%;border-radius:clamp(24px,3.3vw,34px);overflow:hidden;background:#FCFAF8;padding-top:clamp(20px,2.6vw,28px)}
 .scr img{width:100%;height:100%;object-fit:cover;object-position:top}
 .p-c{left:50%;top:0;transform:translateX(-50%);z-index:3}
-.p-r{right:7%;top:12%;transform:rotate(5deg);z-index:2}
-.p-l{left:7%;top:12%;transform:rotate(-5deg);z-index:2}
+.p-r{right:8%;top:8%;width:clamp(150px,21vw,220px);transform:rotate(6deg);z-index:2}
+.p-l{left:8%;top:8%;width:clamp(150px,21vw,220px);transform:rotate(-6deg);z-index:2}
 .chip{position:absolute;z-index:4;display:flex;align-items:center;gap:10px;background:#fff;border-radius:18px;padding:10px 14px 10px 16px;box-shadow:0 20px 40px -22px rgba(25,26,46,.45);font-weight:800;font-size:15px;line-height:1.25;white-space:nowrap;text-align:right}
 .chip small{display:block;font-weight:500;color:var(--ink2);font-size:12.5px}
 .chip .ci{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;flex:none}
 .chip .ci svg{width:20px;height:20px}
 .c1{right:-2%;top:64%}.c1 .ci{background:var(--oksoft);color:var(--ok)}
 .c2{left:-2%;top:70%}.c2 .ci{background:var(--pinksoft);color:var(--pinkd)}
-.c3{left:50%;bottom:-5%;transform:translateX(-50%)}.c3 .ci{background:var(--limesoft);color:#6d7310}
-.buy{display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap;margin-top:40px}
+.c3{left:50%;bottom:-2%;transform:translateX(-50%);width:max-content}.c3 .ci{background:var(--limesoft);color:#6d7310}
+.buy{display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap;margin-top:56px}
 .price{display:grid;text-align:right}
 .price b{font-size:34px;font-weight:900;line-height:1}
 .price small{color:var(--ink2);font-size:14px;margin-top:4px}
@@ -123,7 +123,7 @@ body.is-closed .when,body.is-closed .seats,body.is-closed .sticky,body.is-closed
   .stage{height:auto;max-width:none;margin-top:28px;display:grid;place-items:center;padding-bottom:40px}
   .p-l,.p-r,.c2{display:none}
   .p-c{position:relative;left:auto;transform:none;width:214px}
-  .c1{right:-6px;top:auto;bottom:118px}
+  .c1{right:-10px;top:41%}
   .c3{bottom:-2px}
   .chip{font-size:13.5px;padding:8px 12px;border-radius:14px}.chip .ci{width:30px;height:30px;border-radius:10px}.chip .ci svg{width:17px;height:17px}
   .buy{margin-top:20px}
@@ -134,10 +134,11 @@ body.is-closed .when,body.is-closed .seats,body.is-closed .sticky,body.is-closed
 .oc{background:#fff;border:1px solid var(--line);border-radius:28px;padding:26px 24px 28px;text-align:center;box-shadow:var(--shadow)}
 .oc img{width:150px;height:150px;object-fit:cover;border-radius:50%;margin:0 auto 14px;mix-blend-mode:multiply}
 .oc h3{font-size:23px}
-.oc p{color:var(--ink2);font-size:16px;margin-top:8px;line-height:1.55}
-.jarbar{display:flex;gap:3px;height:30px;border-radius:var(--pill);overflow:hidden;margin-top:14px;font-size:12.5px;font-weight:800;color:var(--ink)}
+.oc p{color:var(--ink2);font-size:16px;margin:8px 0 14px;line-height:1.55}
+.oc{display:flex;flex-direction:column}.oc>div{display:flex;flex-direction:column;flex:1}
+.jarbar{display:flex;gap:3px;height:30px;border-radius:var(--pill);overflow:hidden;margin-top:auto;font-size:12.5px;font-weight:800;color:var(--ink)}
 .jarbar span{display:grid;place-items:center}
-@media (max-width:820px){.out{grid-template-columns:1fr;max-width:440px;margin-inline:auto}.oc{display:grid;grid-template-columns:92px 1fr;gap:16px;text-align:right;align-items:center;padding:18px}.oc img{width:92px;height:92px;margin:0}}
+@media (max-width:820px){.oc>div{display:block}.jarbar{margin-top:0}.out{grid-template-columns:1fr;max-width:440px;margin-inline:auto}.oc{display:grid;grid-template-columns:92px 1fr;gap:16px;text-align:right;align-items:center;padding:18px}.oc img{width:92px;height:92px;margin:0}}
 
 /* ── 4. המסלול ── */
 .road{display:grid;grid-template-columns:1.5fr .8fr 1.4fr;gap:16px;margin-top:44px;align-items:stretch;text-align:right}
@@ -155,13 +156,15 @@ body.is-closed .when,body.is-closed .seats,body.is-closed .sticky,body.is-closed
 .grp.mid .ring img{mix-blend-mode:normal}
 @media (min-width:901px){.grp.mid .stp{grid-template-columns:1fr;justify-items:center;text-align:center}.grp.mid .ring{width:104px;height:104px}.grp.mid .gh{flex-direction:column;align-items:center;gap:2px}}
 .ring svg{width:28px;height:28px}
-.ring.lm{background:var(--limesoft);border-color:var(--limesoft)}
+.ring.lm{background:#fff;border-color:var(--line)}
 .ring .n{position:absolute;bottom:-3px;inset-inline-end:-3px;width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;font-size:12px;font-weight:900;display:grid;place-items:center;border:2px solid #fff;font-style:normal}
 .grp.mid .ring .n{border-color:var(--ink);background:var(--pink);color:var(--ink)}
 .stp h3{font-size:18px;line-height:1.25}
 .stp p{font-size:15px;color:var(--ink2);line-height:1.4;margin-top:1px}
-.stp .got{display:inline-block;margin-top:5px;background:var(--pinksoft);color:var(--pinkd);font-size:12.5px;font-weight:800;padding:2px 10px;border-radius:var(--pill)}
+.stp .got{display:inline-block;margin-top:5px;background:var(--canvas);color:var(--ink);border:1px solid var(--line);font-size:12.5px;font-weight:700;padding:2px 10px;border-radius:var(--pill)}
+.stp .got::before{content:"← ";color:var(--pinkd)}
 .grp.mid p{color:#C9C8D6}.grp.mid .got{background:rgba(247,168,207,.16);color:#F7A8CF}
+.grp:not(.mid){display:flex;flex-direction:column}.grp:not(.mid) .stp{flex:1}
 .road-note{margin-top:20px;text-align:center;color:var(--ink2);font-size:16px}
 @media (max-width:900px){.road{grid-template-columns:1fr;max-width:520px;margin-inline:auto}}
 
@@ -172,6 +175,10 @@ body.is-closed .when,body.is-closed .seats,body.is-closed .sticky,body.is-closed
 .cap{padding:12px 16px 16px;font-size:15.5px;color:var(--ink);line-height:1.5;font-weight:600;display:flex;flex-direction:column}
 .cap b{order:2;font-size:13.5px;color:var(--ink2);font-weight:700;margin-top:6px}
 .vwall.more-hidden .vcard:nth-child(n+5){display:none}
+.vcard{position:relative}
+.vplay{position:absolute;top:0;inset-inline:0;width:100%;aspect-ratio:4/5;border:0;background:linear-gradient(180deg,transparent 60%,rgba(25,26,46,.35));display:grid;place-items:center;cursor:pointer}
+.vplay::after{content:"";width:62px;height:62px;border-radius:50%;background:var(--pink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5.5v13l11-6.5z' fill='%23191A2E'/%3E%3C/svg%3E") 55% 50%/24px no-repeat;box-shadow:0 12px 26px -10px rgba(201,52,133,.7)}
+.vcard.playing .vplay{display:none}
 .morebtn{display:block;margin:20px auto 0;background:#fff;border:1.5px solid var(--ink);border-radius:var(--pill);font:inherit;font-weight:800;font-size:16px;padding:12px 26px;cursor:pointer}
 .swipe{display:none;font-size:13.5px;color:var(--ink3);margin-top:6px}
 @media (max-width:820px){
@@ -189,12 +196,12 @@ body.is-closed .when,body.is-closed .seats,body.is-closed .sticky,body.is-closed
 .ins:nth-child(2){margin-top:28px}
 .ins h3{font-size:19px;margin-top:18px}
 .ins p{font-size:15px;color:var(--ink2);margin-top:2px}
-.natali{display:flex;align-items:center;gap:14px;max-width:560px;margin:36px auto 0;background:#fff;border:1px solid var(--line);border-radius:22px;padding:14px 18px;box-shadow:var(--shadow);text-align:right}
+.natali{display:flex;align-items:center;gap:14px;max-width:560px;margin:36px auto 0;background:var(--canvas);border:1px solid var(--line);border-radius:22px;padding:14px 18px;box-shadow:var(--shadow);text-align:right}
 .natali img{width:56px;height:56px;border-radius:50%;flex:none}
 .natali p{font-size:15.5px;color:var(--ink2);line-height:1.5}.natali b{color:var(--ink)}
 .team{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:44px;text-align:right}
-.tm{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px}
-.tm .ti{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;flex:none}
+.tm{display:flex;gap:12px;align-items:center;background:var(--canvas);border:1px solid var(--line);border-radius:20px;padding:14px}
+.tm .ti{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;flex:none}
 .tm .ti svg{width:24px;height:24px}
 .tm h3{font-size:16px;line-height:1.25}
 .tm p{font-size:13.5px;color:var(--ink2);line-height:1.4;margin-top:2px}
@@ -217,7 +224,9 @@ body.is-closed .when,body.is-closed .seats,body.is-closed .sticky,body.is-closed
 .bar .bl{font-weight:800;font-size:16px;color:#E9E7F0}
 .bar .bt{height:24px;border-radius:var(--pill);background:rgba(255,255,255,.08);overflow:hidden}
 .bar .bf{display:block;height:100%;border-radius:var(--pill);background:var(--pink)}
-.bar .f2{background:rgba(239,85,165,.55)}.bar .f3{background:rgba(239,85,165,.3)}
+.bar .f2,.bar .f3{background:#F7A8CF}
+.bar .bt{background:repeating-linear-gradient(135deg,rgba(239,85,165,.28) 0 6px,transparent 6px 12px);box-shadow:inset 0 0 0 1.5px rgba(239,85,165,.35)}
+.bars .bar:first-child .bt{background:rgba(255,255,255,.08);box-shadow:none}
 .bar b{font-weight:900;text-align:left;font-size:17px}
 .now .big{margin-top:26px;font-size:clamp(19px,2.8vw,23px);font-weight:700;line-height:1.5}
 .now .big em{font-style:normal;color:#F7A8CF}
@@ -253,7 +262,7 @@ body.is-closed .when,body.is-closed .seats,body.is-closed .sticky,body.is-closed
 .seats{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:18px}
 .seats span{font-size:13.5px;font-weight:800;background:var(--canvas);border:1px solid var(--line);border-radius:var(--pill);padding:6px 14px}
 .clear{max-width:560px;margin:22px auto 0;text-align:center}
-@media (max-width:640px){.seats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}.seats span{padding:6px 8px;font-size:12.5px;text-align:center}.ocard{padding:26px 20px 24px}.pbox{flex-direction:column;align-items:stretch;text-align:center}.pbox .price{text-align:center}.pbox .btn{width:100%}}
+@media (max-width:640px){.seats{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}.seats span{padding:6px 12px;font-size:12.5px;white-space:nowrap}.ocard{padding:26px 20px 24px}.pbox{flex-direction:column;align-items:stretch;text-align:center}.pbox .price{text-align:center}.pbox .btn{width:100%}}
 
 /* ── 10. שאלות ── */
 .faq{display:grid;gap:10px;margin-top:32px}
@@ -267,7 +276,15 @@ body.is-closed .when,body.is-closed .seats,body.is-closed .sticky,body.is-closed
 .calc span{background:var(--canvas);border:1px solid var(--line);border-radius:16px;padding:12px 10px;font-size:13.5px;color:var(--ink2);line-height:1.35}
 .calc span b{display:block;font-size:22px;font-weight:900;color:var(--ink);margin-bottom:2px}
 .calc .big2{background:var(--pinksoft);border-color:var(--pinksoft)}.calc .big2 b{color:var(--pinkd);font-size:26px}
-.calc i{font-style:normal;font-weight:800;font-size:14px;color:var(--ink3)}
+.calc i{font-style:normal;font-weight:800;font-size:13px;color:var(--ink3);width:38px;height:38px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;line-height:1.1}
+.calc span b{white-space:nowrap}
+.faq details p+p{margin-top:-8px}
+.faq details .fine{display:block;margin-top:-6px;padding-bottom:16px}
+.faq details[open] summary~*{animation:fq .25s ease}@keyframes fq{from{opacity:0;transform:translateY(-4px)}}
+p,li,.cap,small{text-wrap:pretty}
+.faq summary,.now .big,.stp p{text-wrap:balance}
+@media (max-width:520px){.calc{gap:6px;grid-template-columns:1fr auto 1.5fr}.calc span{padding:10px 6px;font-size:12.5px}.calc span b{font-size:19px}.calc .big2 b{font-size:21px}}
+@media (max-width:640px){.rec{padding-bottom:28px}.prod{padding-top:36px}}
 .end{text-align:center;margin-top:36px}
 .ask{display:flex;align-items:center;gap:14px;justify-content:center;margin-top:26px;flex-wrap:wrap;text-align:right}
 .ask img{width:56px;height:56px;border-radius:50%}
@@ -363,7 +380,7 @@ footer .links{display:flex;gap:16px;justify-content:center;margin-top:8px}
       <div class="grp">
         <div class="gh"><span>חודש 2</span><b>עושות בפועל</b></div>
         <div class="stp"><span class="ring"><img src="img/dreams.webp" alt="" loading="lazy"><i class="n">6</i></span><div><h3>מסדרות פנסיה</h3><p>פגישה עם סוכן פנסיוני</p><span class="got">מסלול ודמי ניהול שבדקת</span></div></div>
-        <div class="stp"><span class="ring lm"><svg viewBox="0 0 24 24" fill="none" stroke="#191A2E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10 18.5h4"/><path d="M9.5 10.5l2 2 3.5-4"/></svg><i class="n">7</i></span><div><h3>פותחות תיק</h3><p>עם הדרכה, מסך אחרי מסך</p><span class="got">תיק השקעות על שמך</span></div></div>
+        <div class="stp"><span class="ring lm"><svg viewBox="0 0 24 24" fill="none" stroke="#C93485" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10 18.5h4"/><path d="M9.5 10.5l2 2 3.5-4"/></svg><i class="n">7</i></span><div><h3>פותחות תיק</h3><p>עם הדרכה, מסך אחרי מסך</p><span class="got">תיק השקעות על שמך</span></div></div>
         <div class="stp"><span class="ring"><img src="img/stage-activate.webp" alt="" loading="lazy"><i class="n">8</i></span><div><h3>מתחילות להשקיע</h3><p>הרכב תיק אישי, מותאם למטרות שלך</p><span class="got">כסף שנכנס לבד כל חודש</span></div></div>
       </div>
     </div>
@@ -486,10 +503,10 @@ footer .links{display:flex;gap:16px;justify-content:center;margin-top:8px}
       <details><summary>"אני צריכה לדבר עם בעלי"</summary><p>מעולה שאתם מחליטים יחד. בן הזוג מוזמן להיות שותף מלא, וכמו אדוה, לירון והדר, הרבה זוגות מגלים פה לראשונה איך מדברים על כסף ביחד. ואם הוא זה שמטפל בכסף, את לא מחליפה אותו, את מצטרפת להנהלה.</p></details>
       <details><summary>"אני לא מבינה בזה כלום"</summary><p>זו נקודת ההתחלה של רוב הנשים בליווי, והוא נבנה בדיוק בשבילן. את לא צריכה להבין כמו אנליסטית, את צריכה לנהל כמו מנכ״לית: מפה פשוטה, החלטות שמתקבלות פעם אחת, ואנשי מקצוע לידך בביצוע. ומה בדיוק לקנות מגיע מהמערכת של יועץ השקעות מוסמך.</p></details>
       <details><summary>"לא צפיתי בהדרכה. זה בשבילי?"</summary><p>כן. הליווי מתחיל מההתחלה, בלי שום ידע מוקדם, וההקדמה נפתחת מיד אחרי ההצטרפות.</p></details>
-      <details><summary>"2,800 ₪ זה הרבה כסף בשבילי עכשיו"</summary><div class="calc"><span><b>2,800 ₪</b>הליווי, פעם אחת</span><i>מול</i><span class="big2"><b>כ-114,000 ₪</b>מה ששנתיים של "אחר כך" עולות לילד אחד</span></div><p>בואי נעשה את החשבון. בהמחשה שראית למעלה, שנתיים של "אחר כך" עולות לילד אחד כ-114,000 ₪. זה פי 40 ממחיר הליווי, וזה רק על ילד אחד.<br><br>ואם יש לך 50,000 ₪ שיושבים בעו״ש, אינפלציה של 3% שוחקת מהם כ-1,500 ₪ בשנה. תוך פחות משנתיים הם מאבדים יותר ממחיר הליווי, בלי שעשית שום דבר. כבר במדרגה הראשונה בודקות איפה יושב אצלך כסף כזה.<br><br>אפשר לחלק עד 3 תשלומים, והפגישות והרכב התיק כלולים בלי תשלום נוסף. ושירה ירחי, שהתלבטה בדיוק על זה, התחילה בליווי להשקיע כל חודש.<br><small class="fine">המחשה: 9% בשנה בממוצע ואינפלציה של 3%, לפני מס ודמי ניהול. לא הבטחה לתשואה.</small></p></details>
-      <details><summary>"אין לי עכשיו 500 ₪ לכל ילד"</summary><div class="calc"><span><b>200 ₪</b>בחודש, מהלידה ועד גיל 25</span><i>הופכים ל</i><span class="big2"><b>כ-224,000 ₪</b>מתוכם רק 60,000 ₪ הפקדות</span></div><p>500 ₪ זו רק דוגמה מספרית שממחישה את הפוטנציאל. אפשר להתחיל להשקיע מכל סכום.<br><br>גם 200 ₪ בחודש, מהלידה ועד גיל 25, מגיעים בהמחשה לכ-224,000 ₪. ו-100 ₪ בחודש מגיעים לכ-112,000 ₪. מה שעושה את ההבדל הוא לא גודל הסכום, אלא המבנה והזמן.<br><br>ובמדרגה הראשונה ממפות את כל הכסף שלך, כולל כסף שמחכה לך. הרבה פעמים מתגלה שיש יותר ממה שחשבת.<br><small class="fine">המחשה: 9% בשנה בממוצע, לפני מס ודמי ניהול. לא הבטחה לתשואה.</small></p></details>
+      <details><summary>"2,800 ₪ זה הרבה כסף בשבילי&nbsp;עכשיו"</summary><div class="calc"><span><b>2,800 ₪</b>הליווי, פעם אחת</span><i>מול</i><span class="big2"><b>כ-114,000 ₪</b>מה ששנתיים של "אחר כך" עולות לילד אחד</span></div><p>בואי נעשה את החשבון. בהמחשה שראית למעלה, שנתיים של "אחר כך" עולות לילד אחד כ-114,000 ₪. זה פי 40 ממחיר הליווי, וזה רק על ילד אחד.</p><p>ואם יש לך 50,000 ₪ שיושבים בעו״ש, אינפלציה של 3% שוחקת מהם כ-1,500 ₪ בשנה. תוך פחות משנתיים הם מאבדים יותר ממחיר הליווי, בלי שעשית שום דבר. כבר במדרגה הראשונה בודקות איפה יושב אצלך כסף כזה.</p><p>אפשר לחלק עד 3 תשלומים, והפגישות והרכב התיק כלולים בלי תשלום נוסף. ושירה ירחי, שהתלבטה בדיוק על זה, התחילה בליווי להשקיע כל חודש.</p><p class="fine">המחשה: 9% בשנה בממוצע ואינפלציה של 3%, לפני מס ודמי ניהול. לא הבטחה לתשואה.</p></details>
+      <details><summary>"אין לי עכשיו 500 ₪ לכל ילד"</summary><div class="calc"><span><b>200 ₪</b>בחודש, מהלידה ועד גיל 25</span><i>←</i><span class="big2"><b>כ-224,000 ₪</b>מתוכם רק 60,000 ₪ הפקדות</span></div><p>500 ₪ זו רק דוגמה מספרית שממחישה את הפוטנציאל. אפשר להתחיל להשקיע מכל סכום.</p><p>גם 200 ₪ בחודש, מהלידה ועד גיל 25, מגיעים בהמחשה לכ-224,000 ₪. ו-100 ₪ בחודש מגיעים לכ-112,000 ₪. מה שעושה את ההבדל הוא לא גודל הסכום, אלא המבנה והזמן.</p><p>ובמדרגה הראשונה ממפות את כל הכסף שלך, כולל כסף שמחכה לך. הרבה פעמים מתגלה שיש יותר ממה שחשבת.</p><p class="fine">המחשה: 9% בשנה בממוצע, לפני מס ודמי ניהול. לא הבטחה לתשואה.</p></details>
       <details><summary>"אין לי זמן לזה"</summary><p>בגלל זה בנינו אותו קצר: שיעור של 5 עד 10 דקות, משימה אחת, בקצב שלך. ובסוף יש מנגנון שעובד לבד. את לא נכנסת לעוד פרויקט, את יוצאת מפרויקט שנקרא "לחיות בערפל".</p></details>
-      <details><summary>"זה קבוצתי, ואני צריכה משהו אישי"</summary><p>הדרך משותפת, התכנית שלך. פגישה אחת על אחת עם מתכננת פיננסית על המספרים שלך, והרכב תיק לפי המטרות והסכומים שלך. כל אחת יוצאת עם תכנית אחרת.</p></details>
+      <details><summary>"זה קבוצתי, ואני צריכה משהו&nbsp;אישי"</summary><p>הדרך משותפת, התכנית שלך. פגישה אחת על אחת עם מתכננת פיננסית על המספרים שלך, והרכב תיק לפי המטרות והסכומים שלך. כל אחת יוצאת עם תכנית אחרת.</p></details>
       <details><summary>"אני מפחדת לטעות"</summary><p>בגלל זה לא עושים את זה לבד, ובגלל זה ההשקעה עצמה מגיעה רק בחודש השני: אחרי מפה, כרית, מטרות ופגישה אישית עם מתכננת פיננסית. כל צעד עם הדרכה, עם מענה בקבוצה ועם לייב חודשי.</p></details>
       <details><summary>"מה קורה מיד אחרי התשלום?"</summary><p>ההקדמה נפתחת מיד, וביום ראשון 20.12 מתחילות יחד. שיעור קצר ומשימה אחת בכל פעם, ועם כל שאלה אפשר לפנות לנטלי בצ׳אט או לקבוצה.</p></details>
     </div>
@@ -543,6 +560,9 @@ footer .links{display:flex;gap:16px;justify-content:center;margin-top:8px}
     var io = new IntersectionObserver(function(es){ es.forEach(function(en){ var id = en.target.id; if (en.isIntersecting && !seen[id]) { seen[id] = 1; try{ window.recHit && window.recHit(SLUG + '-see-' + id); }catch(x){} } }); }, {threshold:.25});
     ['product','path','proof','join','faq'].forEach(function(id){ var el = document.getElementById(id); if (el) io.observe(el); });
   }
+  document.querySelectorAll('.vcard').forEach(function(c){ var v = c.querySelector('video'); v.controls = false;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'vplay'; b.setAttribute('aria-label', 'לנגן את העדות');
+    v.after(b); b.onclick = function(){ c.classList.add('playing'); v.controls = true; v.play(); }; });
   var mb = document.getElementById('morebtn');
   mb.addEventListener('click', function(){ document.getElementById('vwall').classList.remove('more-hidden'); mb.remove(); try{ window.recHit && window.recHit(SLUG + '-more-testimonials'); }catch(e){} });
   document.querySelectorAll('.faq details').forEach(function(d, i){ d.addEventListener('toggle', function(){ if (d.open) try{ window.recHit && window.recHit(SLUG + '-faq-' + (i + 1)); }catch(e){} }); });
