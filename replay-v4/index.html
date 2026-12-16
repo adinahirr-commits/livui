@@ -223,6 +223,13 @@ body.is-closed .when,body.is-closed .seats,body.is-closed .sticky,body.is-closed
 .now .kick{color:#C9C8D6}
 .hero-num{font-weight:900;font-size:clamp(64px,14vw,116px);line-height:1;color:var(--pink);letter-spacing:-.03em;margin-top:4px}
 .now h2{font-size:clamp(23px,4vw,32px);margin-top:10px}
+.now .hero-num{white-space:nowrap}
+@media (max-width:520px){.now .hero-num{font-size:min(15vw,64px)}}
+.slide{max-width:460px;margin:22px auto 26px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:16px 20px 14px}
+.slide label{display:block;font-size:17px;font-weight:800;color:#E9E7F0}
+.slide label b{color:var(--pink);font-size:24px;font-weight:900;margin-inline-start:6px}
+.slide input{width:100%;margin:14px 0 6px;accent-color:var(--pink);height:28px;cursor:pointer}
+.slide-hint{font-size:13.5px;color:#A3A2B6}
 .bars{display:grid;gap:16px;margin-top:34px;text-align:right}
 .bar{display:grid;grid-template-columns:120px 1fr 104px;gap:14px;align-items:center}
 .bar .bl{font-weight:800;font-size:16px;color:#E9E7F0}
@@ -237,31 +244,6 @@ body.is-closed .when,body.is-closed .seats,body.is-closed .sticky,body.is-closed
 .now .fine{color:#A3A2B6;margin-top:16px}
 .now .btn{margin-top:28px}
 @media (max-width:520px){.bar{grid-template-columns:1fr auto}.bar .bt{grid-column:1/-1;order:3}}
-
-/* ── חיסכון מול השקעה ── */
-.ccard{max-width:640px;margin:30px auto 0;background:#fff;border:1px solid var(--line);border-radius:28px;padding:24px 22px;box-shadow:var(--shadow)}
-.camt{display:grid;gap:10px;margin-bottom:18px}
-.camt label{font-size:17px;font-weight:900;color:var(--ink)}
-.camt label small{font-size:13px;font-weight:700;color:var(--pinkd);margin-inline-start:6px}
-.cin{display:flex;align-items:center;gap:8px;background:var(--canvas);border:1.5px solid var(--pink);border-radius:16px;padding:0 16px;min-height:58px;max-width:320px;margin:0 auto;width:100%}
-.cin input{flex:1;border:0;background:transparent;font:inherit;font-size:26px;font-weight:900;color:var(--ink);min-width:0;outline:none;direction:ltr;text-align:right}
-.cin i{font-style:normal;font-weight:800;color:var(--ink2);white-space:nowrap}
-.chips{display:flex;gap:8px;justify-content:center}
-.chips button{min-width:64px;min-height:44px;border-radius:var(--pill);border:1.5px solid var(--line);background:var(--canvas);font:inherit;font-weight:900;font-size:16px;color:var(--ink);cursor:pointer;padding:0 12px}
-.chips button.on{background:var(--pink);border-color:var(--pink)}
-.ctab{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:20px;overflow:hidden;font-size:16px}
-.ctab th{background:var(--ink);color:#fff;font-weight:800;padding:12px 8px;font-size:14px}
-.ctab td{padding:10px 8px;border-top:1px solid var(--line);font-weight:700;font-variant-numeric:tabular-nums;color:var(--ink)}
-.ctab td:first-child{font-weight:900}
-.ctab td.g{color:var(--pinkd);font-weight:900}
-.ctab tr.hl td{background:var(--pinksoft);font-size:18px;font-weight:900}
-.ctab tr.hl td.g{font-size:21px}
-.x6{display:flex;align-items:center;justify-content:center;gap:14px;background:var(--ink);color:#fff;border-radius:20px;padding:14px 18px;margin-top:14px}
-.x6 b{font-size:44px;font-weight:900;color:var(--pink);line-height:1;white-space:nowrap}
-.x6 span{font-size:15px;color:#C9C8D6;line-height:1.4;text-align:right}
-.ccard .fine{margin-top:12px}
-.ccard .btn{display:flex;margin:16px auto 0;max-width:420px}
-@media (max-width:640px){.ccard{padding:20px 14px}.ctab{font-size:14.5px}.ctab th{font-size:12.5px;padding:10px 5px}.ctab td{padding:9px 5px}.ctab tr.hl td{font-size:16px}.ctab tr.hl td.g{font-size:18px}.ccard .btn{font-size:16.5px;padding-inline:14px;white-space:nowrap}}
 
 /* ── 8. למי ── */
 .fit{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:32px;text-align:right}
@@ -488,41 +470,24 @@ footer .links{display:flex;gap:16px;justify-content:center;margin-top:8px}
 </section>
 
 <!-- 7. למה עכשיו -->
-<section class="now">
+<section class="now" id="now">
   <div class="narrow center">
     <span class="kick">למה עכשיו</span>
-    <p class="hero-num">626,420 ₪</p>
-    <h2>זה מה ש-7,000 ₪ ועוד 500 ₪ בחודש<br>יכולים להצמיח לילד אחד עד גיל 25</h2>
+    <div class="slide">
+      <label for="n-m">כמה תשקיעי בחודש? <b id="n-mv">500 ₪</b></label>
+      <input type="range" id="n-m" min="100" max="3000" step="50" value="500">
+      <span class="slide-hint">הזיזי ותראי מה קורה</span>
+    </div>
+    <p class="hero-num" id="n-fv">626,420 ₪</p>
+    <h2>זה מה ש-7,000 ₪ ועוד <span id="n-m2">500</span> ₪ בחודש<br>יכולים להצמיח לילד אחד עד גיל 25</h2>
     <div class="bars">
-      <div class="bar"><span class="bl">מתחילה היום</span><span class="bt"><span class="bf" style="width:100%"></span></span><b>626,420 ₪</b></div>
-      <div class="bar"><span class="bl">בעוד שנתיים</span><span class="bt"><span class="bf f2" style="width:81.8%"></span></span><b>512,637 ₪</b></div>
-      <div class="bar"><span class="bl">בעוד 5 שנים</span><span class="bt"><span class="bf f3" style="width:60%"></span></span><b>376,007 ₪</b></div>
+      <div class="bar"><span class="bl">מתחילה היום</span><span class="bt"><span class="bf" id="n-b0" style="width:100%"></span></span><b id="n-v0">626,420 ₪</b></div>
+      <div class="bar"><span class="bl">בעוד שנתיים</span><span class="bt"><span class="bf f2" id="n-b2" style="width:81.8%"></span></span><b id="n-v2">512,637 ₪</b></div>
+      <div class="bar"><span class="bl">בעוד 5 שנים</span><span class="bt"><span class="bf f3" id="n-b5" style="width:60%"></span></span><b id="n-v5">376,007 ₪</b></div>
     </div>
-    <p class="big">רק 157,000 ₪ מזה הן הפקדות.<br><em>כל השאר זה מה שהזמן מצמיח בשבילו, וכל שנה שמתחילים מוקדם יותר מוסיפה עוד.</em></p>
-    <p class="fine">המחשה: 7,000 ₪ בהתחלה ו-500 ₪ בחודש מהלידה ועד גיל 25, 9% בשנה בממוצע, לפני מס ודמי ניהול. "בעוד שנתיים / 5 שנים" = מתחילה כשהילד בן 2 או 5, עד אותו גיל 25. תשואת עבר אינה מבטיחה תשואה בעתיד.</p>
+    <p class="big">רק <span id="n-dep">157,000</span> ₪ מזה הן הפקדות.<br><em>כל השאר זה מה שהזמן מצמיח בשבילו, וכל שנה שמתחילים מוקדם יותר מוסיפה עוד.</em></p>
+    <p class="fine">המחשה: 7,000 ₪ בהתחלה והסכום החודשי שבחרת, מהלידה ועד גיל 25, 9% בשנה בממוצע, לפני מס ודמי ניהול. "בעוד שנתיים / 5 שנים" = מתחילה כשהילד בן 2 או 5, עד אותו גיל 25. תשואת עבר אינה מבטיחה תשואה בעתיד.</p>
     <a class="btn" data-t="pay-now" href="https://academy.mominvest.co.il/mukla/pay">אני מתחילה עכשיו</a>
-  </div>
-</section>
-
-<!-- 7ב. חיסכון מול השקעה + מחשבון -->
-<section class="center calc-sec" id="calc">
-  <div class="wrap">
-    <span class="kick">חיסכון מול השקעה</span>
-    <h2 class="h2">אותו כסף, שתי דרכים.</h2>
-    <div class="ccard">
-      <div class="camt">
-        <label for="c-month">כמה בחודש? <small>אפשר לשנות</small></label>
-        <div class="cin"><input type="text" inputmode="numeric" id="c-month" value="1,000" aria-label="סכום חודשי"><i>₪ בחודש</i></div>
-        <div class="chips"><button type="button" data-m="200">200</button><button type="button" data-m="500">500</button><button type="button" data-m="1000" class="on">1,000</button><button type="button" data-m="2000">2,000</button></div>
-      </div>
-      <table class="ctab">
-        <thead><tr><th>שנים</th><th>אם רק חוסכים</th><th>אם משקיעים</th></tr></thead>
-        <tbody id="c-rows"></tbody>
-      </table>
-      <div class="x6"><b id="c-x">פי 6</b><span>יותר ממה שהפקדת, אחרי 30 שנה</span></div>
-      <p class="fine">המחשה: הפקדה בתחילת כל חודש, 10% בשנה בממוצע, לפני מס ודמי ניהול. לא ייעוץ השקעות, ותשואת עבר אינה מבטיחה תשואה בעתיד.</p>
-      <a class="btn" data-t="pay-calc" href="https://academy.mominvest.co.il/mukla/pay">אני רוצה תכנית על המספרים שלי</a>
-    </div>
   </div>
 </section>
 
@@ -634,31 +599,32 @@ footer .links{display:flex;gap:16px;justify-content:center;margin-top:8px}
     // רישום חד-פעמי של הגעה לכל אזור
     var seen = {};
     var io = new IntersectionObserver(function(es){ es.forEach(function(en){ var id = en.target.id; if (en.isIntersecting && !seen[id]) { seen[id] = 1; try{ window.recHit && window.recHit(SLUG + '-see-' + id); }catch(x){} } }); }, {threshold:.25});
-    ['product','path','proof','calc','join','faq'].forEach(function(id){ var el = document.getElementById(id); if (el) io.observe(el); });
+    ['product','path','proof','now','join','faq'].forEach(function(id){ var el = document.getElementById(id); if (el) io.observe(el); });
   }
   document.querySelectorAll('.vcard').forEach(function(c){ var v = c.querySelector('video'); v.controls = false;
     var b = document.createElement('button'); b.type = 'button'; b.className = 'vplay'; b.setAttribute('aria-label', 'לנגן את העדות');
     v.after(b); b.onclick = function(){ c.classList.add('playing'); v.controls = true; v.play(); }; });
-  // מחשבון: הטבלה מתעדכנת לפי הסכום החודשי
+  // פס ההזזה ב"למה עכשיו": 7,000 בהתחלה + סכום חודשי, 9% עד גיל 25
   (function(){
-    var mo = document.getElementById('c-month'), rows = document.getElementById('c-rows'), used = false;
-    function num(){ var v = parseInt((mo.value || '').replace(/[^0-9]/g, ''), 10); return isNaN(v) ? 0 : Math.min(v, 1000000); }
-    function f(n){ return Math.round(n).toLocaleString('en-US') + ' ₪'; }
-    function calc(u){
-      var M = num(), r = 0.10 / 12, h = '', last = 0;
-      [5,10,15,20,25,30].forEach(function(y){
-        var n = y * 12, g = Math.pow(1 + r, n), fv = M * ((g - 1) / r) * (1 + r);
-        h += '<tr' + (y === 30 ? ' class="hl"' : '') + '><td>' + y + '</td><td>' + f(M * n) + '</td><td class="g">' + f(fv) + '</td></tr>';
-        if (y === 30) last = M ? fv / (M * n) : 0;
-      });
-      rows.innerHTML = h;
-      document.getElementById('c-x').textContent = 'פי ' + (last ? Math.floor(last) : 6);
-      document.querySelectorAll('.camt .chips button').forEach(function(b){ b.classList.toggle('on', +b.getAttribute('data-m') === M); });
-      if (u && !used) { used = true; try{ window.recHit && window.recHit(SLUG + '-calc-used'); }catch(e){} }
+    var sl = document.getElementById('n-m'); if (!sl) return;
+    var used = false, r = 0.09 / 12;
+    function fv(M, n){ var g = Math.pow(1 + r, n); return 7000 * g + M * (g - 1) / r; }
+    function f(n){ return Math.round(n).toLocaleString('en-US'); }
+    function upd(u){
+      var M = +sl.value, a = fv(M, 300), b = fv(M, 276), c = fv(M, 240);
+      document.getElementById('n-mv').textContent = f(M) + ' ₪';
+      document.getElementById('n-m2').textContent = f(M);
+      document.getElementById('n-fv').textContent = f(a) + ' ₪';
+      document.getElementById('n-v0').textContent = f(a) + ' ₪';
+      document.getElementById('n-v2').textContent = f(b) + ' ₪';
+      document.getElementById('n-v5').textContent = f(c) + ' ₪';
+      document.getElementById('n-b2').style.width = (b / a * 100) + '%';
+      document.getElementById('n-b5').style.width = (c / a * 100) + '%';
+      document.getElementById('n-dep').textContent = f(7000 + M * 300);
+      if (u && !used) { used = true; try{ window.recHit && window.recHit(SLUG + '-slider-used'); }catch(e){} }
     }
-    mo.addEventListener('input', function(){ var v = num(); mo.value = v ? v.toLocaleString('en-US') : ''; calc(true); });
-    document.querySelectorAll('.camt .chips button').forEach(function(b){ b.addEventListener('click', function(){ mo.value = (+b.getAttribute('data-m')).toLocaleString('en-US'); calc(true); }); });
-    calc();
+    sl.addEventListener('input', function(){ upd(true); });
+    upd();
   })();
   document.querySelectorAll('.faq details').forEach(function(d, i){ d.addEventListener('toggle', function(){ if (d.open) try{ window.recHit && window.recHit(SLUG + '-faq-' + (i + 1)); }catch(e){} }); });
 })();
