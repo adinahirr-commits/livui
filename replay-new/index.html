@@ -284,6 +284,78 @@ footer .links{margin-top:10px;display:flex;flex-wrap:wrap;justify-content:center
 .faq summary::after{content:"+";color:var(--pink);font-weight:900;font-size:22px;line-height:1}
 .faq details[open] summary::after{content:"−"}
 .faq details p{padding-bottom:14px;font-size:var(--t-s);color:var(--ink-soft);line-height:1.7}
+
+/* ═══ v2 ═══ */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pil{background:var(--canvas);border:1px solid var(--line);border-radius:var(--r);padding:22px 20px;text-align:center}
+.pil-ic{font-size:34px;display:block;margin-bottom:6px}
+.pil h3{font-size:var(--t-l);color:var(--pink-text)}
+.pil p{font-size:var(--t-s);color:var(--ink-soft);margin-top:6px;line-height:1.65}
+.ba{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:stretch;margin-top:26px}
+.ba-col{border-radius:var(--r);padding:20px 22px}
+.ba-col.now{background:#F1F0F4}.ba-col.after{background:var(--night);color:#F3F1EB}
+.ba-h{display:block;font-weight:900;font-size:var(--t-l);margin-bottom:8px}
+.after .ba-h{color:#F5A3CB}
+.ba-col ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:var(--t-s)}
+.ba-col li{padding-inline-start:26px;position:relative;line-height:1.5}
+.now li::before{content:"·";position:absolute;right:6px;font-weight:900;color:var(--muted)}
+.after li::before{content:"✓";position:absolute;right:0;color:#F5A3CB;font-weight:900}
+.ba-arrow{align-self:center;font-size:30px;color:var(--pink);font-weight:900}
+@media (max-width:700px){.pillars{grid-template-columns:1fr}.ba{grid-template-columns:1fr}.ba-arrow{text-align:center;transform:rotate(-90deg)}}
+.jars{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:start}
+.jar-w{text-align:center;background:var(--white);border-radius:var(--r);padding:20px 14px 18px}
+.jar{position:relative;width:96px;height:118px;margin:14px auto 14px;border:4px solid var(--night);border-top-width:0;border-radius:18px 18px 30px 30px;overflow:hidden;background:#fff}
+.jar .lid{position:absolute;top:0;left:-4px;right:-4px;height:12px;background:var(--night);border-radius:6px;z-index:2}
+.jar .liq{position:absolute;bottom:0;left:0;right:0;border-radius:0 0 24px 24px}
+.j1 .liq{background:linear-gradient(#C9C8D8,#A9A8BA)}
+.j2 .liq{background:linear-gradient(#BFE3C8,#7FC394)}
+.j3 .liq{background:linear-gradient(#FFE3A3,#F5C04A)}
+.j4 .liq{background:linear-gradient(#F5A3CB,#E0408F)}
+.jar .jn{position:absolute;inset:0;display:grid;place-items:center;font-weight:900;font-size:34px;color:var(--night);z-index:1}
+.j4 .jn{color:#fff}
+.jar .grow{position:absolute;top:16px;left:8px;font-weight:900;color:var(--pink);font-size:20px;z-index:1}
+.jar-w h3{font-size:var(--t-m)}
+.jt{display:block;color:var(--pink-text);font-size:var(--t-s);margin-top:2px}
+.jar-w p{font-size:15px;color:var(--ink-soft);margin-top:6px;line-height:1.6}
+.jw{display:block;margin-top:10px;font-size:13px;font-weight:700;background:var(--cream);border-radius:10px;padding:6px 8px;line-height:1.45}
+@media (max-width:760px){.jars{grid-template-columns:repeat(2,1fr)}.jar{width:80px;height:100px}}
+.jar-flow{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.jar-flow div{background:var(--night);color:#F3F1EB;border-radius:14px;padding:14px 18px;font-size:var(--t-s);text-align:center}
+.jar-flow b{color:#F5A3CB}
+@media (max-width:600px){.jar-flow{grid-template-columns:1fr}}
+.jar-you{text-align:center;margin-top:20px;font-size:var(--t-m);line-height:1.7}
+.phase{display:flex;gap:14px;align-items:center;background:var(--night);color:#F3F1EB;border-radius:var(--r);padding:16px 20px;margin:30px 0 14px}
+.phase:first-of-type{margin-top:0}
+.ph-n{flex:none;background:var(--pink);color:#fff;font-weight:900;border-radius:12px;padding:8px 12px;font-size:15px}
+.phase h3{font-size:var(--t-l);color:#fff}
+.phase p{font-size:15px;color:#C7C6D4}
+.road{list-style:none;margin:0;padding:0;display:grid;gap:12px;position:relative}
+.road li{display:grid;grid-template-columns:48px 1fr;gap:14px;align-items:start}
+.rn{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:22px;background:var(--pink-soft);color:var(--pink-text);border:2px solid var(--pink)}
+.key .rn{background:var(--pink);color:#fff}
+.rc{background:var(--canvas);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.key .rc{border-color:var(--pink);box-shadow:0 14px 30px -24px rgba(224,64,143,.9)}
+.rc h4{margin:0;font-size:var(--t-l);font-weight:900}
+.rc h4 small{font-weight:600;color:var(--muted);font-size:var(--t-s)}
+.rc dl{margin:10px 0 0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:15px;line-height:1.6}
+.rc dt{font-weight:800;white-space:nowrap}
+.rc dd{margin:0;color:var(--ink-soft)}
+.rc dd:last-child{color:var(--pink-text);font-weight:800}
+@media (max-width:560px){.rc dl{grid-template-columns:1fr;gap:2px}.rc dd{margin-bottom:8px}}
+.along{margin-top:22px;background:var(--cream);border-radius:14px;padding:16px 20px;font-size:var(--t-s);line-height:1.7;text-align:center}
+.fast{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.fast div{background:rgba(255,255,255,.06);border-radius:var(--r);padding:20px}
+.fast span{font-size:28px}
+.fast h3{font-size:var(--t-l);color:#fff;margin-top:4px}
+.fast p{font-size:var(--t-s);color:#C7C6D4;margin-top:4px;line-height:1.65}
+@media (max-width:640px){.fast{grid-template-columns:1fr}}
+.alone{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.alone div{border-radius:var(--r);padding:18px 20px}
+.al-a{border:1px dashed rgba(255,255,255,.3)}.al-a b{color:#C7C6D4}
+.al-b{background:var(--pink)}.al-b b{color:#fff}
+.alone p{font-size:var(--t-s);margin-top:4px;line-height:1.6}
+.al-b p{color:#fff}
+@media (max-width:560px){.alone{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -318,6 +390,25 @@ footer .links{margin-top:10px;display:flex;flex-wrap:wrap;justify-content:center
     <div class="act" style="margin-top:0">
       <a class="btn" data-t="pay-top" href="https://academy.mominvest.co.il/mukla/pay">אני מצטרפת לליווי</a>
       <small>מספר המקומות מוגבל</small>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ v2: מה זה הליווי, בשורה אחת ═══ -->
+<section class="band b-white" id="what">
+  <div class="wide">
+    <div class="hd"><span class="eb">הליווי של אמא משקיעה, בקצרה</span><h2>חודשיים.<br>ואת יוצאת עם כסף מסודר, מושקע,<br>ועובד בשבילך לבד.</h2><p>לא עוד קורס שלומדים ושוכחים. ליווי שנותן לך שלושה דברים ביחד:</p></div>
+    <div class="pillars">
+      <div class="pil"><span class="pil-ic">📚</span><h3>הידע</h3><p>כל מה שצריך להבין, בשפה פשוטה: איפה הכסף שלך, איך מגינים עליו, ואיך הוא גדל. ככה כל החלטה נשארת שלך.</p></div>
+      <div class="pil"><span class="pil-ic">🧩</span><h3>הסדר שלך</h3><p>תוכנית שמותאמת אישית אלייך: הכדים שלך, המטרות שלך, ופגישה אחת על אחת עם מתכננת פיננסית על המספרים שלך.</p></div>
+      <div class="pil"><span class="pil-ic">🚀</span><h3>הביצוע</h3><p>עושות את זה בפועל: מסדרות את הפנסיה, פותחות תיק השקעות, ומתחילות להשקיע עם הוראת קבע. אנשי מקצוע לידך.</p></div>
+    </div>
+    <div class="ba">
+      <div class="ba-col now"><span class="ba-h">היום</span>
+        <ul><li>הכסף יושב בעו״ש</li><li>לא בטוחה מה יש לי ואיפה</li><li>יודעת שצריך להשקיע, ודוחה</li><li>מפחדת לטעות</li></ul></div>
+      <div class="ba-arrow" aria-hidden="true">←</div>
+      <div class="ba-col after"><span class="ba-h">בעוד חודשיים</span>
+        <ul><li>לכל שקל יש בית ותפקיד</li><li>כרית ביטחון, ושקט בבטן</li><li>תוכנית אישית בדף אחד</li><li>תיק פתוח והוראת קבע שרצה, גם לילדים</li></ul></div>
     </div>
   </div>
 </section>
@@ -380,20 +471,96 @@ footer .links{margin-top:10px;display:flex;flex-wrap:wrap;justify-content:center
   </div>
 </section>
 
-<!-- ═══ חדש: 8 המדרגות ═══ -->
+<!-- ═══ v2: שיטת הכדים ═══ -->
+<section class="band b-cream" id="jars">
+  <div class="wide">
+    <div class="hd"><span class="eb">שיטת הכדים</span><h2>לכל שקל יש בית.<br>ולכל בית יש תפקיד.</h2><p>רוב הנשים מחזיקות את כל הכסף במקום אחד, בעו״ש. ואז או שהוא יושב ונשחק, או שמשקיעות בלי רשת ביטחון ונבהלות בירידה הראשונה. בשיטת הכדים מחלקות את הכסף לארבעה, לפי מתי תצטרכי אותו.</p></div>
+    <div class="jars">
+      <div class="jar-w"><div class="jar j1"><span class="lid"></span><span class="liq" style="height:45%"></span><span class="jn">1</span></div>
+        <h3>🏠 עו״ש</h3><b class="jt">הכסף של החודש</b><p>משכורת נכנסת, חשבונות יוצאים. אותו לא משקיעים.</p><span class="jw">איפה: בחשבון העו״ש</span></div>
+      <div class="jar-w"><div class="jar j2"><span class="lid"></span><span class="liq" style="height:88%"></span><span class="jn">2</span></div>
+        <h3>🛟 כרית ביטחון</h3><b class="jt">הכסף לבלת״ם</b><p>מכונית שהתקלקלה, תקופה בלי הכנסה. הוא מחכה, ואת ישנה בשקט.</p><span class="jw">איפה: מקום נזיל ובטוח, כמו קרן כספית או פיקדון</span></div>
+      <div class="jar-w"><div class="jar j3"><span class="lid"></span><span class="liq" style="height:60%"></span><span class="jn">3</span></div>
+        <h3>✈️ מטרות קרובות</h3><b class="jt">מה שמתוכנן לשנים הקרובות</b><p>חופשה, שיפוץ, רכב, חופשת לידה, מקדמה לדירה.</p><span class="jw">איפה: מסלול זהיר יותר, לפי מתי תצטרכי אותו</span></div>
+      <div class="jar-w"><div class="jar j4"><span class="lid"></span><span class="liq" style="height:72%"></span><span class="jn">4</span><span class="grow">↑</span></div>
+        <h3>🌳 טווח רחוק</h3><b class="jt">משם צומח ההון</b><p>כסף שלא נוגעים בו 10 שנים ומעלה: החצי מיליון לילד, הפרישה, החופש.</p><span class="jw">איפה: שוק ההון, מדדי מניות</span></div>
+    </div>
+    <div class="jar-flow">
+      <div><b>קודם</b> ממלאות את כד 1 וכד 2: הבסיס והביטחון.</div>
+      <div><b>ואז</b> את כד 3 וכד 4 ביחד: גם ההווה וגם העתיד.</div>
+    </div>
+    <p class="jar-you">בליווי את בונה את <b>הכדים שלך</b>: כמה בכל כד, איפה הוא יושב וכמה נכנס אליו כל חודש. ובפגישה האישית מדייקות את זה על המספרים שלך.</p>
+    <p class="fine">אלה עקרונות כלליים, לא המלצה אישית. ההתאמה האישית נעשית מול איש מקצוע.</p>
+  </div>
+</section>
+
+<!-- ═══ v2: 8 המדרגות ═══ -->
 <section class="band b-white" id="steps">
   <div class="wide">
-    <div class="hd"><span class="eb">הליווי של אמא משקיעה</span><h2>8 המדרגות של אמא משקיעה</h2><p>מה שראית בהדרכה, הפעם על המספרים שלך ועם אנשי מקצוע לידך. חודש של תכנון, פגישה אישית, וחודש של ביצוע. ההקדמה נפתחת מיד אחרי ההצטרפות, והשבוע הראשון ביום ראשון 20.12.</p></div>
-    <ol class="stairs">
-      <li class="ph" data-ph="חודש 1 · תכנון"><span class="n">1</span><div><h3>ממפות</h3><p>מה כבר יש לך, כולל כסף שלא ידעת שקיים, מה מגיע לך, ומה התזרים.</p><em>יוצאת עם: 3 המספרים שלך</em></div></li>
-      <li><span class="n">2</span><div><h3>מגינות</h3><p>כרית ביטחון במקום הנכון, וחלוקה לכדים: להיום, לעתיד הקרוב ולעתיד הרחוק.</p><em>יוצאת עם: רשת ביטחון</em></div></li>
-      <li><span class="n">3</span><div><h3>מחלקות</h3><p>לכל מטרה סכום, תאריך, וההשקעה שמתאימה לה. לכל שקל יש בית.</p><em>יוצאת עם: טבלת המטרות שלך</em></div></li>
-      <li><span class="n">4</span><div><h3>משקיעות</h3><p>איפה יעבוד הכסף לטווח הרחוק, ולמה קונים את כל הסל ולא מניה אחת.</p><em>יוצאת עם: טיוטת תוכנית</em></div></li>
-      <li class="ph" data-ph="באמצע הדרך"><span class="n">5</span><div><h3>פגישה אישית עם מתכננת פיננסית</h3><p>אחת על אחת, על המספרים שלך. נכנסת עם טיוטה.</p><em>יוצאת עם: תוכנית אישית בדף אחד</em></div></li>
-      <li class="ph" data-ph="חודש 2 · ביצוע"><span class="n">6</span><div><h3>סדר בתיק הפנסיוני</h3><p>פגישה עם סוכן פנסיוני: פנסיה, קרן השתלמות וביטוחים, במסלולים נכונים ובדמי ניהול נמוכים.</p><em>יוצאת עם: תיק פנסיוני מסודר</em></div></li>
-      <li><span class="n">7</span><div><h3>פותחת תיק השקעות</h3><p>על השם שלך, בשוק ההון, עם הדרכה מסך אחרי מסך.</p><em>יוצאת עם: תיק השקעות פתוח</em></div></li>
-      <li class="top8"><span class="n">8</span><div><h3>מה בדיוק לקנות</h3><p>הרכב תיק אישי מהמערכת של יפתח וגנר, יועץ השקעות מוסמך, והוראת קבע חודשית, גם לילדים.</p><em>יוצאת עם: כסף שעובד כל חודש, לבד</em></div></li>
+    <div class="hd"><span class="eb">מה את מקבלת, צעד אחרי צעד</span><h2>8 המדרגות של אמא משקיעה</h2><p>הדרך מ"כסף שיושב" ל"כסף שעובד", בסדר הנכון. בכל מדרגה: מה את עושה, מי לידך, ועם מה את יוצאת.</p></div>
+
+    <div class="phase"><span class="ph-n">חודש 1</span><div><h3>מבינה ומסדרת</h3><p>שיעור קצר וכלי אחד בכל שבוע. בסוף החודש הכדים שלך ממופים ויש לך טיוטת תוכנית.</p></div></div>
+    <ol class="road">
+      <li><span class="rn">1</span><div class="rc"><h4>ממפות <small>· רואה את כל התמונה</small></h4>
+        <dl><dt>📝 מה את עושה</dt><dd>אוספת למקום אחד את כל הכסף: עו״ש, חסכונות, פנסיה וקופות. ובודקת כסף שמגיע לך ועוד לא לקחת, כמו החזרי מס.</dd>
+        <dt>🤝 מי לידך</dt><dd>שיעור קצר, כלי באפליקציה שמסדר לך את המספרים, ועוזרת אישית בצ׳אט.</dd>
+        <dt>🎁 יוצאת עם</dt><dd>3 המספרים שלך: כמה יש, כמה נכנס, כמה נשאר.</dd></dl></div></li>
+      <li><span class="rn">2</span><div class="rc"><h4>מגינות <small>· בונה רשת ביטחון</small></h4>
+        <dl><dt>📝 מה את עושה</dt><dd>מחליטה כמה להשאיר בעו״ש, כמה בכרית ביטחון ואיפה היא יושבת. ואם יש מינוס, איך יוצאים ממנו. אלה כד 1 וכד 2.</dd>
+        <dt>🤝 מי לידך</dt><dd>שיעור קצר וכלי שמחשב לך את הכרית.</dd>
+        <dt>🎁 יוצאת עם</dt><dd>כרית ביטחון במקום הנכון.</dd></dl></div></li>
+      <li><span class="rn">3</span><div class="rc"><h4>מחלקות <small>· נותנת לכל שקל בית</small></h4>
+        <dl><dt>📝 מה את עושה</dt><dd>קובעת מטרות עם סכום ותאריך: חופשה, דירה, הילדים, הפרישה. ומחשבת כמה לשים כל חודש לכל מטרה. אלה כד 3 וכד 4.</dd>
+        <dt>🤝 מי לידך</dt><dd>טבלת המטרות והמחשבון באפליקציה.</dd>
+        <dt>🎁 יוצאת עם</dt><dd>טבלת המטרות שלך.</dd></dl></div></li>
+      <li><span class="rn">4</span><div class="rc"><h4>משקיעות <small>· מבינה איך הכסף עובד</small></h4>
+        <dl><dt>📝 מה את עושה</dt><dd>לומדת את עולם ההשקעות בשפה פשוטה: למה קונים את כל הסל ולא מניה אחת, מה זה דמי ניהול, ואיפה יעבוד הכסף לטווח הרחוק.</dd>
+        <dt>🤝 מי לידך</dt><dd>שיעור קצר ומפת ההשקעות.</dd>
+        <dt>🎁 יוצאת עם</dt><dd>טיוטת תוכנית, מוכנה לפגישה האישית.</dd></dl></div></li>
     </ol>
+
+    <div class="phase p2"><span class="ph-n">באמצע</span><div><h3>מתאימה הכל אלייך</h3><p>כאן הידע הופך לתוכנית שהיא רק שלך.</p></div></div>
+    <ol class="road" start="5">
+      <li class="key"><span class="rn">5</span><div class="rc"><h4>פגישה אישית <small>· אחת על אחת</small></h4>
+        <dl><dt>📝 מה את עושה</dt><dd>מגיעה עם הטיוטה, ועוברות יחד על המספרים שלך: כמה לכל מטרה, איזה סוג מוצר מתאים לכל מטרה, ומה עושים עם הכסף שכבר יש לך.</dd>
+        <dt>🤝 מי לידך</dt><dd>מתכננת פיננסית.</dd>
+        <dt>🎁 יוצאת עם</dt><dd>תוכנית אישית בדף אחד, והצעד הבא שלך.</dd></dl></div></li>
+    </ol>
+
+    <div class="phase p3"><span class="ph-n">חודש 2</span><div><h3>עושה את זה בפועל</h3><p>מהתוכנית לכסף שעובד. כל צעד עם הדרכה ועם איש מקצוע.</p></div></div>
+    <ol class="road" start="6">
+      <li><span class="rn">6</span><div class="rc"><h4>מסדרת את מה שכבר יש <small>· פנסיה וביטוחים</small></h4>
+        <dl><dt>📝 מה את עושה</dt><dd>עוברת על הפנסיה, קרן ההשתלמות והביטוחים: מסלול נכון, דמי ניהול נמוכים, ובדיקה של כסף שנשכח.</dd>
+        <dt>🤝 מי לידך</dt><dd>סוכן פנסיוני, בפגישה איתך.</dd>
+        <dt>🎁 יוצאת עם</dt><dd>תיק פנסיוני מסודר.</dd></dl></div></li>
+      <li><span class="rn">7</span><div class="rc"><h4>פותחת תיק השקעות <small>· על השם שלך</small></h4>
+        <dl><dt>📝 מה את עושה</dt><dd>בוחרת בין תיק מנוהל לעצמאי, ופותחת חשבון בשוק ההון.</dd>
+        <dt>🤝 מי לידך</dt><dd>הדרכה מסך אחרי מסך, וקבוצת הווטסאפ אם נתקעת.</dd>
+        <dt>🎁 יוצאת עם</dt><dd>תיק השקעות פתוח.</dd></dl></div></li>
+      <li class="key"><span class="rn">8</span><div class="rc"><h4>מתחילה להשקיע <small>· בפועל</small></h4>
+        <dl><dt>📝 מה את עושה</dt><dd>מקבלת הרכב תיק אישי, כלומר מה בדיוק לקנות, קונה, ומגדירה הוראת קבע חודשית. גם לילדים.</dd>
+        <dt>🤝 מי לידך</dt><dd>המערכת של יפתח וגנר, יועץ השקעות מוסמך.</dd>
+        <dt>🎁 יוצאת עם</dt><dd>כסף שעובד כל חודש, לבד.</dd></dl></div></li>
+    </ol>
+
+    <div class="along"><b>ולאורך כל הדרך:</b> 3 חודשים בקבוצת ווטסאפ מנוהלת · לייב שאלות ותשובות חודשי עם עדי · עוזרת אישית בצ׳אט בכל שעה · שנה של גישה לכל השיעורים והכלים</div>
+  </div>
+</section>
+
+<!-- ═══ v2: למה זו הדרך המהירה ═══ -->
+<section class="band b-night" id="fast">
+  <div class="wide">
+    <div class="hd"><span class="eb">למה זה עובד</span><h2>הדרך הכי מהירה<br>לכסף מסודר ומושקע</h2></div>
+    <div class="fast">
+      <div><span>🧭</span><h3>הסדר הנכון</h3><p>קודם מפה ורשת ביטחון, ורק אז השקעה. ככה לא חוזרות אחורה, ולא נבהלות כשהשוק זז.</p></div>
+      <div><span>🎯</span><h3>צעד אחד בכל פעם</h3><p>שיעור של 5 עד 10 דקות ופעולה אחת. הצעד הבא כבר מחכה לך באפליקציה, ולא צריך לזכור כלום.</p></div>
+      <div><span>🤝</span><h3>אנשי מקצוע לידך</h3><p>מתכננת פיננסית, סוכן פנסיוני, והמערכת של יועץ השקעות מוסמך. לא צריך לחפש, לבדוק ולהשוות לבד.</p></div>
+      <div><span>📚</span><h3>ידע שנשאר שלך</h3><p>את מבינה כל החלטה. ככה את ממשיכה לבד גם אחרי הליווי, בביטחון.</p></div>
+    </div>
+    <div class="alone">
+      <div class="al-a"><b>לבד</b><p>עוד סרטון, עוד קבוצה, עוד שנה שמחכים "לזמן המתאים".</p></div>
+      <div class="al-b"><b>בליווי</b><p>חודשיים, ואת עם תוכנית אישית, תיק פתוח והוראת קבע שרצה.</p></div>
+    </div>
   </div>
 </section>
 
@@ -429,25 +596,6 @@ footer .links{margin-top:10px;display:flex;flex-wrap:wrap;justify-content:center
       <details><summary>"זה קבוצתי, ואני צריכה משהו אישי"</summary><p>הדרך משותפת, התוכנית שלך. יש פגישה אחת על אחת עם מתכננת פיננסית על המספרים שלך, והרכב תיק אישי לפי המטרות והסכומים שלך. כל אחת יוצאת עם תיק אחר.</p></details>
       <details><summary>"אני מפחדת לטעות"</summary><p>בדיוק בשביל זה לא עושים את זה לבד: שיעור קצר, משימה אחת, 3 חודשים של מענה בקבוצת הווטסאפ, ולייב חודשי עם עדי. ומשקיעות רק במדרגה הרביעית, אחרי מפה, כרית וחלוקה, כדי שירידה בשוק לא תהפוך לבהלה.</p></details>
       <details><summary>"אולי בקבוצה הבאה"</summary><p>מה יעלה לך יותר: תהליך מסודר עכשיו, או עוד שנתיים של דחייה? בדוגמה מההדרכה, שנתיים עולות לילד כ-114,000 ₪. הקבוצה מתחילה ביום ראשון 20.12, ויש בה 15 מקומות.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- 4. מה יש בפנים -->
-<section class="band b-cream">
-  <div class="col">
-    <div class="hd"><span class="eb">מה יש בפנים</span><h2>כל מה שצריך כדי לעשות,<br>לא רק ללמוד</h2></div>
-    <div class="cards">
-      <div class="card"><span class="ic" aria-hidden="true">🎬</span><h3>שיעורים קצרים</h3><p>5 עד 10 דקות כל אחד, בקצב שלך, ופעולה אחת אחרי כל שיעור. אפשר לחזור לכל שיעור כל השנה.</p></div>
-      <div class="card"><span class="ic" aria-hidden="true">📱</span><h3>האזור האישי באפליקציה</h3><p>כל המספרים והכלים שלך במקום אחד: כמה יש לך, כמה נשאר בחודש, הכרית והמטרות.</p></div>
-      <div class="card"><span class="ic" aria-hidden="true">💬</span><h3>עוזרת אישית בצ'אט</h3><p>בתוך האפליקציה, זמינה בכל שעה, לכל שאלה שעולה בדרך.</p></div>
-      <div class="card"><span class="ic" aria-hidden="true">🤝</span><h3>פגישה אישית עם מתכננת פיננסית</h3><p>אחת על אחת, על המספרים שלך. יוצאת עם תוכנית אישית בדף אחד.</p></div>
-      <div class="card"><span class="ic" aria-hidden="true">🛡️</span><h3>פגישה עם סוכן פנסיוני</h3><p>סדר בכל התיק הפנסיוני: מסלולים נכונים, דמי ניהול נמוכים, וכסף שנשכח.</p></div>
-      <div class="card"><span class="ic" aria-hidden="true">📲</span><h3>פתיחת תיק בשוק ההון</h3><p>הדרכה מסך אחרי מסך, עד שהתיק פתוח.</p></div>
-      <div class="card"><span class="ic" aria-hidden="true">📊</span><h3>הרכב תיק אישי</h3><p>מהמערכת של יפתח וגנר, יועץ השקעות מוסמך. בלי לנחש מה לקנות.</p></div>
-      <div class="card"><span class="ic" aria-hidden="true">👭</span><h3>3 חודשים בקבוצת הווטסאפ</h3><p>קבוצה מנוהלת שבה השאלות שלך נענות. נתקעת מול טופס? שולחת צילום מסך.</p></div>
-      <div class="card"><span class="ic" aria-hidden="true">🎥</span><h3>לייב שאלות ותשובות חודשי</h3><p>בזום, עם עדי. כל שאלה לעומק מגיעה לכאן.</p></div>
-      <div class="card"><span class="ic" aria-hidden="true">🗓️</span><h3>שנה של גישה</h3><p>כל השיעורים והכלים פתוחים לך שנה שלמה.</p></div>
     </div>
   </div>
 </section>
