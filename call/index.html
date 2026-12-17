@@ -949,7 +949,9 @@ html.a11y-contrast .voucher{background:#b0125f}
 (function(){var w=document.getElementById('heroVideo');if(!w)return;var v=w.querySelector('video'),b=w.querySelector('.vstart');if(!v||!b)return;
     var local=/claude\.ai$/.test(location.hostname)||location.protocol==='file:',sent={}
 .hero-vid{margin:22px auto 0}
+.hero-mock{display:block;width:100%;max-width:560px;height:auto;margin:22px auto 0}.vidsec{padding:34px 0 10px}.vidsec .vplayer{margin:0 auto}
 </style>
+<script>/* נחיתה על הכותרת: בלי שחזור גלילה ובלי עוגן מהמודעה */(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";}catch(e){}var touched=false;["touchstart","wheel","keydown","mousedown"].forEach(function(t){addEventListener(t,function(){touched=true;},{passive:true,once:true});});if(location.hash&&/[?&]utm_/.test(location.search)){try{history.replaceState(null,"",location.pathname+location.search);}catch(e){}}function up(){if(!touched&&!location.hash)window.scrollTo(0,0);}addEventListener("DOMContentLoaded",up);addEventListener("load",function(){up();setTimeout(up,300);setTimeout(up,1200);});addEventListener("pageshow",up);})();</script>
 </head>
 <body>
 <script>window.RET=/[?&]ret=1/.test(location.search);if(window.RET)document.documentElement.classList.add('ret');
@@ -966,11 +968,18 @@ window.PAID=!window.RET&&/[?&]utm_medium=paid(&|$)/.test(location.search);if(win
   <div class="wrap">
     <h1 data-ret="הידע כבר אצלך.<br><span class=&quot;accent&quot;>מה שחסר זה סדר</span><br>על המספרים שלך">שמרת בצד סכום כסף יפה.<br><span class="accent">הגיע הזמן שיתחיל לייצר שפע</span><br>ורשת ביטחון אמיתית לילדים שלך</h1>
     <div class="cta-row paidonly"><a class="btn go" data-cta="hero-paid" href="#join">אני רוצה לקבוע שיחה קצרה, בלי עלות</a></div>
-    <div class="vframe real vplayer hero-vid" id="heroVideo"><video playsinline preload="none" poster="video/poster.jpg" controlslist="nodownload noremoteplayback" disablepictureinpicture disableremoteplayback oncontextmenu="return false"><source src="video/shita.mp4" type="video/mp4"></video><button class="vstart" type="button" aria-label="להפעלת הסרטון של עדי, 6 דקות"><span class="vpb" aria-hidden="true"></span><span class="vlbl">לצפייה בסרטון</span></button><div class="vspeed" id="vSpeed" role="group" aria-label="מהירות הסרטון"><button type="button" data-r="1" aria-pressed="true" aria-label="מהירות רגילה">1×</button><button type="button" data-r="1.5" aria-pressed="false">1.5×</button><button type="button" data-r="2" aria-pressed="false">2×</button></div></div>
+    <img class="hero-mock" src="../assets/mockup-livui.webp" alt="עדי, ולידה המערכת של הליווי: שיעור הכדים במחשב והמסע האישי בטלפון" width="1600" height="1065" fetchpriority="high" decoding="async">
     <p class="brandline hero-brand">״אמא משקיעה״</p>
     <p class="sub" data-ret="שיחה אישית אחת עם הצוות של אמא משקיעה: עוברות על מה שיש לך היום, מה המטרות, ומה הצעד הנכון הבא לך. בלי עלות ובלי התחייבות.">יש כל כך הרבה כסף שיושב ומעלה אבק. בחודשיים של תכנון וביצוע נסדר את מה שכבר יש לך, כדי שתישני סוף סוף בשקט.</p>
     <div class="cta-row"><a class="btn go" data-cta="hero" href="#join" data-ret="אני רוצה שיחת ייעוץ בלי עלות" data-paid="אני רוצה לקבוע שיחה קצרה, בלי עלות">אני רוצה לשריין מקום למחזור הקרוב</a></div>
     <p class="hero-grp nopaid"><span class="grp-line">הקבוצה הקרובה מתחילה ביום ראשון, 20.12</span></p>
+  </div>
+</section>
+
+<!-- ========== הסרטון של עדי (17/12: ירד מראש הדף, במקומו המוקאפ) ========== -->
+<section class="vidsec band-white">
+  <div class="wrap">
+    <div class="vframe real vplayer" id="heroVideo"><video playsinline preload="none" poster="video/poster.jpg" controlslist="nodownload noremoteplayback" disablepictureinpicture disableremoteplayback oncontextmenu="return false"><source src="video/shita.mp4" type="video/mp4"></video><button class="vstart" type="button" aria-label="להפעלת הסרטון של עדי, 6 דקות"><span class="vpb" aria-hidden="true"></span><span class="vlbl">לצפייה בסרטון</span></button><div class="vspeed" id="vSpeed" role="group" aria-label="מהירות הסרטון"><button type="button" data-r="1" aria-pressed="true" aria-label="מהירות רגילה">1×</button><button type="button" data-r="1.5" aria-pressed="false">1.5×</button><button type="button" data-r="2" aria-pressed="false">2×</button></div></div>
   </div>
 </section>
 
