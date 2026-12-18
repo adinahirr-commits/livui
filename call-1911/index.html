@@ -5,14 +5,14 @@
 <script>window.NEXT=(Date.now()>=new Date('2026-10-29T00:00:00+02:00').getTime())||/[?&]next=1/.test(location.search);if(window.NEXT)document.documentElement.classList.add('next');</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>הליווי של אמא משקיעה · שיחת ייעוץ</title>
-<meta name="description" content="תכנית הליווי של עדי סומך, אמא משקיעה: 28 ימים שבסופם הכסף שלך עובד מעצמו. משאירה פרטים ודפני מהצוות חוזרת אלייך לשיחת ייעוץ קצרה, בלי עלות.">
+<meta name="description" content="תכנית הליווי של עדי סומך, אמא משקיעה: חודשיים שבסופם הכסף שלך עובד מעצמו. משאירה פרטים ודפני מהצוות חוזרת אלייך לשיחת ייעוץ קצרה, בלי עלות.">
 <link rel="canonical" href="https://livui.mominvest.co.il/call/">
 <link rel="icon" href="../assets/logo.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
 <meta property="og:site_name" content="אמא משקיעה">
 <meta property="og:title" content="״אמא משקיעה״ · מכמה מאות שקלים בחודש להון משפחתי">
-<meta property="og:description" content="תכנית של 28 ימים שבסופה יש לך הוראת קבע שרצה כל חודש לתוך הרכב אישי שמתאים למטרות שלך. שיחת ייעוץ קצרה, בלי עלות.">
+<meta property="og:description" content="ליווי של חודשיים שבסופו יש לך הוראת קבע שרצה כל חודש לתוך הרכב אישי שמתאים למטרות שלך. שיחת ייעוץ קצרה, בלי עלות.">
 <meta property="og:url" content="https://livui.mominvest.co.il/call/">
 <meta property="og:image" content="https://livui.mominvest.co.il/call/assets/og-call.jpg?v=2">
 <meta property="og:image:width" content="1200">
@@ -571,6 +571,44 @@ html.a11y-noanim *{animation:none!important;transition:none!important;scroll-beh
 .a11y-btn{bottom:calc(84px + env(safe-area-inset-bottom))}
 html,body{overflow-x:hidden}
 html.next .hide-next{display:none!important}
+
+/* ארבעת הכדים + 8 המדרגות (18/12) */
+.jars{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:start}
+.jar{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px}
+.jv{position:relative;width:100%;max-width:92px}
+.jv svg{display:block;width:100%;height:auto;overflow:visible}
+.jv .jb{fill:#fff;stroke:var(--ink);stroke-width:2.2}
+.jv .jl{fill:var(--ink)}
+.jv b{position:absolute;inset:auto 0 18%;text-align:center;font-size:22px;font-weight:800;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.25)}
+.j1 .jf{fill:#7FA7E8}.j2 .jf{fill:#7CC4A4}.j3 .jf{fill:#F2B65C}.j4 .jf{fill:var(--pink)}
+.jt .when{display:inline-block;font-size:12.5px;font-weight:700;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:1px 9px;color:var(--ink-soft)}
+.jt h3{font-size:16px;line-height:1.3;margin-top:6px}
+.jt p{font-size:13.5px;line-height:1.5;color:var(--ink-soft);margin-top:4px}
+.jflow{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:26px;font-size:var(--t-s);font-weight:700}
+.jflow span{background:var(--white);border:1px solid var(--line);border-radius:999px;padding:6px 14px}
+.jflow span:last-child{background:var(--pink-soft);border-color:#F5B9D6;color:var(--pink-text)}
+.jflow i{font-style:normal;color:var(--pink)}
+.jpunch{text-align:center;font-size:var(--t-l);line-height:1.5;margin-top:22px}
+.jpunch b{color:var(--pink-text)}
+.m8{position:relative}
+.mh{display:flex;align-items:baseline;gap:10px;margin:26px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.mh:first-child{margin-top:0}
+.mh span{font-size:var(--t-xs);font-weight:800;color:#fff;background:var(--ink);border-radius:999px;padding:2px 12px}
+.mh b{font-size:var(--t-l)}
+.mh.mid{border-bottom-style:dashed;border-color:var(--pink)}.mh.mid span{background:var(--pink)}
+.mh.m2 span{background:var(--pink-text)}
+.s8{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.s8 li{display:grid;grid-template-columns:56px 1fr;gap:14px;align-items:start;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:16px;position:relative;overflow:hidden}
+.s8 li::after{content:"";position:absolute;inset:auto 0 0 auto;height:4px;width:calc(var(--n) * 12.5%);background:linear-gradient(90deg,var(--pink),#F5A3CB)}
+.sn{width:52px;height:52px;border-radius:14px;background:var(--cream);display:grid;place-items:center;font-size:24px;font-weight:800;color:var(--pink-text);box-shadow:inset 0 calc(-1 * var(--n) * 6.5px) 0 var(--pink-soft)}
+.sb h3{font-size:var(--t-l);line-height:1.3}
+.sb p{font-size:var(--t-s);color:var(--ink-soft);line-height:1.6;margin-top:4px}
+.got{display:inline-block;margin-top:10px;font-size:14.5px;font-weight:700;background:var(--sage);border-radius:10px;padding:4px 10px}
+.got::before{content:"✓ "}
+.pf{display:block;margin-top:8px;font-size:14px;line-height:1.55;color:var(--ink-soft);border-right:3px solid var(--pink-soft);padding-right:10px}
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(190px,46%);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:26px;padding-bottom:6px}
+.strip figure{scroll-snap-align:start;margin:0}
+@media (max-width:560px){.jars{grid-template-columns:repeat(2,1fr);gap:22px 14px}.jv{max-width:84px}.jt h3{font-size:17px}.jt p{font-size:14.5px}}
 </style>
 </head>
 <body>
@@ -600,9 +638,9 @@ html.next .hide-next{display:none!important}
 <section class="hero">
   <div class="col">
     <h1>איך כל אמא בישראל יכולה להפוך כמה מאות שקלים אבודים בחודש<br><em>להון של מיליונים</em><br>ולסדר את העתיד של הילדים והמשפחה שלה</h1>
-    <div class="vframe real vplayer" style="margin-top:30px" id="heroVideo"><video playsinline preload="none" poster="video/poster.jpg" controlslist="nodownload noremoteplayback" disablepictureinpicture disableremoteplayback oncontextmenu="return false"><source src="video/adi-livui-web.mp4" type="video/mp4"></video><button class="vstart" type="button" aria-label="להפעלת הסרטון של עדי, 4 דקות"><span class="vpb" aria-hidden="true"></span><span class="vlbl">לצפייה בסרטון</span></button><div class="vspeed" id="vSpeed" role="group" aria-label="מהירות הסרטון"><button type="button" data-r="1" aria-pressed="true" aria-label="מהירות רגילה">1×</button><button type="button" data-r="1.5" aria-pressed="false">1.5×</button><button type="button" data-r="2" aria-pressed="false">2×</button></div></div>
+    <div class="vframe real vplayer" style="margin-top:30px" id="heroVideo"><video playsinline preload="none" poster="../call/video/poster.jpg" controlslist="nodownload noremoteplayback" disablepictureinpicture disableremoteplayback oncontextmenu="return false"><source src="../call/video/adi-livui-v2.mp4" type="video/mp4"></video><button class="vstart" type="button" aria-label="להפעלת הסרטון של עדי, 4 דקות"><span class="vpb" aria-hidden="true"></span><span class="vlbl">לצפייה בסרטון</span></button><div class="vspeed" id="vSpeed" role="group" aria-label="מהירות הסרטון"><button type="button" data-r="1" aria-pressed="true" aria-label="מהירות רגילה">1×</button><button type="button" data-r="1.5" aria-pressed="false">1.5×</button><button type="button" data-r="2" aria-pressed="false">2×</button></div></div>
     <p class="brandline">״אמא משקיעה״</p>
-    <p class="sub">תכנית של 28 ימים שבסופה יש לך הוראת קבע שרצה כל חודש, מהסכום שהתזרים שלך הגדיר, לתוך הרכב אישי שמתאים למטרות שלך, עם כרית ביטחון במקום נזיל, וכמעט 0 התעסקות</p>
+    <p class="sub">ליווי של חודשיים, חודש תכנון וחודש ביצוע, שבסופו יש לך הוראת קבע שרצה כל חודש, מהסכום שהתזרים שלך הגדיר, לתוך הרכב אישי שמתאים למטרות שלך, עם כרית ביטחון במקום נזיל, וכמעט 0 התעסקות</p>
     <div class="act">
       <a class="btn" href="#join">אני רוצה שיחת ייעוץ עם אמא משקיעה</a>
     </div>
@@ -713,7 +751,7 @@ html.next .hide-next{display:none!important}
       <div><b>200+</b><span>תיקי השקעות שנפתחו</span></div>
       <div><b>₪7M+</b><span>מושקעים על ידי הקהילה</span></div>
     </div>
-    <span class="pill" data-next="המחזור הבא נפתח ביום ראשון, 29.11 · ההרשמה פתוחה">הליווי של 5.10 התמלא · עכשיו נרשמות ל-28.10</span>
+    <span class="pill">הקבוצה הקרובה מתחילה ביום ראשון, 20.12 · 15 מקומות</span>
   </div>
 </section>
 
@@ -775,7 +813,7 @@ html.next .hide-next{display:none!important}
       <p class="fine" style="margin-top:2px">כמה שנים מחזיקות את ההשקעה</p><div class="tip" role="status"></div>
     </div>
     <p class="src">מקור: Damodaran, NYU Stern, תשואות היסטוריות כולל דיבידנדים, עדכון ינואר 2026. ביצועי עבר אינם מבטיחים תשואה בעתיד.</p>
-    <div style="display:grid;justify-items:center"><figure class="vshot"><video controls playsinline preload="none" poster="../call/assets/v-shira.webp"><source src="video/shira.mp4" type="video/mp4"></video><figcaption>שירה שרף: "<b>איפה הייתי אז ואיפה אני היום.</b> קניתי דירה לילדים שעוד אין לי."</figcaption></figure></div>
+    <div style="display:grid;justify-items:center"><figure class="vshot"><video controls playsinline preload="none" poster="../call/assets/v-shira.webp"><source src="../call/video/shira.mp4" type="video/mp4"></video><figcaption>שירה שרף: "<b>איפה הייתי אז ואיפה אני היום.</b> קניתי דירה לילדים שעוד אין לי."</figcaption></figure></div>
   </div>
 </section>
 
@@ -787,7 +825,7 @@ html.next .hide-next{display:none!important}
       <figure class="shot"><img src="../call/assets/aluma-1.webp" alt="הודעה: בעלי מצא 78,000 ש״ח באתר הר הכסף" loading="lazy" width="800" height="534"><figcaption><b>78,000 ₪</b> שבעלה מצא באתר "הר הכסף". "הוא אפילו לא ידע על זה."</figcaption></figure>
       <figure class="shot"><img src="../call/assets/aluma-3.webp" alt="הודעה: 167,000 ש״ח בקופת גמל במסלול סיכון נמוך" loading="lazy" width="800" height="435"><figcaption><b>167,000 ₪</b> שישבו בקופת גמל במסלול שלא התאים לה.</figcaption></figure>
       <figure class="shot"><img src="../call/assets/aluma-4.webp" alt="הודעה: 27,000 ש״ח נכנסו בזכות המענקים" loading="lazy" width="800" height="332"><figcaption><b>27,000 ₪</b> ממענקים, אחרי זום אחד.</figcaption></figure>
-      <div style="display:grid;justify-items:center"><figure class="vshot"><video controls playsinline preload="none" poster="../call/assets/v-aluma.webp"><source src="video/aluma.mp4" type="video/mp4"></video><figcaption>אלומה מספרת בעצמה: "<b>מצאתי מעל 200 אלף ₪</b> שלא ידעתי שיש לי."</figcaption></figure></div>
+      <div style="display:grid;justify-items:center"><figure class="vshot"><video controls playsinline preload="none" poster="../call/assets/v-aluma.webp"><source src="../call/video/aluma.mp4" type="video/mp4"></video><figcaption>אלומה מספרת בעצמה: "<b>מצאתי מעל 200 אלף ₪</b> שלא ידעתי שיש לי."</figcaption></figure></div>
     </div>
   </div>
 </section>
@@ -830,22 +868,51 @@ html.next .hide-next{display:none!important}
   </div>
 </section>
 
-<!-- 10 · שבוע אחרי שבוע -->
-<section>
+<!-- 10 · ארבעת הכדים (18/12) -->
+<section class="band b-cream" id="jars">
   <div class="col">
-    <div class="hd"><span class="eb">28 יום, צעד אחד בכל פעם</span><h2>מפת הדרכים שלך</h2><p>באזור האישי שלך תמיד מחכה הצעד הבא. אחד. לא צריך לזכור כלום ולא לחפש כלום.</p></div>
-    <div class="road">
-      <div class="stop"><img src="../call/assets/step-treasure.webp" alt="" loading="lazy"><div><span class="when">לפני השבוע הראשון</span><h3>ציד האוצר</h3><p>מחפשות כסף שכבר שלך: קופות ממקומות עבודה ישנים, החזרי מס, מענקים, ותשלומים שיורדים בלי ששמת לב.</p><figure class="shot"><img src="../call/assets/g03-taxback.webp" alt="הודעה: קיבלנו 17,205 ש״ח החזר מס" loading="lazy" width="800" height="926"><figcaption><b>17,205 ₪</b> החזר מס שנכנס לחשבון, "בזכות הקורס".</figcaption></figure></div></div>
-      <div class="stop"><img src="../call/assets/step-stage-map.webp" alt="" loading="lazy"><div><span class="when">שבוע 1 · ממפות</span><h3>איפה הכסף שלי?</h3><p>רואות את כל התמונה במקום אחד: מה יש לכם היום, מה החלומות, ומה המטרות, עם סכום ותאריך לכל אחת.</p><figure class="vshot"><video controls playsinline preload="none" poster="video/adva.jpg"><source src="video/adva.mp4" type="video/mp4"><track kind="captions" srclang="he" label="עברית" data-vtt="adva" default></video><figcaption>אדוה ובעלה, אחרי "דייט זוגי" על התזרים: <b>"גילינו שאנחנו בתזרים החודשי בפלוס רציני."</b></figcaption></figure></div></div>
-      <div class="stop"><img src="../call/assets/step-stage-protect.webp" alt="" loading="lazy"><div><span class="when">שבוע 2 · מגינות</span><h3>קודם כל, שקט</h3><p>בונות קרן חירום במקום הנכון, לפני שנוגעים בהשקעות. ככה שום דבר לא מפחיד.</p><figure class="shot"><img src="../call/assets/wa-t-tama.webp" alt="הודעה של תמה על קרן חירום" loading="lazy" width="900" height="1116"><figcaption>תמה: <b>3 חודשי מחיה בקרן חירום,</b> אחרי שנים של מינוסים.</figcaption></figure><figure class="shot"><img src="../call/assets/g06-180.webp" alt="הודעה: שינוי של 180 מעלות" loading="lazy" width="800" height="757"><figcaption>"שינוי של <b>180 מעלות,</b> ותחושת שליטה על הכסף שלי."</figcaption></figure></div></div>
-      <div class="stop"><img src="../call/assets/step-stage-split.webp" alt="" loading="lazy"><div><span class="when">שבוע 3 · מחלקות</span><h3>לכל שקל יש תפקיד</h3><p>מחלקות לפי זמן: כסף שתצטרכי בקרוב, כסף לשנים הקרובות, וכסף שלא תיגעי בו 15 שנה. ומבינות איזו השקעה מתאימה לכל אחד.</p><figure class="shot"><img src="../call/assets/g04-openacc.webp" alt="הודעה: פתחתי קרן השתלמות, פנסיה וקופת גמל להשקעה" loading="lazy" width="800" height="522"><figcaption>פתחה <b>קרן השתלמות, פנסיה וגמל להשקעה.</b> באותו יום.</figcaption></figure></div></div>
-      <div class="stop"><img src="../call/assets/step-stage-activate.webp" alt="" loading="lazy"><div><span class="when">שבוע 4 · מפעילות</span><h3>הוראת הקבע הראשונה</h3><p>פותחות מה שצריך יחד עם אנשי המקצוע, ויוצרות הוראת קבע פשוטה שמתאימה בדיוק לך.</p><figure class="shot"><img src="../call/assets/g01-tik.webp" alt="הודעה: קיבלתי אומץ ופתחנו תיק" loading="lazy" width="800" height="679"><figcaption>"קיבלתי אומץ <b>ופתחנו תיק.</b>" הכסף שישב בעו״ש התחיל לעבוד.</figcaption></figure></div></div>
-      <div class="stop"><img src="../call/assets/step-celebrate.webp" alt="" loading="lazy"><div><span class="when">יום 28</span><h3>המנגנון עובד. לבד.</h3><p>ההוראה הראשונה יורדת. מעכשיו את בודקת פעם בכמה זמן, ומעדכנת רק כשהחיים משתנים. וגם 200 ₪ שנשארו בסוף החודש כבר יודעים לאן ללכת.</p><figure class="shot"><img src="../call/assets/g07-apartment.webp" alt="הודעה של שירה: קנינו דירה להשקעה" loading="lazy" width="800" height="890"><figcaption>שירה שרף: "אמאלהה עדי, <b>קנינו דירה להשקעה!!</b> איפה הייתי לפני שנה."</figcaption></figure>
-      <figure class="shot"><img src="../call/assets/g10-signed.webp" alt="הודעה: חתמנו על דירה להשקעה" loading="lazy" width="800" height="1049"><figcaption>"<b>חתמנו על דירה להשקעה!!</b> עסקה שווה שלא היינו מחפשים בכלל בלי כל הידע שקיבלתי."</figcaption></figure>
-      <figure class="vshot"><video controls playsinline preload="none" poster="../call/assets/v-noa.webp"><source src="video/noa.mp4" type="video/mp4"></video><figcaption>נועה דולגין: "<b>קניתי עוד דירה להשקעה</b> שלא חשבתי בחיים שבכלל רלוונטית אליי."</figcaption></figure>
-      <figure class="shot"><img src="../call/assets/year-msg.webp" alt="הודעה של שושי: סיכום שנה" loading="lazy" width="792" height="1200"><figcaption>שושי, בסיכום השנה: "איפה הייתי לפני שנה והיום זה לא להאמין. <b>במיינדסט, בפעולות, וגם בתזרים.</b>"</figcaption></figure></div></div>
+    <div class="hd"><span class="eb">השיטה של אמא משקיעה</span><h2>ארבעת הכדים: לכל שקל שלך יש בית</h2><p>"עדי, במה להשקיע?" זאת השאלה שאני מקבלת הכי הרבה. אבל לפני שבוחרים השקעה צריך מפה, והרעיון שלה פשוט: כל שקל הולך לכד שמתאים לו, לפי מתי תצטרכי אותו.</p></div>
+    <div class="jars" role="list">
+      <div class="jar j1" role="listitem"><div class="jv" aria-hidden="true"><svg viewBox="0 0 80 96"><path class="jb" d="M24 10h32v8c10 5 16 14 16 26v38c0 6-4 10-10 10H18c-6 0-10-4-10-10V44c0-12 6-21 16-26z"/><clipPath id="c1"><path d="M24 10h32v8c10 5 16 14 16 26v38c0 6-4 10-10 10H18c-6 0-10-4-10-10V44c0-12 6-21 16-26z"/></clipPath><rect class="jf" clip-path="url(#c1)" x="0" y="66" width="80" height="30"/><rect class="jl" x="20" y="4" width="40" height="9" rx="3"/></svg><b>1</b></div><div class="jt"><span class="when">החודש</span><h3>העו״ש</h3><p>הכסף של החודש. הלחם והחלב.</p></div></div>
+      <div class="jar j2" role="listitem"><div class="jv" aria-hidden="true"><svg viewBox="0 0 80 96"><path class="jb" d="M24 10h32v8c10 5 16 14 16 26v38c0 6-4 10-10 10H18c-6 0-10-4-10-10V44c0-12 6-21 16-26z"/><clipPath id="c2"><path d="M24 10h32v8c10 5 16 14 16 26v38c0 6-4 10-10 10H18c-6 0-10-4-10-10V44c0-12 6-21 16-26z"/></clipPath><rect class="jf" clip-path="url(#c2)" x="0" y="52" width="80" height="44"/><rect class="jl" x="20" y="4" width="40" height="9" rx="3"/></svg><b>2</b></div><div class="jt"><span class="when">לבלת״ם</span><h3>כרית הביטחון</h3><p>הכסף לבלת״ם: "רק תגידי מתי, ואני בא."</p></div></div>
+      <div class="jar j3" role="listitem"><div class="jv" aria-hidden="true"><svg viewBox="0 0 80 96"><path class="jb" d="M24 10h32v8c10 5 16 14 16 26v38c0 6-4 10-10 10H18c-6 0-10-4-10-10V44c0-12 6-21 16-26z"/><clipPath id="c3"><path d="M24 10h32v8c10 5 16 14 16 26v38c0 6-4 10-10 10H18c-6 0-10-4-10-10V44c0-12 6-21 16-26z"/></clipPath><rect class="jf" clip-path="url(#c3)" x="0" y="44" width="80" height="52"/><rect class="jl" x="20" y="4" width="40" height="9" rx="3"/></svg><b>3</b></div><div class="jt"><span class="when">השנים הקרובות</span><h3>המטרות הקרובות</h3><p>חופשה, שיפוץ, רכב, דירה. מרוויח בינתיים ומוכן בשלוף.</p></div></div>
+      <div class="jar j4" role="listitem"><div class="jv" aria-hidden="true"><svg viewBox="0 0 80 96"><path class="jb" d="M24 10h32v8c10 5 16 14 16 26v38c0 6-4 10-10 10H18c-6 0-10-4-10-10V44c0-12 6-21 16-26z"/><clipPath id="c4"><path d="M24 10h32v8c10 5 16 14 16 26v38c0 6-4 10-10 10H18c-6 0-10-4-10-10V44c0-12 6-21 16-26z"/></clipPath><rect class="jf" clip-path="url(#c4)" x="0" y="30" width="80" height="66"/><rect class="jl" x="20" y="4" width="40" height="9" rx="3"/></svg><b>4</b></div><div class="jt"><span class="when">העתיד הרחוק</span><h3>הטווח הרחוק</h3><p>גם סכומים קטנים. משם צומח ההון, גם בשביל הילדים.</p></div></div>
     </div>
-    <div class="timebox"><b>כמה זמן זה לוקח לך?</b>בכל שבוע נפתח תוכן חדש עם המשימה של אותו השבוע: שיעורים קצרים ומוקלטים שמכוונים אותך בדיוק אליה. את צופה מתי שנוח לך, ואחר כך משימה של 5 עד 10 דקות. הכל נשאר שלך. היו אצלנו רופאות, נשות הייטק, אמהות בחופשת לידה וסטודנטיות.</div>
+    <div class="jflow" aria-label="איך זה עובד כל חודש"><span>המשכורת נכנסת</span><i aria-hidden="true">←</i><span>מתחלקת לכדים</span><i aria-hidden="true">←</i><span>הוראת קבע להשקעה, כל חודש, לבד</span></div>
+    <p class="jpunch">לא "במה להשקיע?"<br>אלא <b>"לאיזה כד זה שייך?"</b></p>
+    <p class="fine">ככה טסות לחופשה בלי לגעת בכסף של הילדים. החלוקה משתנה מאישה לאישה, וזה בדיוק מה שבונים בליווי, על המספרים שלך.</p>
+  </div>
+</section>
+
+<!-- 10ב · 8 המדרגות (18/12) -->
+<section id="steps8">
+  <div class="col">
+    <div class="hd"><span class="eb">איך הליווי בנוי</span><h2>8 מדרגות, חודשיים,<br>מבלגן לכסף מושקע</h2><p>רוב האמהות מתחילות מ"במה להשקיע?" ונתקעות. כאן קודם מסדרות את הכסף, ורק בחודש השני משקיעות. ככה לא חוזרות אחורה, ונשארות רגועות כשהשוק זז.</p></div>
+    <div class="m8">
+      <div class="mh"><span>חודש 1</span><b>מבינות ומסדרות</b></div>
+      <ol class="s8" start="1">
+        <li style="--n:1"><div class="sn">1</div><div class="sb"><h3>ממפות</h3><p>כל הכסף שלך במקום אחד, כולל כסף שמחכה לך: החזרי מס, מענקים, קופות ממקומות עבודה ישנים.</p><span class="got">יש לך: התמונה המלאה שלך</span><span class="pf">מהשטח: <b>17,205 ₪</b> החזר מס שנכנס לחשבון. ואלומה מצאה <b>מעל 200 אלף ₪</b> שלא ידעה שיש לה.</span></div></li>
+        <li style="--n:2"><div class="sn">2</div><div class="sb"><h3>מגינות</h3><p>כמה נשאר בעו״ש וכמה בצד לבלת״מים, לפני שנוגעים בהשקעות. ככה שום דבר לא מפחיד.</p><span class="got">יש לך: כרית ביטחון במקום הנכון</span><span class="pf">מהשטח: תמה, <b>3 חודשי מחיה בקרן חירום</b>, אחרי שנים של מינוסים.</span></div></li>
+        <li style="--n:3"><div class="sn">3</div><div class="sb"><h3>מחלקות</h3><p>לכל מטרה סכום ותאריך, ולכל שקל כד.</p><span class="got">יש לך: טבלת המטרות שלך</span></div></li>
+        <li style="--n:4"><div class="sn">4</div><div class="sb"><h3>מבינות השקעות</h3><p>איך הכסף עובד, בשפה פשוטה, ואיזו השקעה מתאימה לכל כד.</p><span class="got">יש לך: טיוטת תכנית</span></div></li>
+      </ol>
+      <div class="mh mid"><span>בין החודשים</span><b>התכנית נתפרת עלייך</b></div>
+      <ol class="s8" start="5">
+        <li style="--n:5"><div class="sn">5</div><div class="sb"><h3>נפגשות עם מתכננת</h3><p>פגישה אישית, אחת על אחת, על המספרים שלך.</p><span class="got">יש לך: תכנית בדף אחד</span></div></li>
+      </ol>
+      <div class="mh m2"><span>חודש 2</span><b>עושות בפועל</b></div>
+      <ol class="s8" start="6">
+        <li style="--n:6"><div class="sn">6</div><div class="sb"><h3>מסדרות פנסיה</h3><p>פגישה עם סוכן פנסיוני: מסלול ודמי ניהול.</p><span class="got">יש לך: מסלול ודמי ניהול שבדקת</span><span class="pf">מהשטח: לאוריה, דמי ניהול <b>0.7% ← 0.1%</b>.</span></div></li>
+        <li style="--n:7"><div class="sn">7</div><div class="sb"><h3>פותחות תיק</h3><p>עם הדרכה, מסך אחרי מסך.</p><span class="got">יש לך: תיק השקעות על שמך</span><span class="pf">מהשטח: "קיבלתי אומץ <b>ופתחנו תיק.</b>"</span></div></li>
+        <li style="--n:8"><div class="sn">8</div><div class="sb"><h3>מתחילות להשקיע</h3><p>הרכב תיק אישי, מותאם למטרות שלך, והוראת קבע שיורדת לבד.</p><span class="got">יש לך: כסף שנכנס לבד כל חודש</span></div></li>
+      </ol>
+    </div>
+    <div class="timebox"><b>כמה זמן זה לוקח לך?</b>שיעורים קצרים של 5 עד 10 דקות, בקצב שלך, מתי שנוח לך, ואחר כך עושות. אין מפגש בשעה קבועה בכל שבוע. היו אצלנו רופאות, נשות הייטק, אמהות בחופשת לידה וסטודנטיות.</div>
+    <div class="strip" aria-label="מהשטח, בדרך">
+      <figure class="shot"><img src="../call/assets/g07-apartment.webp" alt="הודעה של שירה: קנינו דירה להשקעה" loading="lazy" width="800" height="890"><figcaption>שירה שרף: "אמאלהה עדי, <b>קנינו דירה להשקעה!!</b>"</figcaption></figure>
+      <figure class="shot"><img src="../call/assets/g10-signed.webp" alt="הודעה: חתמנו על דירה להשקעה" loading="lazy" width="800" height="1049"><figcaption>"<b>חתמנו על דירה להשקעה!!</b> עסקה שלא היינו מחפשים בלי הידע שקיבלתי."</figcaption></figure>
+      <figure class="shot"><img src="../call/assets/year-msg.webp" alt="הודעה של שושי: סיכום שנה" loading="lazy" width="792" height="1200"><figcaption>שושי: "<b>במיינדסט, בפעולות, וגם בתזרים.</b>"</figcaption></figure>
+    </div>
     <div class="act"><a class="btn" href="#join">אני רוצה שיחת ייעוץ עם אמא משקיעה</a></div>
   </div>
 </section>
@@ -855,15 +922,15 @@ html.next .hide-next{display:none!important}
   <div class="col">
     <div class="hd"><span class="eb">מהשטח</span><h2>תשמעי אותן. הן היו בדיוק במקום שלך.</h2><p>ועוד ארבע, שכבר פגשת למעלה: שירה, אלומה, נועה ואדוה.</p></div>
     <div class="vwall">
-      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="../call/assets/v-liat.webp"><source src="video/liat.mp4" type="video/mp4"></video><figcaption class="cap"><b>ליאת לנג</b>"פתח אותי ואת בעלי לעולם ההשקעות ושינה לנו את החיים."</figcaption></figure>
-      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="../call/assets/v-liron.webp"><source src="video/liron.mp4" type="video/mp4"></video><figcaption class="cap"><b>לירון בצלאל</b>"בעלי ואני היום מחליטים על השקעות ביחד, ופעם הייתי עוצרת אותו רק כי פחדתי."</figcaption></figure>
-      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="../call/assets/v-rotem.webp"><source src="video/rotem.mp4" type="video/mp4"></video><figcaption class="cap"><b>רותם</b>"הפקדתי גם לקרן השתלמות, גם לקופת גמל, וגם קנינו דירה להשקעה תוך כדי התכנית."</figcaption></figure>
-      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="video/roni.jpg"><source src="video/roni.mp4" type="video/mp4"></video><figcaption class="cap"><b>רוני אמסלם</b>שכירה במשאבי אנוש שהשפה הזאת הייתה "סינית" בשבילה. "מתחילת הקורס הכפלתי את החיסכון שלי פי שתיים, ואני ובן זוגי חוסכים כל חודש לדירה."</figcaption></figure>
-      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="../call/assets/v-shoshi.webp"><source src="video/shoshi.mp4" type="video/mp4"></video><figcaption class="cap"><b>שושי</b>"הגדלתי הכנסות פי 2, קניתי דירה נוספת, והגשמתי חלומות."</figcaption></figure>
-      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="../call/assets/v-hadar.webp"><source src="video/hadar.mp4" type="video/mp4"></video><figcaption class="cap"><b>הדר גלזר</b>"בעלי ואני מדברים על כסף ומחליטים החלטות יחד."</figcaption></figure>
-      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="video/shira-yarhi.jpg"><source src="video/shira-yarhi.mp4" type="video/mp4"></video><figcaption class="cap"><b>שירה ירחי</b>"התלבטתי אם שווה לי להוציא כסף גם על הליווי… ובליווי התחלתי להשקיע, הוראת קבע קבועה שתרד לי כל חודש, בסכום שהוא נוח לי."</figcaption></figure>
-      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="../call/assets/v-racheli.webp"><source src="video/racheli.mp4" type="video/mp4"></video><figcaption class="cap"><b>רחלי</b>"לא מאמינה שלא ידעתי את הדברים האלה לפני. כמה למדתי, אפילו רק בשיעור אחד."</figcaption></figure>
-      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="video/bar.jpg"><source src="video/bar.mp4" type="video/mp4"></video><figcaption class="cap"><b>בר ישראלי</b>"אני עכשיו יודעת שאני יכולה לנהל את העתיד הכלכלי שלי, וזה לא מפחיד כמו שזה נשמע. זה נתן לי פשוט ביטחון."</figcaption></figure>
+      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="../call/assets/v-liat.webp"><source src="../call/video/liat.mp4" type="video/mp4"></video><figcaption class="cap"><b>ליאת לנג</b>"פתח אותי ואת בעלי לעולם ההשקעות ושינה לנו את החיים."</figcaption></figure>
+      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="../call/assets/v-liron.webp"><source src="../call/video/liron.mp4" type="video/mp4"></video><figcaption class="cap"><b>לירון בצלאל</b>"בעלי ואני היום מחליטים על השקעות ביחד, ופעם הייתי עוצרת אותו רק כי פחדתי."</figcaption></figure>
+      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="../call/assets/v-rotem.webp"><source src="../call/video/rotem.mp4" type="video/mp4"></video><figcaption class="cap"><b>רותם</b>"הפקדתי גם לקרן השתלמות, גם לקופת גמל, וגם קנינו דירה להשקעה תוך כדי התכנית."</figcaption></figure>
+      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="../call/video/roni.jpg"><source src="../call/video/roni.mp4" type="video/mp4"></video><figcaption class="cap"><b>רוני אמסלם</b>שכירה במשאבי אנוש שהשפה הזאת הייתה "סינית" בשבילה. "מתחילת הקורס הכפלתי את החיסכון שלי פי שתיים, ואני ובן זוגי חוסכים כל חודש לדירה."</figcaption></figure>
+      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="../call/assets/v-shoshi.webp"><source src="../call/video/shoshi.mp4" type="video/mp4"></video><figcaption class="cap"><b>שושי</b>"הגדלתי הכנסות פי 2, קניתי דירה נוספת, והגשמתי חלומות."</figcaption></figure>
+      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="../call/assets/v-hadar.webp"><source src="../call/video/hadar.mp4" type="video/mp4"></video><figcaption class="cap"><b>הדר גלזר</b>"בעלי ואני מדברים על כסף ומחליטים החלטות יחד."</figcaption></figure>
+      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="../call/video/shira-yarhi.jpg"><source src="../call/video/shira-yarhi.mp4" type="video/mp4"></video><figcaption class="cap"><b>שירה ירחי</b>"התלבטתי אם שווה לי להוציא כסף גם על הליווי… ובליווי התחלתי להשקיע, הוראת קבע קבועה שתרד לי כל חודש, בסכום שהוא נוח לי."</figcaption></figure>
+      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="../call/assets/v-racheli.webp"><source src="../call/video/racheli.mp4" type="video/mp4"></video><figcaption class="cap"><b>רחלי</b>"לא מאמינה שלא ידעתי את הדברים האלה לפני. כמה למדתי, אפילו רק בשיעור אחד."</figcaption></figure>
+      <figure class="vcard" style="margin:0"><video controls playsinline preload="none" poster="../call/video/bar.jpg"><source src="../call/video/bar.mp4" type="video/mp4"></video><figcaption class="cap"><b>בר ישראלי</b>"אני עכשיו יודעת שאני יכולה לנהל את העתיד הכלכלי שלי, וזה לא מפחיד כמו שזה נשמע. זה נתן לי פשוט ביטחון."</figcaption></figure>
     </div>
   </div>
 </section>
@@ -871,11 +938,11 @@ html.next .hide-next{display:none!important}
 <!-- 11ב · עם מה את יוצאת -->
 <section>
   <div class="col">
-    <div class="hd"><span class="eb">ביום 28</span><h2>עם מה את יוצאת מהליווי</h2></div>
+    <div class="hd"><span class="eb">בסוף החודשיים</span><h2>עם מה את יוצאת מהליווי</h2></div>
     <div class="outs2">
-      <div><img src="../call/assets/step-stage-split.webp" alt="" loading="lazy"><b>הסכום החודשי שלך נקבע</b><span>אין יותר שאלה מה עושים עם הכסף שנשאר בסוף החודש.</span></div>
+      <div><img src="../call/assets/step-stage-split.webp" alt="" loading="lazy"><b>תכנית אישית בדף אחד</b><span>כמה שמים כל חודש על כל מטרה, על המספרים שלך, יחד עם מתכננת פיננסית.</span></div>
       <div><img src="../call/assets/step-stage-protect.webp" alt="" loading="lazy"><b>כרית ביטחון נזילה ומוגנת</b><span>את לא קמה בבוקר ודואגת מכל הוצאה בלתי צפויה.</span></div>
-      <div><img src="../call/assets/step-stage-activate.webp" alt="" loading="lazy"><b>הרכב תיק אישי מיועץ מוסמך</b><span>בלי לנחש מה לקנות. ההרכב מגיע מהמערכת של יפתח וגנר, יועץ השקעות מוסמך.</span></div>
+      <div><img src="../call/assets/step-stage-activate.webp" alt="" loading="lazy"><b>הרכב תיק אישי מיועץ מוסמך</b><span>בלי לנחש מה לקנות. ההרכב מגיע מהמערכת של יועץ השקעות מוסמך.</span></div>
       <div><img src="../call/assets/step-celebrate.webp" alt="" loading="lazy"><b>הוראת קבע שכבר רצה</b><span>שקט בראש כשהכסף עובר להשקעה בעצמו, חודש אחרי חודש.</span></div>
     </div>
     <p class="fine" style="margin-top:18px">פתיחת החשבון היא צעד טכני אחד בדרך, עם בתי ההשקעות השותפים שלנו או במוצר מנוהל, לפי מה שמתאים לך. המערכת שנשארת איתך אחרי, היא התוצאה.</p>
@@ -888,14 +955,15 @@ html.next .hide-next{display:none!important}
     <div class="hd"><span class="eb">מה יש בפנים</span><h2>ואף שלב לא לבד</h2><p>את מקבלת את ההחלטות. הצוות עוזר לך לבצע אותן.</p></div>
     <figure class="shot" style="padding:0;border:0;background:transparent;box-shadow:0 30px 70px -40px rgba(25,26,46,.5)"><img src="../call/assets/mockup-inside.webp" alt="המערכת של אמא משקיעה: המסך הגדול, המחשב, האייפד והטלפון, ועדי במרכז" loading="lazy" width="1400" height="788" style="border-radius:22px"></figure>
     <div class="fits" style="margin-top:22px">
-      <div class="fit"><i>✓</i><p><b>שיעורים קצרים ומוקלטים.</b> שבוע לכל משימה, ובכל שבוע שיעורים שמכוונים אותך בדיוק אליה. את צופה מתי שנוח לך.</p></div>
+      <div class="fit"><i>✓</i><p><b>שיעורים קצרים של 5 עד 10 דקות.</b> בקצב שלך, מתי שנוח לך, עם שנה של גישה.</p></div>
       <div class="fit"><i>✓</i><p><b>אזור אישי</b> שמראה לך כל יום מה הצעד הבא.</p></div>
-      <div class="fit"><i>✓</i><p><b>קבוצת תמיכה בווטסאפ.</b> נתקעת מול טופס? שולחת צילום מסך ופותרות יחד.</p></div>
-      <div class="fit"><i>✓</i><p><b>פגישה אישית 1:1</b> עם עמית או רות מהצוות: דמי ניהול, מסלולים וכסף שנשכח.</p></div>
+      <div class="fit"><i>✓</i><p><b>קבוצת ליווי בווטסאפ, 3 חודשים.</b> נתקעת מול טופס? שולחת צילום מסך ופותרות יחד.</p></div>
+      <div class="fit"><i>✓</i><p><b>פגישה אישית 1:1 עם מתכננת פיננסית,</b> ופגישה עם סוכן פנסיוני: דמי ניהול, מסלולים וכסף שנשכח.</p></div>
     </div>
+    <p class="fine" style="margin-bottom:14px">אין מפגש בשעה קבועה בכל שבוע. הפגישה האישית היא תכנון פיננסי על המספרים שלך, לא ייעוץ השקעות. ההחלטה תמיד שלך.</p>
     <div class="found">מה מצאנו לאוריה בפגישה האישית: דמי ניהול <b>0.7% ← 0.1%</b>, ולפנסיה <b>+300,000 ₪</b>.<br><span style="font-size:var(--t-xs);color:var(--ink-soft)">אף אחד לא משנה בשבילך שום דבר. עוד עין מקצועית ממליצה, ואת מחליטה.</span></div>
     <div class="after">
-      <div><span>3 חודשי ליווי בווטסאפ אחרי הליווי, ולייב שאלות ותשובות פעם בחודש</span><span>שווי 1,500 ₪</span></div>
+      <div><span>בונוס: הרכב תיק אישי מהמערכת של יועץ השקעות מוסמך, ולייב שאלות ותשובות פעם בחודש</span><span>שווי 1,500 ₪</span></div>
       <div><span>כל המדריכים, ההקלטות והתכנים של אמא משקיעה</span><span>שווי 1,500 ₪</span></div>
       <div><span>מסלולי המשך לבוגרות: פנסיה, החזרי מס, משכנתא ונדל״ן, לפי התאמה</span><span>בלי עלות</span></div>
     </div>
@@ -905,7 +973,7 @@ html.next .hide-next{display:none!important}
 <!-- 13 · תדמייני -->
 <section class="band b-night">
   <div class="col">
-    <div class="hd"><span class="eb">עוד 28 יום</span><h2>תדמייני רגע</h2></div>
+    <div class="hd"><span class="eb">עוד חודשיים</span><h2>תדמייני רגע</h2></div>
     <div class="lines">
       <p>יום רגיל. בוקר.</p>
       <p>הטלפון מצפצף. הודעה מהבנק:</p>
@@ -1008,36 +1076,24 @@ html.next .hide-next{display:none!important}
       <div class="fit"><i>✓</i><p>את חוסכת לילדים, ורוצה לדעת שזה באמת הדבר הנכון.</p></div>
       <div class="fit"><i>✓</i><p>אתם מרוויחים יפה, ובסוף החודש לא נשאר.</p></div>
       <div class="fit"><i>✓</i><p>את מתחילה מאפס, ורוצה שמישהי תעשה לך סדר.</p></div>
-      <div class="fit"><i>✓</i><p>יש לך בערך שעה בשבוע, בזמן שנוח לך, לאורך ארבעה שבועות.</p></div>
+      <div class="fit"><i>✓</i><p>אין לך ערב קבוע פנוי בשבוע, אבל יש לך כמה דקות פה ושם.</p></div>
       <div class="fit"><i>✓</i><p>או שדווקא הכל אצלך עומד להשתנות, לימודים או עבודה חדשה, ואת רוצה להיכנס לתקופה הזו עם מסגרת מוכנה.</p></div>
     </div>
   </div>
 </section>
 
 <!-- 16 · בונוס -->
-<section id="bonus" class="hide-next">
-  <div class="col">
-    <div class="bonus">
-      <span class="tag">בונוס למי שנרשמת <span class="bonus-until">עד יום רביעי 28.10 ב-20:00</span></span>
-      <h3>הסוכן האישי של המערכת, זמין לך 24/7</h3>
-      <p>הרכב התיק האישי שלך כלול בליווי לכל משתתפת: המערכת של יפתח וגנר, יועץ השקעות מוסמך, בנויה על ההמלצות המקצועיות שלו. מי שנרשמת עד המועד מקבלת גם את הסוכן האישי שלה: שאלה, שינוי בחיים, החלטה, ויש תשובה מיד. במקום לבחור לבד מתוך שבעה סוגים של S&amp;P 500, את מקבלת את ההמלצה שמתאימה לך.</p>
-      <img src="../call/assets/ai-phones.webp" alt="מסכי מערכת ה-AI" loading="lazy" width="1000" height="650">
-      <div class="clock" aria-label="הזמן שנשאר לבונוס"><div><b id="cdD">00</b><span>ימים</span></div><div><b id="cdH">00</b><span>שעות</span></div><div><b id="cdM">00</b><span>דקות</span></div></div>
-    </div>
-  </div>
-</section>
+
 
 <!-- 17 · המחיר -->
 <section class="band b-cream" id="price">
   <div class="col">
-    <div class="hd"><span class="eb">ההשקעה שלך</span><h2 data-next="המחזור הבא נפתח ביום ראשון, 29.11">המחזור הקרוב מתחיל ב-28.10</h2></div>
+    <div class="hd"><span class="eb">ההשקעה שלך</span><h2>הקבוצה הקרובה מתחילה ביום ראשון, 20.12</h2></div>
     <div class="price">
       <div class="anchor"><span>השווי של כל מה שאת מקבלת: <s>26,000 ₪</s></span><span>המחיר שבו הליווי נמכר בפעם הקודמת: <s>4,800 ₪</s></span></div>
-      <p class="big">3 × 999 <small>₪</small></p>
-      <div class="one"><b>או 2,800 ₪ בתשלום אחד</b><span class="save">הנחה של 197 ₪</span></div>
-      <p class="lowest" data-next="מי שנרשמת עכשיו שומרת לעצמה את המחיר הזה למחזור של 29.11.">זה המחיר הנמוך ביותר שהליווי הזה יהיה. בליוויים הבאים הוא עולה.</p>
+      <p class="big">2,800 <small>₪</small></p>
+      <div class="one"><b>קבוצה של 15 משתתפות</b><span class="save">אפשר לחלק לעד 3 תשלומים</span></div>
       <div class="act" style="margin-top:20px"><a class="btn" href="#join">אני רוצה שיחת ייעוץ עם אמא משקיעה</a><small>בשיחה בודקות יחד שזה מתאים לך, בלי התחייבות</small></div>
-      <div class="guar"><b>100% אחריות על התהליך</b>עברת את הליווי, השלמת את המשימות, ולא יצאת עם מפת דרכים ברורה? מקבלת החזר מלא. אני אוהבת כסף שמח :)</div>
     </div>
   </div>
 </section>
@@ -1045,31 +1101,31 @@ html.next .hide-next{display:none!important}
 <!-- 17b · שיחת ייעוץ -->
 <section class="band b-white" id="join">
   <div class="col">
-    <div class="hd"><span class="eb">שיחת ייעוץ, בלי עלות</span><h2>בואי נבדוק ביחד שזה מתאים לך</h2><p>משאירה פרטים ובוחרת מועד לשיחה קצרה עם דפני מהצוות של אמא משקיעה. בודקות איפה את היום ומה הצעד הנכון לך, ואם הליווי מתאים, שומרות לך מקום במחזור <span data-next="של 29.11">של 28.10</span>.</p></div>
+    <div class="hd"><span class="eb">שיחת ייעוץ, בלי עלות</span><h2>בואי נבדוק ביחד שזה מתאים לך</h2><p>משאירה פרטים ובוחרת מועד לשיחה קצרה עם דפני מהצוות של אמא משקיעה. בודקות איפה את היום ומה הצעד הנכון לך, ואם הליווי מתאים, שומרות לך מקום בקבוצה של 20.12.</p></div>
     <ol class="steps3" aria-label="איך זה עובד">
-      <li><b>1</b><span>משאירה שם, טלפון ומייל. לוקח דקה.</span></li>
+      <li><b>1</b><span>משאירה שם וטלפון. לוקח דקה.</span></li>
       <li><b>2</b><span>בוחרת ביומן של דפני מועד שנוח לך לשיחה.</span></li>
-      <li><b>3</b><span>אם זה מתאים, המקום שלך במחזור <span data-next="של 29.11">של 28.10</span> שמור, במחיר הזה.</span></li>
+      <li><b>3</b><span>אם זה מתאים, המקום שלך בקבוצה של 20.12 שמור, במחיר הזה.</span></li>
     </ol>
     <form class="jf" id="joinForm" novalidate>
       <label class="f"><span>השם שלך</span><input type="text" id="j-name" name="name" autocomplete="name" maxlength="80" placeholder="שם מלא" required></label>
       <label class="f"><span>הטלפון שלך</span><input type="tel" id="j-phone" name="phone" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="050-0000000" required></label>
-      <label class="f"><span>המייל שלך</span><input type="email" id="j-email" name="email" autocomplete="email" inputmode="email" maxlength="120" placeholder="name@gmail.com" required></label>
+      <input type="hidden" id="j-email" name="email" maxlength="120">
       <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button type="submit" class="btn" id="joinBtn">להמשך: בחירת מועד לשיחה</button>
       <span class="err" id="joinErr" role="alert" hidden></span>
       <p class="micro">בלי עלות ובלי התחייבות. הפרטים נשמרים אצלנו בלבד, כדי שנוכל לחזור אלייך.</p>
     </form>
     <div class="jcal" id="joinCal" hidden>
-      <h3>תודה, <span class="calName"></span>! עוד צעד קטן 👇</h3>
+      <h3><span class="calName"></span>תודה! עוד צעד קטן 👇</h3>
       <p>בחרי ביומן של דפני מועד שנוח לך לשיחה. הפרטים שלך כבר ממולאים.</p>
       <div id="calWidget" class="calw"></div>
       <p class="micro">לא מתאים לך לבחור עכשיו? הכל בסדר, הפרטים שלך אצל דפני והיא תחזור אלייך.</p>
     </div>
     <div class="jdone" id="joinDone" hidden>
       <div class="ok">✓</div>
-      <h3>מעולה, <span id="doneName"></span>! השיחה שלך עם דפני שמורה.</h3>
-      <p>אישור עם כל הפרטים והוספה ליומן כבר בדרך למייל שלך, ודפני תתקשר אלייך בדיוק בשעה שבחרת.</p>
+      <h3><span id="doneName"></span>קבענו! 💛</h3>
+      <p>דפני תתקשר אלייך בשעה שבחרת. אישור עם כל הפרטים מחכה לך במייל.</p>
       <p>בינתיים, התשובות של עדי לשאלות הנפוצות מחכות לך בצ'אט כאן למטה 👇</p>
     </div>
     <div class="askd">
@@ -1119,11 +1175,6 @@ html.next .hide-next{display:none!important}
       <div class="sp"></div>
       <p>את אמא, והכסף הזה</p>
       <p>יכול ללכת לעוד המון דברים.</p>
-      <p>לכן אני לוקחת את כל הסיכון עליי:</p>
-      <p>לא יצאת עם מפת דרכים ברורה?</p>
-      <p><b>החזר מלא.</b></p>
-      <p>הסיכון היחיד שנשאר</p>
-      <p>הוא לא להתחיל.</p>
       <div class="sp"></div>
       <p>אישה שהכסף שלה עובד</p>
       <p>היא אישה רגועה יותר.</p>
@@ -1131,9 +1182,9 @@ html.next .hide-next{display:none!important}
       <p>וזה מגיע לך.</p>
       <p><b>לא בעוד עשור. החודש.</b></p>
     </div>
-    <p class="sign" data-next="אני שומרת לך מקום ב-29.11. עדי 🩷">אני שומרת לך מקום ב-28.10. עדי 🩷</p>
-    <p class="closing">תוך 28 יום הכסף שלך עובד.<br><span>או שעוד חודש עבר.</span></p>
-    <div class="act"><a class="btn" href="#join">אני רוצה שיחת ייעוץ עם אמא משקיעה</a><small>שיחה קצרה בלי עלות · 3 × 999 ₪ · החזר מלא אם לא יצאת עם מפת דרכים</small></div>
+    <p class="sign">אני שומרת לך מקום בקבוצה של 20.12. עדי 🩷</p>
+    <p class="closing">תוך חודשיים הכסף שלך עובד.<br><span>או שעוד חודש עבר.</span></p>
+    <div class="act"><a class="btn" href="#join">אני רוצה שיחת ייעוץ עם אמא משקיעה</a><small>שיחה קצרה בלי עלות · 2,800 ₪, עד 3 תשלומים</small></div>
   </div>
 </section>
 
@@ -1176,9 +1227,13 @@ html.next .hide-next{display:none!important}
     if(!o.ref && document.referrer && document.referrer.indexOf(location.host)<0) o.ref=document.referrer.slice(0,120); return o; }
   window.miAttrib=attrib;
   var utm={}; q.forEach(function(v,k){ if(/^utm_/i.test(k)||k==='fbclid'||k==='gclid') utm[k]=v; });
-  var local=/claude\.ai$/.test(location.hostname)||location.protocol==='file:';
-  if(!local){ try{ if(!sessionStorage.getItem('mi_hit_livui-premium')){ sessionStorage.setItem('mi_hit_livui-premium','1'); var p=new URLSearchParams(attrib()); p.set('page','livui-premium'); var b=p.toString();
-    if(!navigator.sendBeacon||!navigator.sendBeacon(TRACK,new Blob([b],{type:'application/x-www-form-urlencoded'}))) fetch(TRACK,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:b,keepalive:true}).catch(function(){}); } }catch(e){} }
+  var local=/claude\.ai$/.test(location.hostname)||location.protocol==='file:'||!/^\/call\/?$/.test(location.pathname);
+  function hit(pg){ if(local) return; try{ if(sessionStorage.getItem('mi_hit_'+pg)) return; sessionStorage.setItem('mi_hit_'+pg,'1'); var p=new URLSearchParams(attrib()); p.set('page',pg); var b=p.toString();
+    if(!navigator.sendBeacon||!navigator.sendBeacon(TRACK,new Blob([b],{type:'application/x-www-form-urlencoded'}))) fetch(TRACK,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:b,keepalive:true}).catch(function(){}); }catch(e){} }
+  window.miHit=hit;
+  hit('livui');
+  window.addEventListener('scroll',function half(){ var d=document.documentElement; if((window.pageYOffset+window.innerHeight)/d.scrollHeight<.5) return; hit('livui-half'); window.removeEventListener('scroll',half); },{passive:true});
+  if('IntersectionObserver' in window){ [['price','livui-price'],['j-name','livui-form-seen']].forEach(function(x){ var el=document.getElementById(x[0]); if(!el) return; var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ hit(x[1]); io.disconnect(); } }); },{threshold:.3}); io.observe(el); }); }
 
   /* כפתור הסליקה הישירה: utm לקארדקום + מדידה */
   document.querySelectorAll('a[data-pay]').forEach(function(a){
@@ -1196,15 +1251,18 @@ html.next .hide-next{display:none!important}
   var CAL='https://calendly.com/daphneweiss1997/30min';
   var form=document.getElementById('joinForm'), cal=document.getElementById('joinCal'), done=document.getElementById('joinDone'), btn=document.getElementById('joinBtn'), err=document.getElementById('joinErr');
   if(!form) return;
+  form.addEventListener('input',function(){ hit('livui-form-start'); });
+  form.addEventListener('submit',function(){ hit('livui-form-send'); });
   function noSticky(){ var s=document.getElementById('sticky'); if(s) s.style.display='none'; }
   function store(o){ try{ sessionStorage.setItem('livui_premium_done',JSON.stringify(o)); }catch(e){} }
-  function showDone(first,quiet){ noSticky(); form.hidden=true; cal.hidden=true; done.hidden=false; document.getElementById('doneName').textContent=first; if(!quiet) try{ done.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){} }
+  function showDone(first,quiet,o){ noSticky(); form.hidden=true; cal.hidden=true; done.hidden=false; document.getElementById('doneName').textContent=first?first+', ':''; try{ if(window.miPrep) miPrep(done,o||{}); }catch(e){} if(!quiet) try{ done.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){} }
   /* היומן של דפני, עם השם, המייל והטלפון ממולאים מראש. utm_content = מזהה הטופס */
   function showCal(o,quiet){
     noSticky(); form.hidden=true; done.hidden=true; cal.hidden=false;
-    cal.querySelector('.calName').textContent=o.first;
+    cal.querySelector('.calName').textContent=o.first?o.first+', ':''; hit('livui-premium-cal');
     var intl='+972'+o.phone.replace(/^0/,'');
-    var qp={name:o.name,email:o.email,a1:intl,hide_gdpr_banner:'1',utm_source:'livui-call',utm_medium:(utm.utm_source||'site'),utm_content:o.fid||''};
+    var qp={name:o.name,a1:intl,hide_gdpr_banner:'1',utm_source:'livui-call',utm_medium:(utm.utm_source||'site'),utm_content:o.fid||''};
+    if(o.email) qp.email=o.email;
     var url=CAL+'?'+Object.keys(qp).map(function(k){ return k+'='+encodeURIComponent(qp[k]); }).join('&');
     function mount(){ if(window.Calendly&&Calendly.initInlineWidget){ document.getElementById('calWidget').innerHTML=''; Calendly.initInlineWidget({url:url,parentElement:document.getElementById('calWidget')}); } else { document.getElementById('calWidget').innerHTML='<iframe src="'+url.replace(/"/g,'&quot;')+'&embed_type=Inline" style="width:100%;height:100%;border:0" title="היומן של דפני"></iframe>'; } }
     if(window.Calendly) mount(); else { var s=document.createElement('script'); s.src='https://assets.calendly.com/assets/external/widget.js'; s.async=true; s.onload=mount; s.onerror=mount; document.head.appendChild(s); }
@@ -1217,9 +1275,9 @@ html.next .hide-next{display:none!important}
     if(o.fid&&!local) fetch(BOOKED,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({fid:o.fid}),keepalive:true}).catch(function(){});
     try{ if(window.fbq) fbq('track','Schedule',{content_name:'livui-premium'}); }catch(x){}
     if(!local){ try{ var p=new URLSearchParams(attrib()); p.set('page','livui-premium-booked'); navigator.sendBeacon&&navigator.sendBeacon(TRACK,new Blob([p.toString()],{type:'application/x-www-form-urlencoded'})); }catch(x){} }
-    showDone(o.first||'');
+    showDone(o.first||'',false,o);
   });
-  try{ var prev=JSON.parse(sessionStorage.getItem('livui_premium_done')||'null'); if(prev&&prev.first){ if(prev.booked) showDone(prev.first,true); else if(prev.email) showCal(prev,true); } }catch(e){}
+  try{ var prev=JSON.parse(sessionStorage.getItem('livui_premium_done')||'null'); if(prev&&prev.first){ if(prev.booked) showDone(prev.first,true,prev); else if(prev.phone) showCal(prev,true); } }catch(e){}
   /* מילוי אוטומטי: פרטים מהקישור (מיילים מסמוב) או מביקור קודם באותו מכשיר. לא דורס מה שכבר הוקלד */
   (function(){
     var saved={}; try{ saved=JSON.parse(localStorage.getItem('mi_contact')||'{}')||{}; }catch(e){}
@@ -1240,13 +1298,13 @@ html.next .hide-next{display:none!important}
     phone=phone.replace(/^00/,'0');
     if(name.length<2) return fail('איך קוראים לך? שם מלא בבקשה.',document.getElementById('j-name'));
     if(!/^0\d{8,9}$/.test(phone)) return fail('הטלפון לא נראה תקין. 10 ספרות, למשל 050-0000000.',document.getElementById('j-phone'));
-    if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/.test(email)) return fail('המייל לא נראה תקין. למשל name@gmail.com',document.getElementById('j-email'));
+    if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/.test(email)) email='';
     var first=name.split(' ')[0];
     var o={first:first,name:name,phone:phone,email:email,t:Date.now()};
     try{ localStorage.setItem('mi_contact',JSON.stringify({name:name,phone:phone,email:email})); }catch(x){}
     if(form.querySelector('.hp').value){ showCal(o); return; }
     btn.disabled=true; var old=btn.textContent; btn.textContent='רגע, פותחת את היומן...';
-    var payload=Object.assign({name:name,phone:phone,email:email,source:(window.NEXT?'premium-next':'premium'),page:'call-1911-preview'},attrib(),utm);
+    var payload=Object.assign({name:name,phone:phone,email:email,source:'premium-next',page:'livui-premium'},attrib(),utm);
     var finish=function(res){ o.fid=(res&&res.fid)||''; store(o);
       try{ if(window.fbq) fbq('track','Lead',{content_name:'livui-premium'}); }catch(e){}
       try{ if(window.gtag) gtag('event','generate_lead',Object.assign({cta:'premium-form'},utm)); }catch(e){}
@@ -1263,8 +1321,7 @@ html.next .hide-next{display:none!important}
 <script>
 (function(){
   /* צ'אט: התשובות של עדי מהדף הראשי */
-  var QA=[{"q": "\"זה מסובך מדי בשבילי. אני אסתבך ואוותר.\"", "a": ["ככה חשבו רוב הנשים שעברו כאן.", "ולכן הליווי בנוי בדיוק הפוך: צעד אחד קטן בכל שבוע, בשפה של אמא, ואזור אישי שאומר לך מה הצעד הבא. אחד.", "ואת החלק שנתפס \"מסובך\", הטפסים והפתיחה, עושים <strong>ביחד עם אנשי המקצוע</strong>. את לא נשארת שם לבד."]}, {"q": "\"אין לי מספיק כסף כדי להתחיל.\"", "a": ["קודם כל יוצאות לחפש את הכסף האבוד שלך. רוב הנשים מגלות יותר ממה שחשבו, לפעמים גם קופות שכוחות.", "וגם אם יש לך היום <strong>100 ₪ פנויים בחודש</strong>, אפשר להתחיל להשקיע. יש מוצרים שמתחילים גם ב-20 ₪. מה שמעניין אותי זה ההתחלה.", "והערך האמיתי הוא <strong>המסילה</strong>, לא הסכום. ברגע שהמסילה בנויה, גם 200 ₪ שנשארו לך בסוף החודש יודעים בדיוק לאן ללכת. בלי לתכנן הכל מחדש, בלי להתלבט שוב."]}, {"q": "\"אני במינוס, או שיש לי הלוואה. זה מתאים לי?\"", "a": ["תלוי מה עומד מולם.", "אם יש לך מינוס או הלוואה, ויש גם חסכונות או כסף שיושב במקום אחר, מעולה: לפעמים פשוט צריך לעשות סדר אחר. הלוואה היא מבחינתי עוד הוצאה חודשית. מה שחשוב הוא שבכל חודש נשאר לך כסף פנוי, אפילו קטן.", "ואם המינוס גדול מאוד ואין שום חיסכון שמגבה אותו, השלב הראשון הוא לצאת ממנו, ורק אז להשקיע.", "לא בטוחה איפה את? כתבי לי בווטסאפ ונבדוק ביחד."]}, {"q": "\"חסר לי ידע. אני לא מבינה כלום בהשקעות.\"", "a": ["זו בדיוק נקודת הפתיחה שהליווי בנוי בשבילה.", "לא צריך להיות מומחית ולא צריך להבין במושגים של כסף. אם זו הפעם הראשונה שלך, מעולה. ואם כבר יש לך השקעות אבל הדברים עוד לא יושבים לך בראש, מושלם: מאפסות, ומתחילות כמו שצריך.", "את הידע את מקבלת בפשטות, <strong>בשפה של אמא</strong>, כמו שאני הייתי רוצה שיסבירו לי.", "ואם בא לך להעמיק? נפתחת לך <strong>ספריית התכנים של אמא משקיעה</strong>: מרצים ואנשי מקצוע על שוק ההון, נדל״ן, קריפטו, מוצרים פנסיוניים ותודעה. בזמן שלך, לפי נושא.", "והסוד האמיתי? את לא צריכה להיות מומחית. את צריכה <strong>הוראת קבע אחת שרצה</strong>."]}, {"q": "\"אני לא יכולה בימי רביעי ב-20:00. ובכלל, אין לי זמן.\"", "a": ["הכל מוקלט ועולה לאזור האישי שלך, שפתוח לך לכל תקופת הליווי ועוד שלושה חודשים אחריה. את משלימה בזמן שלך.", "בכל שבוע מחכים לך שיעורים קצרים ומוקלטים שמכוונים אותך למשימה אחת, וצעד קטן של 5 עד 10 דקות באזור האישי. את צופה מתי שנוח לך. כמה שפחות מאמץ, כמה שיותר תוצאות.", "את הפגישה האישית את קובעת בשעה שנוחה לך. ואם משהו לא היה ברור, בווטסאפ תמיד מקבלים מענה."]}, {"q": "\"מה בעצם יש בתוכנית, ומה מותאם אישית?\"", "a": ["בשורה אחת: בונות לך <strong>תוכנית השקעות פשוטה וכמה שיותר אוטומטית</strong>, כדי שהכסף יהיה מחולק ויעבוד בשבילך, בלי שתצטרכי להתעסק בזה כמעט בכלל.", "המותאם אישית זה <strong>הלב של העניין</strong>: המספרים שלך (כולל מה שנמצא בציד האוצר), החלומות והמטרות שלך, החלוקה בין הטווחים, וגובה הוראת הקבע שמתאים לך.", "והמסגרת קבועה: 4 שבועות של שיעורים קצרים ומוקלטים, משימה אחת בכל שבוע, אזור אישי עם צעד אחד בכל פעם, קבוצת ליווי בווטסאפ, ופגישה אישית 1:1 עם עמית או רות מהצוות.", "ואחרי 28 הימים: שלושה חודשי ליווי בווטסאפ, לייב חודשי של שאלות ותשובות, ספריית התכנים, ומסלולי ההמשך לבוגרות.", "ביום 28 את לא יוצאת עם ידע. את יוצאת עם <strong>מנגנון שרץ</strong>."]}, {"q": "\"בסוף התוכנית אני באמת משקיעה, או רק מבינה מה לעשות?\"", "a": ["משקיעה. אני רוצה שתהיי אמא משקיעה לא רק בידע, אלא בתכל׳ס.", "פותחות מה שצריך עם אנשי המקצוע, עושות הוראת קבע, ו<strong>יש לך כבר הוראה שיורדת</strong>.", "כל אחת לפי מה שמתאים לה: תיק השקעות עצמאי, תיק מנוהל, או קרן כספית. חשוב לי שתהיה לך כבר הפעולה הזאת, שעשית בעצמך. הפעם הבאה תהיה פי אלף יותר קלה, כי כבר עשינו את זה ביחד."]}, {"q": "\"מה קורה אחרי 28 יום?\"", "a": ["את לא נשארת לבד. זו רק ההתחלה.", "יש לך <strong>שלושה חודשי ליווי בווטסאפ</strong> ולייב חודשי של שאלות ותשובות, קהילת הבוגרות, וכל ההקלטות והתכנים, שנשארים שלך.", "ו<strong>מסלולי ההמשך לבוגרות</strong>, כל אחת לפי מה שמתאים לה: מעקב תזרים, החזרי מס, הטבה על פתיחת תיק, משכנתא ונדל״ן."]}, {"q": "\"יש מישהו שיסתכל על המצב הספציפי שלנו אחד על אחד?\"", "a": ["כן. <strong>פגישה אישית 1:1</strong> עם עמית או רות מהצוות של אמא משקיעה. הם נפגשים איתך ומסתכלים איתך על כל הנתונים ביחד: דמי ניהול, מסלולים, וכסף שנשכח.", "ואת החלוקה עצמה, איך מה שאת מפרישה כל חודש מתחלק בין הטווחים, בונות ביחד בליווי על המספרים שלך. אני והצוות איתך בקבוצת הווטסאפ ובלייבים החודשיים, ואפשר לשאול שם הכל.", "אגב, הנתונים שלך הם שלך. את ואנשי המקצוע רואים אותם. אותי מעניין שתצליחי, תעשי ותיישמי."]}, {"q": "\"כבר יש לי סוכן ותיק השקעות. יש לי מה לחפש אצלכן?\"", "a": ["השאלה היא אם יש לך תוכנית.", "אם פתוח לך תיק השקעות ואת לא משקיעה בו, או שאת לא סגורה על מה שיש בו, בונות תוכנית ומוודאות שהדברים מותאמים לך.", "ואם יש לך סוכן ואת לא בטוחה שהדברים נכונים: בפגישה האישית עוד עין מקצועית מסתכלת על הנתונים שלך. <strong>הבדיקה נעשית בלי שהסוכן שלך מקבל עליה התראה</strong>, ואף אחד לא משנה בשבילך שום דבר. אם הכל טוב, הם הראשונים שיגידו שהכל טוב."]}, {"q": "\"תגידי לי במה להשקיע?\"", "a": ["אני לא. אני לא יועצת השקעות, מעולם לא הייתי, ואין לי כוונה להיות.", "אבל יש לי <strong>צוות שכולו בעלי רישיון</strong>, אנשים מעולם ההשקעות, שעונים לך על כל השאלות האישיות שלך. לא תישאר שום שאלה פתוחה.", "התפקיד שלי: שתביני את המפה, תבחרי בביטחון, ותפעלי דרך המסילות הנכונות."]}, {"q": "\"מה ההבדל בין הליווי לבין לקחת יועץ השקעות?\"", "a": ["יועץ השקעות נותן לך מענה ספציפי על איך בונים תיק השקעות. סוכן פנסיוני נותן מענה ספציפי על הפנסיה.", "כאן יש לך <strong>הכל במנגנון אחד</strong>, יחד עם למידה והבנה של מה את בעצם עושה, ויישום בפועל.", "מסתכלות על כל המכלול ביחד, ואז את מקבלת את הייעוץ כשאת כבר בנויה ליישם אותו."]}, {"q": "\"הכסף שלי כבר יושב בקרן כספית. יש לי בכלל מה לעשות בליווי?\"", "a": ["השאלה הראשונה היא לא באיזה מכשיר הכסף יושב. היא <strong>מתי תצטרכי אותו</strong>.", "כסף שאת בונה עליו לשנה שנתיים הקרובות צריך להיות זמין ונזיל. כסף שלא תיגעי בו 15 שנה יכול לעבוד אחרת לגמרי, ולאורך זמן זה ההבדל בין שמור לבין גדל.", "רוב הנשים שמגיעות לכאן מחזיקות את הכל בערימה אחת, ולכן הכסף שלהן שמור, אבל לא עובד.", "בליווי את עושה את החלוקה הזו על המספרים שלך, ויוצאת עם מסלול לכל טווח."]}, {"q": "\"למה לפזר לכמה השקעות? לא עדיף שכל הכסף יצבור ריבית דריבית ביחד?\"", "a": ["מבחינת החישוב זה בדיוק אותו דבר. <strong>10 פעמים ריבית על שקל אחד, או פעם אחת ריבית על 10 שקלים.</strong> אותה תוצאה בדיוק. את לא מפסידה שקל מהחלוקה.", "ואין שום עניין לחלק כדי לחלק. <strong>מחלקות לפי זמן</strong>: כסף שתצטרכי בקרוב, כסף שתצטרכי בשנים הקרובות אבל עדיין לא, וכסף שאת יכולה להשקיע ולא לגעת בו ב-15 השנים הבאות.", "כי מה שקובע כמה סיכון מתאים לשקל מסוים זה לא הגודל שלו. זה מתי תצטרכי אותו.", "ככה כל שקל יושב במקום שמתאים לזמן שלו, ואת לא נאלצת למשוך כסף מטווח ארוך בדיוק ברגע הלא נכון."]}, {"q": "\"אצלנו בבית בעלי דואג לזה.\"", "a": ["נהדר שיש מישהו שמתעסק בזה. אבל ביטחון כלכלי אמיתי הוא לא שמישהו אחר מבין בשבילך. הוא שגם את יודעת מה יש לכם, ולמה.", "לירון, בוגרת: בעלה בנדל״ן, קיבל את כל ההחלטות. היום הם מחליטים יחד, וקנו עוד דירה שהיא חסמה מפחד.", "ואפשר גם ביחד. אם את רוצה לצרף את בן הזוג, בכיף. היו אצלנו גם נשים שרשמו את הבעל."]}, {"q": "\"זה מתאים גם לרווקות?\"", "a": ["חד משמעית כן. היו לנו הרבה רווקות בליווי.", "אין פה עניין של סטטוס משפחתי. מה שמעניין זה לעשות את הסדר הזה. הילדים הם פשוט הרבה פעמים הטריגר.", "ואם יש לך אפילו 100 ₪ פנויים בחודש, הייתי מתחילה. הזמן משחק פה תפקיד. <strong>מתחילים, ואז יהיה.</strong>"]}, {"q": "\"אני חושבת גם על כיוון של נדל״ן.\"", "a": ["מעולה, וזה מתחבר. בליווי בונים את הבסיס: תמונה מלאה של הכסף, קרן חירום, חלוקה לטווחים, והון שמתחיל להיבנות. זה בדיוק ההון העצמי שנדל״ן דורש.", "ומי שמתאים לה מקבלת אחרי הליווי <strong>פגישת התאמה לתכנון נדל״ן</strong>, בלי עלות: האם ומתי נכון לך להיכנס לנדל״ן, ואיך זה מתחבר לשאר התוכנית שלך."]}, {"q": "\"זו לא תקופה מתאימה בשבילי.\"", "a": ["את המשפט הזה אמרת לעצמך גם בשנה שעברה. 🙂", "ובינתיים, בהשקעה לטווח ארוך, כל שנתיים של המתנה יכולות לעלות <strong>מעל 100,000 ₪</strong> בתוצאה הסופית.", "ואם דווקא עכשיו הכל עומד להשתנות אצלך, לימודים, עבודה חדשה, תזרים שעוד לא ברור? זו הסיבה הכי טובה לעשות את הסדר <strong>לפני</strong> השינוי ולא אחריו. ככה את נכנסת לתקופה החדשה עם מסגרת מוכנה.", "הליווי דורש בערך שעה בשבוע, למשך 4 שבועות."]}, {"q": "\"מתי זה מתחיל, וכמה זמן זה?\"", "a": ["הליווי של 5.10 התמלא. המחזור הבא מתחיל <strong>ב-28.10</strong>, ונמשך <strong>28</strong> יום: ארבעה שבועות, משימה אחת בכל שבוע, עם שיעורים קצרים ומוקלטים.", "כשאת משריינת מקום עכשיו, המקום והמחיר שלך שמורים. לקראת הפתיחה את מקבלת לינק לאזור האישי ושאלון מקדים."]}, {"q": "\"2,997 ₪ וזהו? בלי הפתעות?\"", "a": ["כן. זה המחיר לכל הליווי, בלי הפתעות ובלי מחירים נלווים. <strong>3 תשלומים של 999 ₪</strong>, או 2,800 ₪ בתשלום אחד.", "אנשי המקצוע הם לא בתשלום נפרד. פגישות ההתאמה והאפיון עם הצוות שלי הן בלי עלות. רק אם תבחרי להמשיך איתם הלאה, למשל לליווי ברכישת דירה או במשכנתא, לזה יש עלות משלו.", "ומה שתחליטי להשקיע? נכנס לתיק שלך, על שמך, ונשאר שלך."]}, {"q": "\"למה המחיר נמוך יותר מבעבר?\"", "a": ["בזכות ה-AI.", "הוא חסך לי חצי מהצוות שהייתי צריכה כדי שתקבלי מענה אישי, ושכל הנתונים שלך ייאספו במקום אחד. בזכות המערכת שבניתי המחיר ירד מאוד משמעותית, ואת מקבלת הרבה יותר.", "בפעם הקודמת הליווי נמכר ב-4,800 ₪."]}, {"q": "\"התכנים נשארים שלי גם אחרי שהליווי נגמר?\"", "a": ["כן. כל התכנים וכל ההקלטות נשארים שלך, ואת צופה בזמן שלך.", "הרבה פעמים מגניב לחזור אליהם אחרי שכבר צברת ניסיון, ופתאום לשמוע אותם ממקום אחר לגמרי."]}, {"q": "\"ומה אם איתקע באמצע?\"", "a": ["יש לך אזור אישי שתמיד מראה לך את הפעולה הבאה האחת, שיעורים קצרים שמכוונים אותך למשימה של השבוע, קבוצת ווטסאפ שתמיד יש בה מי שעונה, ואנשי מקצוע שעושים איתך את החלק הגדול.", "ואחרי 28 הימים יש עוד שלושה חודשי ליווי בווטסאפ ולייב חודשי, בדיוק בשביל השאלות שעולות כשמתחילים לבצע.", "ואם עברת את הליווי, השלמת את המשימות, ולא יצאת עם מפת דרכים ברורה? <strong>החזר מלא.</strong>"]},{"q": "\"ואם בסוף לא אדע מה לקנות בפועל?\"", "a": ["אני בכוונה לא אומרת לך מה לקנות, כי אני לא יועצת השקעות ואני אומרת את זה בפה מלא.", "את מזינה את המטרות וטווחי הזמן שלך למערכת של יפתח וגנר, יועץ השקעות מוסמך, ומקבלת הרכב אישי שמתאים בדיוק למשפחה שלך.", "בתי ההשקעות השותפים שלנו מלווים אותך בכל שלב טכני בפתיחה, והתפקיד שלי הוא לדאוג שתעברי את כל הדרך ולא תעצרי באמצע.", "בסוף 28 הימים מערכת הכסף שלך כבר עובדת מעצמה, בלי סימני שאלה."]}];
-  if(window.NEXT){QA.forEach(function(x){ if(x.q.indexOf('מתי זה מתחיל')>-1){ x.a=["המחזור הבא נפתח <strong>ביום ראשון, 29.11</strong>.","הליווי נמשך ארבעה שבועות. בכל שבוע נפתח תוכן חדש עם המשימה של אותו השבוע: שיעורים קצרים ומוקלטים שאת צופה בהם מתי שנוח לך.","כשאת נרשמת עכשיו, המקום והמחיר שלך שמורים. לקראת הפתיחה את מקבלת לינק לאזור האישי ושאלון מקדים."]; } });}
+  var QA=[{"q": "\"זה מסובך מדי בשבילי. אני אסתבך ואוותר.\"", "a": ["ככה חשבו רוב הנשים שעברו כאן.", "ולכן הליווי בנוי בדיוק הפוך: שיעור קצר ופעולה אחת בכל פעם, בשפה של אמא, ואזור אישי שאומר לך מה הצעד הבא. אחד.", "ואת החלק שנתפס \"מסובך\", הטפסים והפתיחה, עושים <strong>עם הדרכה מסך אחרי מסך</strong>. נתקעת? שולחת צילום מסך בקבוצה ופותרות יחד."]}, {"q": "\"אין לי מספיק כסף כדי להתחיל.\"", "a": ["קודם כל יוצאות לחפש את הכסף האבוד שלך. רוב הנשים מגלות יותר ממה שחשבו, לפעמים גם קופות שכוחות.", "וגם אם יש לך היום <strong>100 ₪ פנויים בחודש</strong>, אפשר להתחיל להשקיע. יש מוצרים שמתחילים גם ב-20 ₪. מה שמעניין אותי זה ההתחלה.", "והערך האמיתי הוא <strong>המסילה</strong>, לא הסכום. ברגע שהמסילה בנויה, גם 200 ₪ שנשארו לך בסוף החודש יודעים בדיוק לאן ללכת. בלי לתכנן הכל מחדש, בלי להתלבט שוב."]}, {"q": "\"אני במינוס, או שיש לי הלוואה. זה מתאים לי?\"", "a": ["תלוי מה עומד מולם.", "אם יש לך מינוס או הלוואה, ויש גם חסכונות או כסף שיושב במקום אחר, מעולה: לפעמים פשוט צריך לעשות סדר אחר. הלוואה היא מבחינתי עוד הוצאה חודשית. מה שחשוב הוא שבכל חודש נשאר לך כסף פנוי, אפילו קטן.", "ואם המינוס גדול מאוד ואין שום חיסכון שמגבה אותו, השלב הראשון הוא לצאת ממנו, ורק אז להשקיע.", "לא בטוחה איפה את? כתבי לי בווטסאפ ונבדוק ביחד."]}, {"q": "\"חסר לי ידע. אני לא מבינה כלום בהשקעות.\"", "a": ["זו בדיוק נקודת הפתיחה שהליווי בנוי בשבילה.", "לא צריך להיות מומחית ולא צריך להבין במושגים של כסף. אם זו הפעם הראשונה שלך, מעולה. ואם כבר יש לך השקעות אבל הדברים עוד לא יושבים לך בראש, מושלם: מאפסות, ומתחילות כמו שצריך.", "את הידע את מקבלת בפשטות, <strong>בשפה של אמא</strong>, כמו שאני הייתי רוצה שיסבירו לי.", "ואם בא לך להעמיק? נפתחת לך <strong>ספריית התכנים של אמא משקיעה</strong>: מרצים ואנשי מקצוע על שוק ההון, נדל״ן, קריפטו, מוצרים פנסיוניים ותודעה. בזמן שלך, לפי נושא.", "והסוד האמיתי? את לא צריכה להיות מומחית. את צריכה <strong>הוראת קבע אחת שרצה</strong>."]}, {"q": "\"אין לי זמן. אני לא יכולה ערב קבוע בשבוע.\"", "a": ["בדיוק בשביל זה הליווי בנוי בקצב שלך. <strong>אין מפגש בשעה קבועה בכל שבוע.</strong>", "שיעורים של 5 עד 10 דקות, ופעולה אחת אחרי כל שיעור. שיעור כזה נכנס בין ההשכבה לכלים בכיור.", "את הפגישה האישית את קובעת בשעה שנוחה לך, ופעם בחודש יש לייב שאלות ותשובות."]}, {"q": "\"מה בעצם יש בתוכנית, ומה מותאם אישית?\"", "a": ["בשורה אחת: בונות לך <strong>תוכנית השקעות פשוטה וכמה שיותר אוטומטית</strong>, כדי שהכסף יהיה מחולק ויעבוד בשבילך, בלי שתצטרכי להתעסק בזה כמעט בכלל.", "המותאם אישית זה <strong>הלב של העניין</strong>: המספרים שלך, המטרות שלך, החלוקה בין הטווחים, וגובה הוראת הקבע שמתאים לך. את זה מדייקים בפגישה האישית עם מתכננת פיננסית.", "והמסגרת: חודש של תכנון בשיעורים קצרים, פגישה אישית באמצע, וחודש של ביצוע: פגישה עם סוכן פנסיוני, פתיחת תיק, והרכב תיק אישי מהמערכת של יועץ השקעות מוסמך.", "ולאורך כל הדרך: האזור האישי והעוזרת בצ'אט, 3 חודשים בקבוצת הווטסאפ, ולייב שאלות ותשובות חודשי.", "בסוף את לא יוצאת עם ידע. את יוצאת עם <strong>מנגנון שרץ</strong>."]}, {"q": "\"בסוף התוכנית אני באמת משקיעה, או רק מבינה מה לעשות?\"", "a": ["משקיעה. אני רוצה שתהיי אמא משקיעה לא רק בידע, אלא בתכל׳ס.", "פותחות מה שצריך עם אנשי המקצוע, עושות הוראת קבע, ו<strong>יש לך כבר הוראה שיורדת</strong>.", "כל אחת לפי מה שמתאים לה: תיק השקעות עצמאי, תיק מנוהל, או קרן כספית. חשוב לי שתהיה לך כבר הפעולה הזאת, שעשית בעצמך. הפעם הבאה תהיה פי אלף יותר קלה, כי כבר עשינו את זה ביחד."]}, {"q": "\"מה קורה אחרי החודשיים?\"", "a": ["את לא נשארת לבד. זו רק ההתחלה.", "יש לך <strong>3 חודשים בקבוצת הווטסאפ</strong>, לייב שאלות ותשובות חודשי, ו<strong>שנה של גישה</strong> לכל השיעורים והכלים.", "והכי חשוב: הוראת הקבע כבר יורדת. את בודקת אחת לכמה זמן, ומעדכנת רק כשהחיים משתנים."]}, {"q": "\"יש מישהו שיסתכל על המצב הספציפי שלנו אחד על אחד?\"", "a": ["כן. <strong>פגישה אישית אחת על אחת עם מתכננת פיננסית</strong>, על המספרים שלך. את יוצאת ממנה עם תוכנית בדף אחד: כמה לכל מטרה בכל חודש, איזה סוג מוצר מתאים לכל מטרה, ומה עושים עם הכסף שכבר יש לך.", "ובחודש השני גם <strong>פגישה עם סוכן פנסיוני</strong>, שעובר איתך על הפנסיה, קרן ההשתלמות והביטוחים: דמי ניהול, מסלולים, וכסף שנשכח.", "אגב, הנתונים שלך הם שלך. את ואנשי המקצוע רואים אותם. אותי מעניין שתצליחי, תעשי ותיישמי."]}, {"q": "\"כבר יש לי סוכן ותיק השקעות. יש לי מה לחפש אצלכן?\"", "a": ["השאלה היא אם יש לך תוכנית.", "אם פתוח לך תיק השקעות ואת לא משקיעה בו, או שאת לא סגורה על מה שיש בו, בונות תוכנית ומוודאות שהדברים מותאמים לך.", "ואם יש לך סוכן ואת לא בטוחה שהדברים נכונים: בפגישה האישית עוד עין מקצועית מסתכלת על הנתונים שלך. <strong>הבדיקה נעשית בלי שהסוכן שלך מקבל עליה התראה</strong>, ואף אחד לא משנה בשבילך שום דבר. אם הכל טוב, הם הראשונים שיגידו שהכל טוב."]}, {"q": "\"תגידי לי במה להשקיע?\"", "a": ["אני לא. אני לא יועצת השקעות, מעולם לא הייתי, ואין לי כוונה להיות.", "אבל יש לי <strong>צוות שכולו בעלי רישיון</strong>, אנשים מעולם ההשקעות, שעונים לך על כל השאלות האישיות שלך. לא תישאר שום שאלה פתוחה.", "התפקיד שלי: שתביני את המפה, תבחרי בביטחון, ותפעלי דרך המסילות הנכונות."]}, {"q": "\"מה ההבדל בין הליווי לבין לקחת יועץ השקעות?\"", "a": ["יועץ השקעות נותן לך מענה ספציפי על איך בונים תיק השקעות. סוכן פנסיוני נותן מענה ספציפי על הפנסיה.", "כאן יש לך <strong>הכל במנגנון אחד</strong>, יחד עם למידה והבנה של מה את בעצם עושה, ויישום בפועל.", "מסתכלות על כל המכלול ביחד, ואז את מקבלת את הייעוץ כשאת כבר בנויה ליישם אותו."]}, {"q": "\"הכסף שלי כבר יושב בקרן כספית. יש לי בכלל מה לעשות בליווי?\"", "a": ["השאלה הראשונה היא לא באיזה מכשיר הכסף יושב. היא <strong>מתי תצטרכי אותו</strong>.", "כסף שאת בונה עליו לשנה שנתיים הקרובות צריך להיות זמין ונזיל. כסף שלא תיגעי בו 15 שנה יכול לעבוד אחרת לגמרי, ולאורך זמן זה ההבדל בין שמור לבין גדל.", "רוב הנשים שמגיעות לכאן מחזיקות את הכל בערימה אחת, ולכן הכסף שלהן שמור, אבל לא עובד.", "בליווי את עושה את החלוקה הזו על המספרים שלך, ויוצאת עם מסלול לכל טווח."]}, {"q": "\"למה לפזר לכמה השקעות? לא עדיף שכל הכסף יצבור ריבית דריבית ביחד?\"", "a": ["מבחינת החישוב זה בדיוק אותו דבר. <strong>10 פעמים ריבית על שקל אחד, או פעם אחת ריבית על 10 שקלים.</strong> אותה תוצאה בדיוק. את לא מפסידה שקל מהחלוקה.", "ואין שום עניין לחלק כדי לחלק. <strong>מחלקות לפי זמן</strong>: כסף שתצטרכי בקרוב, כסף שתצטרכי בשנים הקרובות אבל עדיין לא, וכסף שאת יכולה להשקיע ולא לגעת בו ב-15 השנים הבאות.", "כי מה שקובע כמה סיכון מתאים לשקל מסוים זה לא הגודל שלו. זה מתי תצטרכי אותו.", "ככה כל שקל יושב במקום שמתאים לזמן שלו, ואת לא נאלצת למשוך כסף מטווח ארוך בדיוק ברגע הלא נכון."]}, {"q": "\"אצלנו בבית בעלי דואג לזה.\"", "a": ["נהדר שיש מישהו שמתעסק בזה. אבל ביטחון כלכלי אמיתי הוא לא שמישהו אחר מבין בשבילך. הוא שגם את יודעת מה יש לכם, ולמה.", "לירון, בוגרת: בעלה בנדל״ן, קיבל את כל ההחלטות. היום הם מחליטים יחד, וקנו עוד דירה שהיא חסמה מפחד.", "ואפשר גם ביחד. אם את רוצה לצרף את בן הזוג, בכיף. היו אצלנו גם נשים שרשמו את הבעל."]}, {"q": "\"זה מתאים גם לרווקות?\"", "a": ["חד משמעית כן. היו לנו הרבה רווקות בליווי.", "אין פה עניין של סטטוס משפחתי. מה שמעניין זה לעשות את הסדר הזה. הילדים הם פשוט הרבה פעמים הטריגר.", "ואם יש לך אפילו 100 ₪ פנויים בחודש, הייתי מתחילה. הזמן משחק פה תפקיד. <strong>מתחילים, ואז יהיה.</strong>"]}, {"q": "\"אני חושבת גם על כיוון של נדל״ן.\"", "a": ["מעולה, וזה מתחבר. בליווי בונים את הבסיס: תמונה מלאה של הכסף, קרן חירום, חלוקה לטווחים, והון שמתחיל להיבנות. זה בדיוק ההון העצמי שנדל״ן דורש.", "ומי שמתאים לה מקבלת אחרי הליווי <strong>פגישת התאמה לתכנון נדל״ן</strong>, בלי עלות: האם ומתי נכון לך להיכנס לנדל״ן, ואיך זה מתחבר לשאר התוכנית שלך."]}, {"q": "\"זו לא תקופה מתאימה בשבילי.\"", "a": ["את המשפט הזה אמרת לעצמך גם בשנה שעברה. 🙂", "ובינתיים, בהשקעה לטווח ארוך, כל שנתיים של המתנה יכולות לעלות <strong>מעל 100,000 ₪</strong> בתוצאה הסופית.", "ואם דווקא עכשיו הכל עומד להשתנות אצלך, לימודים, עבודה חדשה, תזרים שעוד לא ברור? זו הסיבה הכי טובה לעשות את הסדר <strong>לפני</strong> השינוי ולא אחריו.", "והליווי בקצב שלך: שיעורים של 5 עד 10 דקות, מתי שנוח לך."]}, {"q": "\"מתי זה מתחיל, וכמה זמן זה?\"", "a": ["<span class=\"grp-line\">הקבוצה הקרובה מתחילה ביום ראשון, 20.12</span>. ההקדמה נפתחת לך <strong>מיד אחרי התשלום</strong>.", "הליווי נמשך <strong>חודשיים</strong>: חודש של תכנון, פגישה אישית באמצע, וחודש של ביצוע. בכל שבוע נפתח שבוע חדש, ואת עושה אותו בזמן שלך.", "ואחרי זה: 3 חודשים בקבוצת הווטסאפ, ושנה של גישה לכל התכנים."]}, {"q": "\"2,800 ₪ וזהו? בלי הפתעות?\"", "a": ["כן. זה המחיר לכל הליווי, בלי הפתעות ובלי מחירים נלווים: <strong>2,800 ₪</strong>, ואפשר לחלק לעד 3 תשלומים.", "הפגישה עם המתכננת הפיננסית, הפגישה עם הסוכן הפנסיוני והרכב התיק האישי <strong>כלולים במחיר</strong>. רק אם תבחרי להמשיך עם מישהו מהם הלאה, למשל לליווי ברכישת דירה או במשכנתא, לזה יש עלות משלו.", "ומה שתחליטי להשקיע? נכנס לתיק שלך, על שמך, ונשאר שלך."]}, {"q": "\"למה המחיר נמוך יותר מבעבר?\"", "a": ["בזכות ה-AI.", "הוא חסך לי חצי מהצוות שהייתי צריכה כדי שתקבלי מענה אישי, ושכל הנתונים שלך ייאספו במקום אחד. בזכות המערכת שבניתי המחיר ירד מאוד משמעותית, ואת מקבלת הרבה יותר.", "בעבר הליווי נמכר ב-4,800 ₪."]}, {"q": "\"התכנים נשארים שלי גם אחרי שהליווי נגמר?\"", "a": ["כל השיעורים והכלים פתוחים לך <strong>שנה שלמה</strong>, ואת צופה בזמן שלך.", "הרבה פעמים מגניב לחזור אליהם אחרי שכבר צברת ניסיון, ופתאום לשמוע אותם ממקום אחר לגמרי."]}, {"q": "\"ומה אם איתקע באמצע?\"", "a": ["יש לך אזור אישי שתמיד מראה לך את הפעולה הבאה האחת, עוזרת אישית בצ'אט שזמינה בכל שעה, וקבוצת ווטסאפ מנוהלת שבה השאלות שלך נענות.", "נתקעת מול טופס? שולחת צילום מסך. ופעם בחודש יש לייב שאלות ותשובות עם עדי, בדיוק בשביל השאלות שעולות כשמתחילים לבצע."]}];
   var log=document.getElementById('chatLog'),chips=document.getElementById('chatChips'),busy=false;
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   QA.forEach(function(it,i){var b=document.createElement('button');b.type='button';b.textContent=it.q;b.setAttribute('data-q',i);chips.appendChild(b);});
@@ -1399,7 +1456,7 @@ html.next .hide-next{display:none!important}
   var until=new Date('2026-10-28T20:00:00+02:00').getTime();
   var D=document.getElementById('cdD'),H=document.getElementById('cdH'),M=document.getElementById('cdM');
   function pad(n){return n<10?'0'+n:''+n;}
-  function tick(){var left=until-Date.now();if(left<=0){document.getElementById('bonus').hidden=true;return;}
+  function tick(){var left=until-Date.now();if(left<=0){var bx=document.getElementById('bonus');if(bx)bx.hidden=true;return;}
     var m=Math.floor(left/6e4);D.textContent=pad(Math.floor(m/1440));H.textContent=pad(Math.floor(m/60)%24);M.textContent=pad(m%60);}
   tick();setInterval(tick,15000);
 })();
@@ -1438,5 +1495,58 @@ html.next .hide-next{display:none!important}
   })();
 </script>
 <script>if(window.NEXT){document.querySelectorAll('[data-next]').forEach(function(e){e.textContent=e.getAttribute('data-next');});}</script>
+<!-- שאלות הכנה אחרי שקבעה עם דפני (2/12) → /livui/api/fit-more -->
+<style>
+.prep{margin-top:16px;text-align:right;display:flex;flex-direction:column;gap:14px;width:100%;box-sizing:border-box}
+.prep *{box-sizing:border-box}
+.prep .ph{background:#FFF0F6;border-radius:16px;padding:14px;font-size:16px;line-height:1.5;color:#17142E}
+.prep .ph b{display:block;font-size:18px;margin-bottom:2px}
+.prep label.q{display:block;font-weight:800;font-size:15.5px;color:#17142E;line-height:1.45}
+.prep textarea{display:block;width:100%;margin-top:6px;font-family:inherit;font-size:16px;padding:11px 13px;border:2px solid #F3C8DA;border-radius:14px;background:#fff;color:#17142E;resize:vertical;line-height:1.5;font-weight:400}
+.prep textarea:focus{outline:none;border-color:#FF5FA2}
+.prep .ch{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.prep .ch button{font-family:inherit;font-size:15px;font-weight:700;background:#FFF6EE;color:#17142E;border:2px solid #F3E3D6;border-radius:999px;padding:9px 14px;cursor:pointer}
+.prep .ch button.on{border-color:#FF5FA2;background:#FF5FA2;color:#fff}
+.prep .tip{font-size:14.5px;color:#4A4468;margin-top:6px}
+.prep .go{font-family:inherit;background:#FF4F8F;color:#fff;border:0;border-radius:18px;padding:15px 20px;font-size:18px;font-weight:900;cursor:pointer;width:100%}
+.prep .go:disabled{opacity:.7}
+.prep .thx{background:#E8FBF4;border-radius:16px;padding:14px;font-weight:800;color:#17142E;text-align:center}
+</style>
+<script>
+window.miPrep=function(el,o){
+  if(!el||el.querySelector('.prep')) return;
+  var API='https://academy.mominvest.co.il/livui/api/fit-more';
+  var Q=[
+    ['q8','t','מה הכי מטריד אותך כשאת חושבת על הכסף של המשפחה?','למשל: שאנחנו חוסכים כל חודש, ובסוף זה לא מצטבר לשום דבר'],
+    ['q4','t','מה עצר אותך עד היום מלעשות עם זה משהו?','למשל: לא ידעתי מאיפה מתחילים, ופחדתי לטעות'],
+    ['q6','t','דמייני שבעוד כמה שנים הכסף כבר עובד בשבילכם. מה הדבר הראשון שהיית רואה שהשתנה בחיים שלכם?','למשל: טיול משפחתי בלי לחשב כל שקל, לדעת שלכל ילד יש התחלה טובה'],
+    ['q10','c','מה את רוצה שהכסף הזה יעשה בשבילכם?',['ביטחון לילדים','דירה או הון לדירה','פנסיה ושקט בעתיד','עוד לא יודעת']],
+    ['q9','c','ההחלטה להצטרף היא שלך, או גם של בן הזוג?',['שלי','ביחד עם בן הזוג']]
+  ];
+  var box=document.createElement('div'); box.className='prep';
+  var h='<div class="ph"><b>כדי להגיע הכי מוכנה לשיחה, הכנו שאלון קצרצר</b>אפשר לענות רק על חלק מהשאלות.</div>';
+  Q.forEach(function(q){
+    if(q[1]==='t') h+='<label class="q">'+q[2]+'<textarea data-k="'+q[0]+'" rows="2" maxlength="400" placeholder="'+q[3]+'"></textarea></label>';
+    else h+='<div><span class="q" style="font-weight:800;font-size:15.5px">'+q[2]+'</span><div class="ch" data-k="'+q[0]+'">'+q[3].map(function(v){return '<button type="button">'+v+'</button>';}).join('')+'</div>'+(q[0]==='q9'?'<p class="tip" hidden>מעולה. אם הוא יכול להצטרף לשיחה, זה הכי טוב, ככה שניכם שומעים הכל.</p>':'')+'</div>';
+  });
+  h+='<button type="button" class="go">שליחה לדפני 💌</button>';
+  box.innerHTML=h; el.appendChild(box);
+  box.querySelectorAll('.ch').forEach(function(g){ g.addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b) return;
+    var was=b.classList.contains('on'); g.querySelectorAll('button').forEach(function(x){x.classList.remove('on');}); if(!was) b.classList.add('on');
+    if(g.getAttribute('data-k')==='q9'){ var t=g.parentNode.querySelector('.tip'); if(t) t.hidden=!(b.classList.contains('on')&&b.textContent.indexOf('בן הזוג')>-1); }
+  });});
+  var go=box.querySelector('.go');
+  go.addEventListener('click',function(){
+    var p={fid:o.fid||'',phone:o.phone||''}, n=0;
+    box.querySelectorAll('textarea').forEach(function(t){ var v=(t.value||'').trim(); if(v){p[t.getAttribute('data-k')]=v.slice(0,400); n++;} });
+    box.querySelectorAll('.ch').forEach(function(g){ var b=g.querySelector('.on'); if(b){p[g.getAttribute('data-k')]=b.textContent; n++;} });
+    if(!n){ go.textContent='אפשר לענות לפחות על שאלה אחת 🙂'; setTimeout(function(){go.textContent='שליחה לדפני 💌';},2200); return; }
+    go.disabled=true; go.textContent='שולחת...';
+    function done(){ box.innerHTML='<div class="thx">תודה! דפני תקרא את זה לפני השיחה 🌸</div>'; }
+    fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(p),keepalive:true}).then(done).catch(done);
+  });
+};
+</script>
 </body>
 </html>
