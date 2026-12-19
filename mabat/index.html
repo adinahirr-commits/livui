@@ -165,6 +165,18 @@ footer{background:#17132f;color:#c9c4e0;font-size:.82rem;line-height:1.6;padding
 fbq('init','1820166155346211');fbq('track','PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1820166155346211&ev=PageView&noscript=1" alt=""></noscript>
+<style>
+/* מצב הרשמה ישירה (?m=direct, הקישור /r/machar, עדי 19/12): בלי שיחה עם דפני, ועם שריון לינואר */
+.janbox{display:none}
+.direct #dafni,.direct .talk,.direct .ask{display:none!important}
+.direct .janbox{display:block}.direct .janbox[hidden]{display:none}
+.janbox{border:2px solid rgba(255,255,255,.35);border-radius:28px;padding:24px 20px;margin-top:18px;text-align:center;color:#fff}
+.janbox h3{font-weight:900;font-size:1.35rem;line-height:1.3}
+.janbox p{margin-top:8px;line-height:1.45}
+.janbox .jp{font-weight:900;font-size:1.6rem;color:var(--rose);margin-top:10px}
+.janbox .btn2{display:inline-block;margin-top:14px;background:#fff;color:var(--ink);text-decoration:none;font-weight:800;font-size:1.1rem;padding:13px 30px;border-radius:99px}
+</style>
+<script>if(new URLSearchParams(location.search).get('m')==='direct')document.documentElement.classList.add('direct');</script>
 </head>
 <body>
 <main>
@@ -262,6 +274,12 @@ fbq('init','1820166155346211');fbq('track','PageView');
     <p class="talk">רוצה לדבר קודם עם דפני? <a href="#dafni" data-cta-ask="mabat-price-dafni">לשיחה קצרה »</a></p>
     <p class="note">תשלום מאובטח בקארדקום. לומדת בזמן שלך, בלי מפגש קבוע בכל שבוע.</p>
   </div>
+  <div class="janbox" id="janbox">
+    <h3>מחר זה מוקדם מדי בשבילך?</h3>
+    <p>אפשר לשריין כבר עכשיו מקום בקבוצה הבאה, שמתחילה ביום ראשון, 3.1.</p>
+    <div class="jp">3,400 ₪</div>
+    <a class="btn2" id="janbtn" href="https://academy.mominvest.co.il/mukla/pay?g=jan&amp;cta=mabat-jan">אני משריינת מקום לינואר</a>
+  </div>
 </div></section>
 
 <section class="cream"><div class="w">
@@ -344,6 +362,9 @@ fbq('init','1820166155346211');fbq('track','PageView');
     all('[data-price]',function(e){e.textContent='3,400 ₪'});
     all('[data-when]',function(e){e.textContent=Date.now()<=Date.parse('2027-01-03T23:59:00+02:00')?'הקבוצה הבאה מתחילה ביום ראשון, 3.1':'מצטרפת עכשיו? ההקדמה נפתחת לך מיד אחרי התשלום'});
   }
+  var jb=document.getElementById('janbox');
+  if(Date.now()>Date.parse('2026-12-20T21:00:00+02:00'))jb.hidden=true;
+  else if(q.get('e'))document.getElementById('janbtn').href+='&e='+encodeURIComponent(q.get('e'));
   all('[data-cta]',function(a){
     a.href='https://academy.mominvest.co.il/mukla/pay?'+''+'cta=mabat-'+a.dataset.cta+(q.get('e')?'&e='+encodeURIComponent(q.get('e')):'');
   });
