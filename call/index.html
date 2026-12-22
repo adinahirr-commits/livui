@@ -707,7 +707,7 @@ html.next .hide-next{display:none!important}
     <p class="src">מקור: הסקר החברתי של הלמ"ס 2024, מתוך הרצאה בכנס בנק ישראל, 17.6.2026</p>
     <div class="hd" style="margin:44px 0 0"><h2 style="font-size:var(--t-l)">ומה קורה כשנשים כן משקיעות?</h2></div>
     <div class="res">
-      <div><b>+1.8%</b><span>בשנה: התשואה של נשים הייתה גבוהה מזו של גברים, במחקר על 2,800 משקיעים לאורך 3 שנים</span></div>
+      <div data-no-price-swap><b>+1.8%</b><span>בשנה: התשואה של נשים הייתה גבוהה מזו של גברים, במחקר על 2,800 משקיעים לאורך 3 שנים</span></div>
       <div><b>45%</b><span>יותר עסקאות ביצעו גברים, והרוויחו 1.4% פחות בשנה. סבלנות משתלמת.</span></div>
     </div>
     <p class="src">מקורות: Warwick Business School עם Barclays · Barber &amp; Odean, "Boys Will Be Boys", Quarterly Journal of Economics, 2001</p>
@@ -1572,7 +1572,7 @@ window.miPrep=function(el,o){
 (function(){
   if(!window.AFTER2012) return;
   var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null), n, list=[];
-  while((n=w.nextNode())){ if(n.parentNode&&/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName)) continue; if(n.nodeValue.indexOf('20.12')>-1||n.nodeValue.indexOf('2,800')>-1) list.push(n); }
+  while((n=w.nextNode())){ if(n.parentNode&&/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName)) continue; if(n.parentNode&&n.parentNode.closest('[data-no-price-swap]')) continue; if(n.nodeValue.indexOf('20.12')>-1||n.nodeValue.indexOf('2,800')>-1) list.push(n); }
   list.forEach(function(t){ t.nodeValue=t.nodeValue.split('20.12').join('3.1').split('2,800').join('3,400'); });
 })();
 </script>
