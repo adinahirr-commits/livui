@@ -80,6 +80,22 @@ footer a{color:inherit}
 .sticky{position:fixed;inset:auto 0 0 0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(251,250,247,.96);border-top:1px solid var(--line);z-index:9;transform:translateY(110%);transition:transform .3s var(--ease)}
 .sticky.on{transform:none}
 .sticky .go{margin:0 auto;max-width:520px;min-height:48px;padding:12px 18px}
+
+.proof h2{margin-bottom:2px}
+.hint{font-size:.88rem;font-weight:700;color:var(--ink-soft)}
+.rail{display:flex;align-items:flex-start;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 2px 12px;margin:0 -20px;padding-inline:20px;scrollbar-width:thin}
+.rail figure{flex:0 0 74%;max-width:300px;scroll-snap-align:center;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.rail img{width:100%;height:auto;display:block;background:#F2EEE6}
+.rail figcaption{padding:10px 12px 12px;font-weight:700;font-size:.95rem;line-height:1.5}
+.rail figcaption b{display:block;font-size:.82rem;color:var(--pink-text);margin-bottom:2px}
+.rail.vids figure{flex-basis:62%;max-width:250px}
+.rail video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#000;display:block}
+ul.no{list-style:none;margin-top:12px;display:grid;gap:10px}
+ul.no li{display:flex;gap:10px;align-items:flex-start;line-height:1.55}
+ul.no li:before{content:"✕";flex:none;width:26px;height:26px;border-radius:50%;background:#EDE7E0;display:grid;place-items:center;font-weight:800;font-size:.85rem;margin-top:1px}
+details{margin-top:10px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 16px}
+summary{font-weight:800;cursor:pointer;line-height:1.5}
+details p{margin-top:8px}
 </style>
 </head>
 <body>
@@ -130,6 +146,14 @@ footer a{color:inherit}
     <p id="done" hidden>קבענו! 💛<br>דפני תתקשר אלייך בשעה שבחרת. אישור עם כל הפרטים מחכה לך במייל.</p>
   </div>
 
+
+  <!-- הוכחות מהשטח (צילומי מסך) -->
+  <section class="s proof">
+    <h2>ככה זה נראה אצלן, בווטסאפ</h2>
+    <p class="hint">צילומי מסך אמיתיים · גללי הצידה ←</p>
+    <div class="rail" tabindex="0"><figure class="shot"><img src="../assets/aluma-1.webp" alt="צילום מסך: 78,000 ₪ שבעלה מצא באתר &quot;הר הכסף&quot;. &quot;הוא אפילו לא ידע על זה." loading="lazy"><figcaption><b>אלומה</b>78,000 ₪ שבעלה מצא באתר &quot;הר הכסף&quot;. &quot;הוא אפילו לא ידע על זה.&quot;</figcaption></figure><figure class="shot"><img src="../assets/g07-apartment.webp" alt="צילום מסך: אמאלהה עדי, קנינו דירה להשקעה!!" loading="lazy"><figcaption><b>שירה שרף</b>&quot;אמאלהה עדי, קנינו דירה להשקעה!!&quot;</figcaption></figure><figure class="shot"><img src="../assets/new-wa/wa-new-01.webp" alt="צילום מסך: יש לנו ילד בן 10 חודשים והפקדנו לו כבר בהוראת קבע לקופת גמל." loading="lazy"><figcaption>&quot;יש לנו ילד בן 10 חודשים והפקדנו לו כבר בהוראת קבע לקופת גמל.&quot;</figcaption></figure><figure class="shot"><img src="../assets/g02-minus.webp" alt="צילום מסך: סוף סוף יצאה מהמינוס, ובתזרים חיובי." loading="lazy"><figcaption>סוף סוף יצאה מהמינוס, ובתזרים חיובי.</figcaption></figure><figure class="shot"><img src="../assets/new-wa/wa-new-15.webp" alt="צילום מסך: קיבלתי הודעה שאני זכאית למענק של 20 אלף שקל!" loading="lazy"><figcaption>&quot;קיבלתי הודעה שאני זכאית למענק של 20 אלף שקל!&quot;</figcaption></figure><figure class="shot"><img src="../assets/aluma-3.webp" alt="צילום מסך: 167,000 ₪ שישבו בקופת גמל במסלול שלא התאים לה." loading="lazy"><figcaption><b>אלומה</b>167,000 ₪ שישבו בקופת גמל במסלול שלא התאים לה.</figcaption></figure><figure class="shot"><img src="../assets/g10-signed.webp" alt="צילום מסך: חתמנו על דירה להשקעה!! עסקה שלא היינו מחפשים בלי הידע שקיבלתי." loading="lazy"><figcaption>&quot;חתמנו על דירה להשקעה!! עסקה שלא היינו מחפשים בלי הידע שקיבלתי.&quot;</figcaption></figure><figure class="shot"><img src="../assets/new-wa/wa-new-09.webp" alt="צילום מסך: עכשיו אני מבינה שכל הלחץ נובע רק מחוסר ידע." loading="lazy"><figcaption><b>ליאת</b>&quot;עכשיו אני מבינה שכל הלחץ נובע רק מחוסר ידע.&quot;</figcaption></figure><figure class="shot"><img src="../assets/g09-thailand.webp" alt="צילום מסך: השקיעו כסף שסתם ישב, סיימו רכישת דירה. ותאילנד." loading="lazy"><figcaption>השקיעו כסף שסתם ישב, סיימו רכישת דירה. ותאילנד.</figcaption></figure><figure class="shot"><img src="../assets/new-wa/wa-new-03.webp" alt="צילום מסך: איזה סדר עשה לנו! סדר בכל הביטוחים, קרן הפנסיה וקופת הגמל." loading="lazy"><figcaption><b>אחרי הפגישה האישית</b>&quot;איזה סדר עשה לנו! סדר בכל הביטוחים, קרן הפנסיה וקופת הגמל.&quot;</figcaption></figure></div>
+  </section>
+
   <!-- 3 · חיבור לבעיה -->
   <section class="s">
     <div class="pain">
@@ -145,7 +169,6 @@ footer a{color:inherit}
   <!-- 4 · מה קורה בשיחה -->
   <section class="s">
     <h2>מה קורה בשיחה עם דפני?</h2>
-    <p style="margin-top:6px;font-weight:700;color:var(--pink-text)">ושתדעי, זו ממש לא עוד שיחת מכירה.</p>
     <ul class="ok">
       <li>בודקות יחד איפה את היום עם הכסף של המשפחה</li>
       <li>מה הצעד הנכון לך עכשיו</li>
@@ -158,6 +181,14 @@ footer a{color:inherit}
     </div>
   </section>
 
+
+  <!-- עדויות וידאו -->
+  <section class="s proof">
+    <h2>תשמעי אותן. הן היו בדיוק במקום שלך.</h2>
+    <p class="hint">15 עדויות וידאו · גללי הצידה ←</p>
+    <div class="rail vids" tabindex="0"><figure class="vid"><video controls playsinline preload="none" poster="../assets/v-shira.webp" controlslist="nodownload"><source src="../video/shira.mp4" type="video/mp4"></video><figcaption><b>שירה שרף</b>&quot;איפה הייתי אז ואיפה אני היום. קניתי דירה לילדים שעוד אין לי.&quot;</figcaption></figure><figure class="vid"><video controls playsinline preload="none" poster="../assets/v-aluma.webp" controlslist="nodownload"><source src="../video/aluma.mp4" type="video/mp4"></video><figcaption><b>אלומה</b>&quot;מצאתי מעל 200 אלף ₪ שלא ידעתי שיש לי.&quot;</figcaption></figure><figure class="vid"><video controls playsinline preload="none" poster="../assets/v-liat.webp" controlslist="nodownload"><source src="../video/liat.mp4" type="video/mp4"></video><figcaption><b>ליאת לנג</b>&quot;פתח אותי ואת בעלי לעולם ההשקעות ושינה לנו את החיים.&quot;</figcaption></figure><figure class="vid"><video controls playsinline preload="none" poster="../assets/v-liron.webp" controlslist="nodownload"><source src="../video/liron.mp4" type="video/mp4"></video><figcaption><b>לירון בצלאל</b>&quot;בעלי ואני היום מחליטים על השקעות ביחד, ופעם הייתי עוצרת אותו רק כי פחדתי.&quot;</figcaption></figure><figure class="vid"><video controls playsinline preload="none" poster="../assets/v-rotem.webp" controlslist="nodownload"><source src="../video/rotem.mp4" type="video/mp4"></video><figcaption><b>רותם</b>&quot;הפקדתי גם לקרן השתלמות, גם לקופת גמל, וגם קנינו דירה להשקעה תוך כדי התכנית.&quot;</figcaption></figure><figure class="vid"><video controls playsinline preload="none" poster="../video/roni.jpg" controlslist="nodownload"><source src="../video/roni.mp4" type="video/mp4"></video><figcaption><b>רוני אמסלם</b>שכירה במשאבי אנוש שהשפה הזאת הייתה &quot;סינית&quot; בשבילה. &quot;מתחילת הקורס הכפלתי את החיסכון שלי פי שתיים, ואני ובן זוגי חוסכים כל חודש לדירה.&quot;</figcaption></figure><figure class="vid"><video controls playsinline preload="none" poster="../assets/v-shoshi.webp" controlslist="nodownload"><source src="../video/shoshi.mp4" type="video/mp4"></video><figcaption><b>שושי</b>&quot;הגדלתי הכנסות פי 2, קניתי דירה נוספת, והגשמתי חלומות.&quot;</figcaption></figure><figure class="vid"><video controls playsinline preload="none" poster="../assets/v-hadar.webp" controlslist="nodownload"><source src="../video/hadar.mp4" type="video/mp4"></video><figcaption><b>הדר גלזר</b>&quot;בעלי ואני מדברים על כסף ומחליטים החלטות יחד.&quot;</figcaption></figure><figure class="vid"><video controls playsinline preload="none" poster="../video/shira-yarhi.jpg" controlslist="nodownload"><source src="../video/shira-yarhi.mp4" type="video/mp4"></video><figcaption><b>שירה ירחי</b>&quot;התלבטתי אם שווה לי להוציא כסף גם על הליווי… ובליווי התחלתי להשקיע, הוראת קבע קבועה שתרד לי כל חודש, בסכום שהוא נוח לי.&quot;</figcaption></figure><figure class="vid"><video controls playsinline preload="none" poster="../assets/v-racheli.webp" controlslist="nodownload"><source src="../video/racheli.mp4" type="video/mp4"></video><figcaption><b>רחלי</b>&quot;לא מאמינה שלא ידעתי את הדברים האלה לפני.&quot;</figcaption></figure><figure class="vid"><video controls playsinline preload="none" poster="../video/bar.jpg" controlslist="nodownload"><source src="../video/bar.mp4" type="video/mp4"></video><figcaption><b>בר ישראלי</b>&quot;אני עכשיו יודעת שאני יכולה לנהל את העתיד הכלכלי שלי, וזה לא מפחיד כמו שזה נשמע. זה נתן לי פשוט ביטחון.&quot;</figcaption></figure><figure class="vid"><video controls playsinline preload="none" poster="../../mabat/v-amar.webp" controlslist="nodownload"><source src="../video/amar.mp4" type="video/mp4"></video><figcaption><b>עמר סריה</b>&quot;לפני שפגשתי את עדי, היחסים שלי עם כסף היו מלא פחד… אני יכולה להגיד שהקורס תרם לי ידע על כסף.&quot;</figcaption></figure><figure class="vid"><video controls playsinline preload="none" poster="../../mabat/v-ayala.webp" controlslist="nodownload"><source src="../video/ayala.mp4" type="video/mp4"></video><figcaption><b>איילה</b>&quot;תמיד אני מחפשת את הקאץ&#x27;… ובתוכנית של עדי, מישהו ישב איתי והסביר לי בסבלנות ממש.&quot;</figcaption></figure><figure class="vid"><video controls playsinline preload="none" poster="../../mabat/v-adva.webp" controlslist="nodownload"><source src="../video/adva-sub.mp4" type="video/mp4"></video><figcaption><b>אדוה ובעלה</b>&quot;גילינו שאנחנו בתזרים החודשי בפלוס רציני.&quot;</figcaption></figure><figure class="vid"><video controls playsinline preload="none" poster="../assets/v-noa.webp" controlslist="nodownload"><source src="../video/noa.mp4" type="video/mp4"></video><figcaption><b>נועה דולגין</b>&quot;קניתי עוד דירה להשקעה שלא חשבתי בחיים שבכלל רלוונטית אליי.&quot;</figcaption></figure></div>
+  </section>
+
   <!-- 5 · למי זה מתאים -->
   <section class="s">
     <h2>הליווי נבנה בדיוק בשבילך אם:</h2>
@@ -166,7 +197,13 @@ footer a{color:inherit}
       <li>את חוסכת לילדים, ורוצה לדעת שזה באמת הדבר הנכון.</li>
       <li>אין לך ערב קבוע פנוי בשבוע, אבל יש לך כמה דקות פה ושם.</li>
     </ul>
-  </section>
+  
+    <h2 style="margin-top:26px">ולמי זה לא מתאים:</h2>
+    <ul class="no">
+      <li>למי שמחפשת שמישהי תגיד לה במה להשקיע. אני לא יועצת השקעות. את זה עושה בליווי צוות בעלי רישיון, ואת מחליטה.</li>
+      <li>למי שבמינוס גדול מאוד בלי שום חיסכון שמגבה אותו. השלב הראשון שלה הוא לצאת ממנו, ורק אז להשקיע.</li>
+    </ul>
+</section>
 
   <!-- 6 · מי עומדת מאחורי זה -->
   <section class="s">
@@ -183,17 +220,24 @@ footer a{color:inherit}
     </div>
   </section>
 
-  <!-- 7 · הוכחות -->
-  <section class="s">
-    <h2>תשמעי אותן. הן היו בדיוק במקום שלך.</h2>
-    <div class="quotes">
-      <blockquote>"מצאתי מעל 200 אלף ₪ שלא ידעתי שיש לי."<span>אלומה</span></blockquote>
-      <img class="proofimg" src="../assets/aluma-1.webp" alt="צילום מסך מהווטסאפ של אלומה" loading="lazy">
-      <blockquote>"איפה הייתי אז ואיפה אני היום. קניתי דירה לילדים שעוד אין לי."<span>שירה שרף</span></blockquote>
-      <blockquote>"בעלי ואני היום מחליטים על השקעות ביחד, ופעם הייתי עוצרת אותו רק כי פחדתי."<span>לירון בצלאל</span></blockquote>
-    </div>
+
+  <!-- עוד צילומי מסך -->
+  <section class="s proof">
+    <h2>ועוד 22 הודעות מהשטח</h2>
+    <p class="hint">גללי הצידה ←</p>
+    <div class="rail" tabindex="0"><figure class="shot"><img src="../assets/aluma-4.webp" alt="צילום מסך: 27,000 ₪ ממענקים." loading="lazy"><figcaption><b>אלומה</b>27,000 ₪ ממענקים.</figcaption></figure><figure class="shot"><img src="../assets/wa-t-shira-hero.webp" alt="צילום מסך: היום אני יודעת כמה אני מוציאה וכמה אני מכניסה." loading="lazy"><figcaption><b>שירה</b>&quot;היום אני יודעת כמה אני מוציאה וכמה אני מכניסה.&quot;</figcaption></figure><figure class="shot"><img src="../assets/new-wa/wa-new-05.webp" alt="צילום מסך: משימות נסבלות, שיביאו לי תחושת שליטה וביטחון." loading="lazy"><figcaption>&quot;משימות נסבלות, שיביאו לי תחושת שליטה וביטחון.&quot;</figcaption></figure><figure class="shot"><img src="../assets/new-wa/wa-orly.webp" alt="צילום מסך: הבסיס הערכי שלך, שהעבודה עם כסף צריכה לייצר &#x27;כסף שמח&#x27;, לגמרי סידר לי את הראש." loading="lazy"><figcaption><b>אורלי</b>&quot;הבסיס הערכי שלך, שהעבודה עם כסף צריכה לייצר &#x27;כסף שמח&#x27;, לגמרי סידר לי את הראש.&quot;</figcaption></figure><figure class="shot"><img src="../assets/new-wa/wa-new-04.webp" alt="צילום מסך: לדעת כמה יש בעובר ושב זה מטורף בעיניי." loading="lazy"><figcaption>&quot;לדעת כמה יש בעובר ושב זה מטורף בעיניי.&quot;</figcaption></figure><figure class="shot"><img src="../assets/g08-kids.webp" alt="צילום מסך: הילד שאל מה זו ריבית, וקיבל שיעור מאמא." loading="lazy"><figcaption>הילד שאל מה זו ריבית, וקיבל שיעור מאמא.</figcaption></figure><figure class="shot"><img src="../assets/g11-haim.webp" alt="צילום מסך: באמת השתנו לנו החיים." loading="lazy"><figcaption>&quot;באמת השתנו לנו החיים.&quot;</figcaption></figure><figure class="shot"><img src="../assets/g13-couple.webp" alt="צילום מסך: ההשקעה הכי טובה שעשינו." loading="lazy"><figcaption>&quot;ההשקעה הכי טובה שעשינו.&quot;</figcaption></figure><figure class="shot"><img src="../assets/new-wa/wa-new-02.webp" alt="צילום מסך: היו דברים שכבר עשיתי בזכותך, כמו החיסכון לכל ילד." loading="lazy"><figcaption>&quot;היו דברים שכבר עשיתי בזכותך, כמו החיסכון לכל ילד.&quot;</figcaption></figure><figure class="shot"><img src="../assets/wa-t-hila.webp" alt="צילום מסך: בנוי בצורה גאונית." loading="lazy"><figcaption>&quot;בנוי בצורה גאונית.&quot;</figcaption></figure><figure class="shot"><img src="../assets/new-wa/wa-new-06.webp" alt="צילום מסך: כיף להתחיל דרך חדשה בכל מה שקשור לכסף שלנו." loading="lazy"><figcaption><b>זוג</b>&quot;כיף להתחיל דרך חדשה בכל מה שקשור לכסף שלנו.&quot;</figcaption></figure><figure class="shot"><img src="../assets/wa-t-meital.webp" alt="צילום מסך: הכל כל כך ברור ועוזר." loading="lazy"><figcaption>&quot;הכל כל כך ברור ועוזר.&quot;</figcaption></figure><figure class="shot"><img src="../assets/wa-t-livui.webp" alt="צילום מסך: בהחלט ההשקעה הכי טובה שעשינו." loading="lazy"><figcaption><b>רחלי, אחרי הפגישה האישית</b>&quot;בהחלט ההשקעה הכי טובה שעשינו.&quot;</figcaption></figure><figure class="shot"><img src="../assets/new-wa/wa-new-08.webp" alt="צילום מסך: מרגישה יותר חכמה ויעילה." loading="lazy"><figcaption><b>אחרי הפגישה האישית</b>&quot;מרגישה יותר חכמה ויעילה.&quot;</figcaption></figure><figure class="shot"><img src="../assets/new-wa/wa-new-10.webp" alt="צילום מסך: סוף סוף מבינה דברים שהרגישו לי כל כך זרים ומפחידים." loading="lazy"><figcaption>&quot;סוף סוף מבינה דברים שהרגישו לי כל כך זרים ומפחידים.&quot;</figcaption></figure><figure class="shot"><img src="../assets/g12-aware.webp" alt="צילום מסך: שיניתי את התודעה שלי לגמרי." loading="lazy"><figcaption>&quot;שיניתי את התודעה שלי לגמרי.&quot;</figcaption></figure><figure class="shot"><img src="../assets/new-wa/wa-new-07.webp" alt="צילום מסך: משהו בשיעור פתח לי סקרנות להקשיב בלי החרדה שהייתה לי לפני." loading="lazy"><figcaption>&quot;משהו בשיעור פתח לי סקרנות להקשיב בלי החרדה שהייתה לי לפני.&quot;</figcaption></figure><figure class="shot"><img src="../assets/wa-t-tama2.webp" alt="צילום מסך: סופר משמעותיים ובהחלט משנה חיים." loading="lazy"><figcaption><b>תמה</b>&quot;סופר משמעותיים ובהחלט משנה חיים.&quot;</figcaption></figure><figure class="shot"><img src="../assets/wa-t-group.webp" alt="צילום מסך: קבוצת בנות איכותית וסביבה מקדמת." loading="lazy"><figcaption>&quot;קבוצת בנות איכותית וסביבה מקדמת.&quot;</figcaption></figure><figure class="shot"><img src="../assets/new-wa/wa-new-12.webp" alt="צילום מסך: התחום הפיננסי הפחיד אותי. אתן גורמות לי להתחיל לאהוב את זה." loading="lazy"><figcaption>&quot;התחום הפיננסי הפחיד אותי. אתן גורמות לי להתחיל לאהוב את זה.&quot;</figcaption></figure><figure class="shot"><img src="../assets/new-wa/wa-new-13.webp" alt="צילום מסך: גם עושה סדר, וגם כיף לדעת שיש דברים שעשינו נכון עד היום." loading="lazy"><figcaption>&quot;גם עושה סדר, וגם כיף לדעת שיש דברים שעשינו נכון עד היום.&quot;</figcaption></figure><figure class="shot"><img src="../assets/g14-gift.webp" alt="צילום מסך: שווה כל שקל. קיבלתי מתנה." loading="lazy"><figcaption>&quot;שווה כל שקל. קיבלתי מתנה.&quot;</figcaption></figure></div>
   </section>
 
+  <!-- שאלות שאתן שואלות אותי (התשובות של עדי מ-/call) -->
+  <section class="s">
+    <h2>שאלות שאתן שואלות אותי</h2>
+    <details><summary>"זה מסובך מדי בשבילי. אני אסתבך ואוותר."</summary>
+      <p>ככה חשבו רוב הנשים שעברו כאן. ולכן הליווי בנוי בדיוק הפוך: שיעור קצר ופעולה אחת בכל פעם, בשפה של אמא, ואזור אישי שאומר לך מה הצעד הבא. אחד.</p></details>
+    <details><summary>"אין לי מספיק כסף כדי להתחיל."</summary>
+      <p>קודם כל יוצאות לחפש את הכסף האבוד שלך. רוב הנשים מגלות יותר ממה שחשבו. וגם אם יש לך היום 100 ₪ פנויים בחודש, אפשר להתחיל להשקיע.</p></details>
+    <details><summary>"אין לי זמן. אני לא יכולה ערב קבוע בשבוע."</summary>
+      <p>בדיוק בשביל זה הליווי בנוי בקצב שלך. אין מפגש בשעה קבועה בכל שבוע. שיעורים של 5 עד 10 דקות, ופעולה אחת אחרי כל שיעור. שיעור כזה נכנס בין ההשכבה לכלים בכיור.</p></details>
+  </section>
   <!-- 8 · קריאה אחרונה -->
   <section class="final">
     <h2>את רחוקה החלטה אחת קטנה</h2>
