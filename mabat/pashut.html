@@ -332,6 +332,152 @@ fbq('init','1820166155346211');fbq('track','PageView');
   window.miHit('mabat-pashut');
 })();
 </script>
+
+<style>
+/* ===== שכבת "מקצועי": פחות צבעים, פחות צל, בלי אימוג'י, בהשראת aviadshoob.co.il ===== */
+:root{--bg:#fbf6f1;--ink:#1d1a33;--soft:#55506e;--night:#1f1b3a;--pink:#e84a87;--deep:#c23270;--line:#ece2d8}
+body{background:var(--bg);color:var(--ink);font-weight:400;font-size:18px;line-height:1.7}
+h1,h2{font-weight:800;letter-spacing:-.015em}
+h1{font-size:clamp(2rem,8vw,3.1rem);line-height:1.2}
+h2{font-size:clamp(1.65rem,6.4vw,2.3rem);line-height:1.25;margin-bottom:26px}
+h3{font-weight:700}
+.u{background:none;padding:0;text-decoration:underline;text-decoration-color:var(--pink);text-decoration-thickness:4px;text-underline-offset:10px;text-decoration-skip-ink:none}
+section{padding:64px 0}
+section+section{border-top:0}
+.w{padding:0 22px}
+.lead,.p,.story p{color:#3b3656;font-weight:400}
+.small,.note{color:var(--soft)}
+b,strong{font-weight:700}
+
+/* כפתורים */
+.btn{background:var(--pink);font-weight:700;font-size:1.15rem;padding:16px 40px;border-radius:12px;box-shadow:0 8px 18px -10px rgba(232,74,135,.65);letter-spacing:.01em}
+.btn:hover{background:var(--deep)}
+.btn2{border:1.5px solid var(--ink);border-radius:12px;font-weight:600;font-size:1rem;padding:11px 22px;background:transparent}
+.when{font-weight:600;color:var(--deep);font-size:1rem}
+
+/* כרטיסים: רדיוס וצל אחידים */
+.facts div,.floor div,.mo,.out div,.tiles div,.fit div,.stn .bd,.calc,.get,.plogos div,.a p{border-radius:14px;box-shadow:0 1px 2px rgba(29,26,51,.06),0 6px 18px -12px rgba(29,26,51,.25)}
+.cards div,.pr,.box,.price,.roadend,.cres,.nums div{border-radius:16px;background:linear-gradient(160deg,#27224a,#1a1631);box-shadow:0 14px 30px -20px rgba(20,16,40,.8)}
+
+/* ראש הדף */
+.topband{font-weight:500;font-size:1rem;padding:12px 18px;letter-spacing:.005em}
+.topband b{font-weight:700}
+.logo{width:150px}
+.topq img{border-radius:12px;padding:4px;box-shadow:0 1px 2px rgba(29,26,51,.06),0 8px 22px -14px rgba(29,26,51,.4)}
+.stars{font-weight:600;font-size:.92rem;color:var(--soft)}
+.stars i{color:#e8a400}
+.ifs{color:var(--soft);font-size:1rem}
+.facts{gap:8px}
+.facts b{font-weight:800;color:var(--ink);font-size:1.15rem}
+.facts span{color:var(--soft);font-size:.88rem}
+.hv{border-radius:14px}
+.partners p{font-weight:600;font-size:.92rem;color:var(--soft);letter-spacing:.02em}
+.plogos div{height:64px}
+
+/* מושגים: ישרים ושקטים */
+.jargon span{transform:none;border:1.5px solid #cfc6bb;background:#fff;font-weight:600;font-size:.95rem;color:#3b3656;border-radius:10px;padding:6px 14px}
+
+/* כסף על הרצפה */
+.floor b{font-weight:700}
+.avg{background:var(--night);color:#fff;border-radius:16px;font-weight:500}
+.avg b{color:#ff9cc3;font-weight:800}
+.shot{border-radius:12px}
+
+/* כרטיסים כהים עם וי */
+.cards div{font-weight:600;padding:22px 14px}
+.ck{border:1.5px solid #ff9cc3;width:36px;height:36px}
+.ck svg path{stroke:#ff9cc3}
+.pr h3{border-bottom:2px solid var(--pink);font-size:1.3rem}
+
+/* מסלול */
+.road:before{right:23px;width:2px;background:#e9c9d6}
+.mpill{background:none;color:var(--deep);font-weight:700;font-size:.9rem;letter-spacing:.06em;padding:0;margin:8px 62px 12px 0}
+.stn .ic{width:48px;height:48px;border:2px solid var(--pink);font-size:1.15rem;font-weight:800;color:var(--ink)}
+.m2 .ic{border-color:var(--night);background:var(--night);color:#fff}
+.stn .bd b{font-weight:700;font-size:1.08rem}
+.stn .bd em,.m2 .bd em{background:none;padding:0;margin-top:6px;color:var(--deep);font-weight:600;font-size:.92rem;border-radius:0}
+.stn .bd em small{font-size:inherit;color:var(--soft);font-weight:500}
+.stn .bd em small:after{content:": "}
+.stn.star .ic{background:var(--pink);border-color:var(--pink);color:#fff}
+.stn.star .bd{background:var(--night);color:#fff}
+.stn.star .bd span{color:#d9d5ea}
+.stn.star .bd em{background:none;color:#ff9cc3}
+.stn.star .bd em small{color:#d9d5ea}
+.roadend b{color:#ff9cc3;font-weight:800}
+
+/* מסכי המערכת */
+.phones .ph{border-radius:24px;padding:5px;background:#16132b}
+.phones .ph img{border-radius:20px}
+.phones figcaption{font-weight:700}
+
+/* עם מה יוצאים */
+.out .ck{background:var(--pink);border-color:var(--pink);width:32px;height:32px}
+.out .ck svg{width:17px;height:17px}
+.out .ck svg path{stroke:#fff}
+.out b{font-weight:700}
+
+/* מה מקבלים */
+.tiles i{width:30px;height:30px;border-radius:50%;background:#fde7ef;color:var(--deep);margin-bottom:10px}
+.tiles i svg{width:16px;height:16px}
+.tiles b{font-weight:700}
+
+/* צילומי מסך */
+.shots img{border-radius:12px;padding:4px}
+
+/* מחשבון */
+.calc{padding:26px 20px}
+.cr output{font-weight:800;color:var(--ink)}
+.yrs button{border-radius:10px;font-weight:600;border-width:1.5px}
+.vs .b1 i{background:#d8d3e6}
+.vs .b2 i{background:var(--pink)}
+.vs .b2 strong{color:var(--deep)}
+.cres b{color:#ff9cc3}
+
+/* מחיר */
+.price .num{font-weight:800}
+.price li:before{background-color:var(--pink);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E")}
+.price .when{color:#ff9cc3}
+.guar{background:#fff;border:1.5px solid var(--line);border-radius:14px}
+
+/* דפני: כרטיס כהה עם טופס לבן */
+#dafni{background:var(--night)}
+#dafni h2{color:#fff}
+#dafni h2 .u{text-decoration-color:var(--pink)}
+#dafni .lead{color:#d9d5ea}
+#dafni .dcard{border-radius:16px;box-shadow:none}
+.dpic img{border:3px solid #fde7ef}
+.dsteps div{background:#f8f3ee;border-radius:10px;font-weight:600}
+.dsteps i{flex:none;width:24px;height:24px;border-radius:50%;background:var(--night);color:#fff;font-weight:700;font-size:.8rem;display:grid;place-items:center}
+.dform input[type=text],.dform input[type=tel],.dform input[type=email],.dform textarea{border:1.5px solid #ddd3c9;border-radius:10px}
+.dform input:focus,.dform textarea:focus{border-color:var(--pink)}
+#dafni .dbtn{border-radius:12px;font-weight:700;background:var(--pink)}
+
+/* מתאים / לא מתאים */
+.fit div{font-weight:500;padding:18px 12px}
+.fit .x,.fit .v{width:30px;height:30px;margin:0 auto 8px;border-radius:50%;display:grid;place-items:center}
+.fit .x{background:#fdecec;color:#d23b3b}
+.fit .v{background:#fde7ef;color:var(--deep)}
+.fit .x svg,.fit .v svg{width:16px;height:16px}
+.fit-h{font-weight:700;font-size:1.2rem}
+
+/* נעים להכיר */
+.story .bigp{font-weight:800;color:var(--ink)}
+.story img{border-radius:14px}
+.nums b{color:#ff9cc3;font-weight:800}
+
+/* שאלות */
+.q{background:#fde7ef;font-weight:600;border-radius:14px 14px 14px 4px}
+.a p{border-radius:14px 14px 4px 14px}
+
+.bar{box-shadow:0 -1px 0 var(--line),0 -8px 20px -12px rgba(20,15,45,.25)}
+.bar b{font-weight:800}
+.bar .btn{border-radius:10px}
+footer{color:var(--soft)}
+.story .me{background:#f1e7df}
+.story .me img{margin:0;width:100%;height:100%;border-radius:0;object-fit:cover;object-position:50% 18%}
+.roadend{font-weight:400;color:#e4e1f0}
+.box p,.pr p{font-weight:400}
+</style>
 </head>
 <body>
 <div class="topband">לאמהות שרוצות ביטחון כלכלי אמיתי, <b>אבל פוחדות לאבד את מה שחסכו…</b></div>
@@ -445,15 +591,15 @@ fbq('init','1820166155346211');fbq('track','PageView');
   <p class="p" style="margin:-8px 0 20px">קודם מסדרות את הכסף, ורק בחודש השני משקיעות. ככה לא חוזרות אחורה, ונשארות רגועות כשהשוק זז.</p>
   <div class="road">
     <span class="mpill">חודש 1 · מבינות ומסדרות</span>
-    <div class="stn"><span class="ic">🔎</span><div class="bd"><b>1. ממפות</b><span>כל הכסף שלך במקום אחד, כולל כסף שמחכה לך: החזרי מס, מענקים, קופות ישנות.</span><em>יש לך: התמונה המלאה</em></div></div>
-    <div class="stn"><span class="ic">🛡️</span><div class="bd"><b>2. מגינות</b><span>כמה נשאר בעו״ש וכמה בצד לבלת״מים, לפני שנוגעים בהשקעות.</span><em>יש לך: כרית ביטחון</em></div></div>
-    <div class="stn"><span class="ic">🎯</span><div class="bd"><b>3. מחלקות</b><span>לכל מטרה סכום ותאריך, ולכל שקל בית.</span><em>יש לך: טבלת המטרות שלך</em></div></div>
-    <div class="stn"><span class="ic">📚</span><div class="bd"><b>4. מבינות השקעות</b><span>איך הכסף עובד, בשפה פשוטה, ואיזו השקעה מתאימה לכל מטרה.</span><em>יש לך: טיוטת תוכנית</em></div></div>
-    <div class="stn star"><span class="ic">⭐</span><div class="bd"><b>5. פגישה אישית עם מתכננת פיננסית</b><span>אחת על אחת, על המספרים שלך.</span><em>יש לך: תוכנית בדף אחד</em></div></div>
+    <div class="stn"><span class="ic">1</span><div class="bd"><b>ממפות</b><span>כל הכסף שלך במקום אחד, כולל כסף שמחכה לך: החזרי מס, מענקים, קופות ישנות.</span><em><small>יש לך</small> התמונה המלאה</em></div></div>
+    <div class="stn"><span class="ic">2</span><div class="bd"><b>מגינות</b><span>כמה נשאר בעו״ש וכמה בצד לבלת״מים, לפני שנוגעים בהשקעות.</span><em><small>יש לך</small> כרית ביטחון</em></div></div>
+    <div class="stn"><span class="ic">3</span><div class="bd"><b>מחלקות</b><span>לכל מטרה סכום ותאריך, ולכל שקל בית.</span><em><small>יש לך</small> טבלת המטרות שלך</em></div></div>
+    <div class="stn"><span class="ic">4</span><div class="bd"><b>מבינות השקעות</b><span>איך הכסף עובד, בשפה פשוטה, ואיזו השקעה מתאימה לכל מטרה.</span><em><small>יש לך</small> טיוטת תוכנית</em></div></div>
+    <div class="stn star"><span class="ic">5</span><div class="bd"><b>פגישה אישית עם מתכננת פיננסית</b><span>אחת על אחת, על המספרים שלך.</span><em><small>יש לך</small> תוכנית בדף אחד</em></div></div>
     <span class="mpill">חודש 2 · עושות בפועל</span>
-    <div class="stn m2"><span class="ic">🏦</span><div class="bd"><b>6. מסדרות פנסיה</b><span>פגישה עם סוכן פנסיוני: מסלול ודמי ניהול.</span><em>יש לך: מסלול ודמי ניהול שבדקת</em></div></div>
-    <div class="stn m2"><span class="ic">📱</span><div class="bd"><b>7. פותחות תיק</b><span>עם הדרכה, מסך אחרי מסך.</span><em>יש לך: תיק השקעות על שמך</em></div></div>
-    <div class="stn m2"><span class="ic">🌱</span><div class="bd"><b>8. מתחילות להשקיע</b><span>הרכב תיק אישי, והוראת קבע שיורדת לבד.</span><em>יש לך: כסף שעובד, כל חודש</em></div></div>
+    <div class="stn m2"><span class="ic">6</span><div class="bd"><b>מסדרות פנסיה</b><span>פגישה עם סוכן פנסיוני: מסלול ודמי ניהול.</span><em><small>יש לך</small> מסלול ודמי ניהול שבדקת</em></div></div>
+    <div class="stn m2"><span class="ic">7</span><div class="bd"><b>פותחות תיק</b><span>עם הדרכה, מסך אחרי מסך.</span><em><small>יש לך</small> תיק השקעות על שמך</em></div></div>
+    <div class="stn m2"><span class="ic">8</span><div class="bd"><b>מתחילות להשקיע</b><span>הרכב תיק אישי, והוראת קבע שיורדת לבד.</span><em><small>יש לך</small> כסף שעובד, כל חודש</em></div></div>
     <div class="roadend"><b>והלאה: הכסף שלך עובד. לבד.</b>את בודקת אחת לכמה זמן, ומעדכנת רק כשהחיים משתנים.</div>
   </div>
 </div></section>
@@ -486,14 +632,14 @@ fbq('init','1820166155346211');fbq('track','PageView');
 <section><div class="w">
   <h2>מה בדיוק את מקבלת, <span class="u">ולמה</span></h2>
   <div class="tiles">
-    <div><i>📱</i><b>שיעורים קצרים ואזור אישי</b><span>כל יום רואה מה הצעד הבא.</span></div>
-    <div><i>👩‍💼</i><b>פגישה 1:1 עם מתכננת פיננסית</b><span>תוכנית על המספרים שלך.</span></div>
-    <div><i>🏦</i><b>פגישה עם סוכן פנסיוני</b><span>מסלולים ודמי ניהול. אצל אוריה: 0.7% ← 0.1%.</span></div>
-    <div><i>📊</i><b>הרכב תיק אישי</b><span>מהמערכת של יועץ השקעות מוסמך.</span></div>
-    <div><i>💬</i><b>קבוצת ווטסאפ, 3 חודשים</b><span>נתקעת מול טופס? שולחת צילום מסך.</span></div>
-    <div><i>🎥</i><b>לייב שאלות איתי, כל חודש</b><span>כל השאלות שעלו לך בדרך.</span></div>
-    <div><i>🗓️</i><b>שנה של גישה</b><span>לכל השיעורים והכלים.</span></div>
-    <div><i>🎓</i><b>מסלולי המשך לבוגרות</b><span>פנסיה, החזרי מס, משכנתא ונדל״ן.</span></div>
+    <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><b>שיעורים קצרים ואזור אישי</b><span>כל יום רואה מה הצעד הבא.</span></div>
+    <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><b>פגישה 1:1 עם מתכננת פיננסית</b><span>תוכנית על המספרים שלך.</span></div>
+    <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><b>פגישה עם סוכן פנסיוני</b><span>מסלולים ודמי ניהול. אצל אוריה: 0.7% ← 0.1%.</span></div>
+    <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><b>הרכב תיק אישי</b><span>מהמערכת של יועץ השקעות מוסמך.</span></div>
+    <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><b>קבוצת ווטסאפ, 3 חודשים</b><span>נתקעת מול טופס? שולחת צילום מסך.</span></div>
+    <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><b>לייב שאלות איתי, כל חודש</b><span>כל השאלות שעלו לך בדרך.</span></div>
+    <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><b>שנה של גישה</b><span>לכל השיעורים והכלים.</span></div>
+    <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><b>מסלולי המשך לבוגרות</b><span>פנסיה, החזרי מס, משכנתא ונדל״ן.</span></div>
   </div>
   <p class="small">כדי שיהיה ברור: הפגישה האישית היא תכנון פיננסי על המספרים שלך, לא ייעוץ השקעות. ההחלטה תמיד שלך.</p>
 </div></section>
@@ -574,9 +720,9 @@ fbq('init','1820166155346211');fbq('track','PageView');
   <h2>רוצה לדבר קודם? <span class="u">שיחת התאמה עם דפני</span></h2>
   <p class="lead">שיחה קצרה, בלי עלות ובלי התחייבות. בודקות יחד איפה את היום, ואם הליווי מתאים לך עכשיו.</p>
   <div class="dcard">
-    <div class="dpic"><img src="dafni.webp" alt="דפני מהצוות של אמא משקיעה" width="96" height="96" loading="lazy"><span class="cal" aria-hidden="true">📅</span></div>
+    <div class="dpic"><img src="dafni.webp" alt="דפני מהצוות של אמא משקיעה" width="96" height="96" loading="lazy"></div>
     <p class="dname"><b>שיחה קצרה עם דפני מהצוות שלי</b><span>דפני תעזור לך להבין אם הליווי מתאים לך עכשיו. בחינם ובלי התחייבות.</span></p>
-    <div class="dsteps"><div><i>✍️</i>ממלאת שם וטלפון</div><div><i>👆</i>בוחרת יום ושעה ביומן של דפני</div><div><i>📞</i>דפני מתקשרת אלייך בזמן שבחרת</div></div>
+    <div class="dsteps"><div><i>1</i>ממלאת שם וטלפון</div><div><i>2</i>בוחרת יום ושעה ביומן של דפני</div><div><i>3</i>דפני מתקשרת אלייך בזמן שבחרת</div></div>
     <form class="dform" id="dForm" novalidate>
       <label><span>השם שלך</span><input type="text" id="d-name" autocomplete="name" maxlength="80" placeholder="שם מלא" required></label>
       <label><span>הטלפון שלך</span><input type="tel" id="d-phone" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="050-0000000" required></label>
@@ -588,10 +734,10 @@ fbq('init','1820166155346211');fbq('track','PageView');
       <p class="small">הפרטים נשמרים אצלנו בלבד, כדי שדפני תוכל לחזור אלייך.</p>
     </form>
     <div id="dCal" hidden>
-      <p class="dname"><b><span id="dCalName"></span>בחרי מועד לשיחה עם דפני 🌸</b><span>השם, הטלפון והמייל כבר ממולאים. נשאר רק לבחור שעה.</span></p>
+      <p class="dname"><b><span id="dCalName"></span>בחרי מועד לשיחה עם דפני</b><span>השם, הטלפון והמייל כבר ממולאים. נשאר רק לבחור שעה.</span></p>
       <div id="dCalWidget" class="dcalw"></div>
     </div>
-    <div id="dDone" hidden><p class="dname"><b><span id="dDoneName"></span>קבענו! 💛</b><span>דפני תתקשר אלייך בשעה שבחרת. אישור עם כל הפרטים מחכה לך במייל.</span></p></div>
+    <div id="dDone" hidden><p class="dname"><b><span id="dDoneName"></span>קבענו!</b><span>דפני תתקשר אלייך בשעה שבחרת. אישור עם כל הפרטים מחכה לך במייל.</span></p></div>
   </div>
 </div></section>
 
@@ -600,16 +746,16 @@ fbq('init','1820166155346211');fbq('track','PageView');
   <h2>הליווי <span class="u">לא מתאים לכל אחת</span></h2>
   <p class="fit-h" style="margin-top:0">הוא לא בשבילך אם:</p>
   <div class="fit">
-    <div><span class="x">✕</span>את מחפשת להתעשר מהר</div>
-    <div><span class="x">✕</span>את רוצה שמישהו אחר יחליט בשבילך</div>
+    <div><span class="x"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></span>את מחפשת להתעשר מהר</div>
+    <div><span class="x"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></span>את רוצה שמישהו אחר יחליט בשבילך</div>
   </div>
   <p class="small">ואם יש לך מינוס גדול בלי חיסכון שמגבה אותו, השלב הראשון הוא לצאת ממנו, ורק אז להשקיע.</p>
   <p class="fit-h">אבל הוא בדיוק בשבילך אם:</p>
   <div class="fit">
-    <div><span class="v">✓</span>יש לך כסף שיושב, ואת לא יודעת מה לעשות איתו</div>
-    <div><span class="v">✓</span>את חוסכת לילדים, ורוצה לדעת שזה באמת הדבר הנכון</div>
-    <div><span class="v">✓</span>את לא מחפשת עוד ידע, את מחפשת דרך ברורה ליישם</div>
-    <div><span class="v">✓</span>אין לך ערב קבוע פנוי, אבל יש לך כמה דקות פה ושם</div>
+    <div><span class="v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>יש לך כסף שיושב, ואת לא יודעת מה לעשות איתו</div>
+    <div><span class="v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>את חוסכת לילדים, ורוצה לדעת שזה באמת הדבר הנכון</div>
+    <div><span class="v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>את לא מחפשת עוד ידע, את מחפשת דרך ברורה ליישם</div>
+    <div><span class="v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>אין לך ערב קבוע פנוי, אבל יש לך כמה דקות פה ושם</div>
   </div>
 </div></section>
 
@@ -727,7 +873,7 @@ window.miPrep=function(el,o){
     if(q[1]==='t') h+='<label class="q">'+q[2]+'<textarea data-k="'+q[0]+'" rows="2" maxlength="400" placeholder="'+q[3]+'"></textarea></label>';
     else h+='<div><span class="q" style="font-weight:800;font-size:15.5px">'+q[2]+'</span><div class="ch" data-k="'+q[0]+'">'+q[3].map(function(v){return '<button type="button">'+v+'</button>';}).join('')+'</div>'+(q[0]==='q9'?'<p class="tip" hidden>מעולה. אם הוא יכול להצטרף לשיחה, זה הכי טוב, ככה שניכם שומעים הכל.</p>':'')+'</div>';
   });
-  h+='<button type="button" class="go">שליחה לדפני 💌</button>';
+  h+='<button type="button" class="go">שליחה לדפני</button>';
   box.innerHTML=h; el.appendChild(box);
   box.querySelectorAll('.ch').forEach(function(g){ g.addEventListener('click',function(e){
     var b=e.target.closest('button'); if(!b) return;
@@ -739,9 +885,9 @@ window.miPrep=function(el,o){
     var p={fid:o.fid||'',phone:o.phone||''}, n=0;
     box.querySelectorAll('textarea').forEach(function(t){ var v=(t.value||'').trim(); if(v){p[t.getAttribute('data-k')]=v.slice(0,400); n++;} });
     box.querySelectorAll('.ch').forEach(function(g){ var b=g.querySelector('.on'); if(b){p[g.getAttribute('data-k')]=b.textContent; n++;} });
-    if(!n){ go.textContent='אפשר לענות לפחות על שאלה אחת 🙂'; setTimeout(function(){go.textContent='שליחה לדפני 💌';},2200); return; }
+    if(!n){ go.textContent='אפשר לענות לפחות על שאלה אחת'; setTimeout(function(){go.textContent='שליחה לדפני';},2200); return; }
     go.disabled=true; go.textContent='שולחת...';
-    function done(){ box.innerHTML='<div class="thx">תודה! דפני תקרא את זה לפני השיחה 🌸</div>'; }
+    function done(){ box.innerHTML='<div class="thx">תודה! דפני תקרא את זה לפני השיחה</div>'; }
     fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(p),keepalive:true}).then(done).catch(done);
   });
 };
