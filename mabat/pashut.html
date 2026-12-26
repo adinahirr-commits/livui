@@ -203,6 +203,118 @@ footer a{color:inherit}
 .bar b{font-weight:900;font-size:1.2rem}
 .bar .btn{margin:0;padding:11px 26px;font-size:1.05rem}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.vs i{transition:none}}
+
+/* קריאות */
+body{font-size:18.5px;line-height:1.65}
+.lead{color:#3a3458}.small{color:#4f4970}
+.p{color:var(--ink)}
+section{padding:58px 0}
+
+/* ציטוט עליון */
+.topq{margin:0 auto 18px;max-width:400px}
+.topq p{font-weight:800;font-size:.95rem;color:var(--deep);margin-bottom:8px}
+.topq img{width:100%;background:#fff;padding:5px;border-radius:16px;box-shadow:0 10px 26px -14px rgba(28,24,56,.5)}
+
+/* כפתור משני: שיחה עם דפני */
+.btn2{display:inline-block;margin-top:12px;color:var(--ink);font-weight:800;font-size:1.05rem;text-decoration:none;border:2px solid var(--ink);border-radius:99px;padding:11px 24px;background:#fff}
+.btn2:hover{background:var(--ink);color:#fff}
+
+/* לוגואים */
+.partners{margin-top:34px}
+.partners p{font-size:1rem;font-weight:800;letter-spacing:0;color:var(--ink);margin-bottom:12px}
+.plogos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.plogos div{background:#fff;border-radius:16px;height:70px;display:grid;place-items:center;padding:10px;box-shadow:0 8px 20px -16px rgba(40,20,80,.45)}
+.plogos img{height:34px;width:auto;max-width:100%;object-fit:contain;mix-blend-mode:normal}
+
+/* מסלול הליווי */
+.road{position:relative;text-align:right;margin-top:8px}
+.road:before{content:"";position:absolute;top:30px;bottom:30px;right:27px;width:4px;border-radius:4px;background:linear-gradient(#ffc2da,var(--pink) 48%,var(--mint) 52%,#a6f0da)}
+.mpill{position:relative;display:inline-block;margin:6px 62px 12px 0;background:var(--ink);color:#fff;font-weight:800;font-size:.98rem;border-radius:99px;padding:6px 16px}
+.stn{position:relative;display:flex;gap:14px;align-items:flex-start;margin-bottom:14px}
+.stn .ic{flex:none;width:58px;height:58px;border-radius:50%;background:#fff;border:3px solid #ffc2da;display:grid;place-items:center;font-size:1.6rem;z-index:1}
+.m2 .ic{border-color:var(--mint)}
+.stn .bd{flex:1;background:#fff;border-radius:20px;padding:13px 16px;box-shadow:0 8px 22px -16px rgba(40,20,80,.45)}
+.stn .bd b{display:block;font-weight:900;font-size:1.12rem;line-height:1.3}
+.stn .bd span{display:block;color:#3a3458;font-size:1rem;line-height:1.45;margin-top:2px}
+.stn .bd em{display:inline-block;font-style:normal;margin-top:8px;background:#fff0f6;color:var(--deep);font-weight:800;font-size:.92rem;border-radius:99px;padding:3px 12px}
+.m2 .bd em{background:#e8fbf4;color:#0b7a58}
+.stn.star .ic{background:var(--pink);border-color:var(--pink)}
+.stn.star .bd{background:var(--pink);color:#fff}
+.stn.star .bd span{color:#fff}
+.stn.star .bd em{background:#fff;color:var(--deep)}
+.roadend{position:relative;background:var(--night);color:#fff;border-radius:22px;padding:18px;margin-top:6px;text-align:center;font-weight:700}
+.roadend b{display:block;color:var(--mint);font-size:1.25rem;font-weight:900}
+
+/* הצצה למערכת */
+.phones{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.phones figure{margin:0}
+.phones .ph{background:#111;border-radius:28px;padding:6px;box-shadow:0 16px 30px -18px rgba(28,24,56,.7)}
+.phones .ph img{border-radius:23px;width:100%}
+.phones figcaption{font-weight:800;margin-top:10px;line-height:1.3}
+.phones figcaption span{display:block;font-weight:500;font-size:.93rem;color:#3a3458;margin-top:2px}
+
+/* מה מקבלים: אריחים */
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:right}
+.tiles div{background:#fff;border-radius:20px;padding:16px 14px;box-shadow:0 8px 22px -16px rgba(40,20,80,.45)}
+.tiles i{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#fff0f6;font-style:normal;font-size:1.45rem;margin-bottom:8px}
+.tiles b{display:block;font-weight:900;line-height:1.3;font-size:1.02rem}
+.tiles span{display:block;color:#3a3458;font-size:.95rem;line-height:1.4;margin-top:4px}
+
+/* דפני */
+#dafni{background:#ffe3ee}
+#dafni [hidden]{display:none!important}
+#dafni h2{margin-bottom:8px}
+#dafni .lead{margin:0 0 18px}
+#dafni .dcard{margin:0 auto}
+.stages,.stages *,.dcard,.dcard *{box-sizing:border-box;min-width:0}
+#dafni [hidden]{display:none!important}
+.dname b span{display:inline;font-size:inherit;color:inherit;margin:0}
+.dform label{display:block;width:100%}
+.dform label.chip2{display:flex}
+.dcard{background:#fff;color:#17142E;border-radius:26px;padding:22px 18px;width:100%;display:flex;flex-direction:column;gap:14px;align-items:center}
+.dpic{position:relative;width:96px;height:96px}
+.dpic img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:4px solid #FFB3D4}
+.dpic .cal{position:absolute;bottom:-4px;left:-6px;background:#fff;border-radius:50%;width:36px;height:36px;display:flex;align-items:center;justify-content:center;font-size:19px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.dname b{display:block;font-size:20px;line-height:1.3}
+.dname span{display:block;font-size:16px;color:#4A4468;margin-top:4px}
+.dsteps{display:flex;flex-direction:column;gap:8px;width:100%;text-align:right}
+.dsteps div{background:#FFF0F6;border-radius:14px;padding:10px 12px;font-size:15.5px;font-weight:700;display:flex;gap:10px;align-items:center}
+.dsteps i{font-style:normal}
+.dform{display:flex;flex-direction:column;gap:12px;width:100%;text-align:right}
+.dform label span{display:block;font-weight:800;font-size:15px;margin-bottom:5px}
+.dform input[type=text],.dform input[type=tel],.dform input[type=email]{width:100%;font-family:var(--f);font-size:17px;padding:13px 14px;border:2px solid #F3C8DA;border-radius:14px;background:#fff;color:#17142E}
+.dform textarea{width:100%;font-family:var(--f);font-size:16px;padding:12px 14px;border:2px solid #F3C8DA;border-radius:14px;background:#fff;color:#17142E;resize:vertical;line-height:1.5}
+.dform small.opt{display:block;font-weight:400;font-size:13.5px;opacity:.75;margin-top:2px}
+.dform input:focus,.dform textarea:focus{outline:none;border-color:#FF5FA2}
+.dform .sit{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.dform legend{font-weight:800;font-size:15px;margin-bottom:6px}
+.dform legend small{font-weight:400;opacity:.7}
+.dform .hp{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);opacity:0;pointer-events:none}
+.dbtn{background:#FF4F8F;color:#fff;width:100%;text-align:center;font-size:19px;padding:17px 20px;cursor:pointer}
+.dbtn:disabled{opacity:.7}
+.derr{color:#C2316F;font-weight:800;font-size:15px}
+#dCal,#dDone{width:100%}
+.dcalw{width:100%;height:700px;margin-top:10px;border-radius:16px;overflow:hidden}
+#dafni .w{display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
+#dafni .dcard{max-width:480px}
+#dafni .dname b{color:var(--ink)}
+#dafni .dbtn{border:0;border-radius:18px;font-family:inherit;font-weight:900}
+#dafni .small{font-size:14px;color:#4A4468}
+#dafni .dform{--f:Heebo,"Segoe UI",Arial,sans-serif}
+.prep{margin-top:16px;text-align:right;display:flex;flex-direction:column;gap:14px;width:100%;box-sizing:border-box}
+.prep *{box-sizing:border-box}
+.prep .ph{background:#FFF0F6;border-radius:16px;padding:14px;font-size:16px;line-height:1.5;color:#17142E}
+.prep .ph b{display:block;font-size:18px;margin-bottom:2px}
+.prep label.q{display:block;font-weight:800;font-size:15.5px;color:#17142E;line-height:1.45}
+.prep textarea{display:block;width:100%;margin-top:6px;font-family:inherit;font-size:16px;padding:11px 13px;border:2px solid #F3C8DA;border-radius:14px;background:#fff;color:#17142E;resize:vertical;line-height:1.5;font-weight:400}
+.prep textarea:focus{outline:none;border-color:#FF5FA2}
+.prep .ch{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.prep .ch button{font-family:inherit;font-size:15px;font-weight:700;background:#FFF6EE;color:#17142E;border:2px solid #F3E3D6;border-radius:999px;padding:9px 14px;cursor:pointer}
+.prep .ch button.on{border-color:#FF5FA2;background:#FF5FA2;color:#fff}
+.prep .tip{font-size:14.5px;color:#4A4468;margin-top:6px}
+.prep .go{font-family:inherit;background:#FF4F8F;color:#fff;border:0;border-radius:18px;padding:15px 20px;font-size:18px;font-weight:900;cursor:pointer;width:100%}
+.prep .go:disabled{opacity:.7}
+.prep .thx{background:#E8FBF4;border-radius:16px;padding:14px;font-weight:800;color:#17142E;text-align:center}
 </style>
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
@@ -224,6 +336,7 @@ fbq('init','1820166155346211');fbq('track','PageView');
 <!-- 1. מה זה, למי, ותוך כמה זמן -->
 <section class="hero"><div class="w">
   <img class="logo" src="../assets/logo.png" width="474" height="155" alt="אמא משקיעה">
+  <div class="topq"><p>מה כותבות לי מי שכבר בפנים</p><img src="proof/top-life.webp?v=1" width="881" height="240" alt="הודעה: בדיוק סיימתי שיחה עם אחי, חפרתי לו על הקורס שלך וכמה שזה שינה לי את החיים"></div>
   <p class="stars"><i>★★★★★</i> מעל 400 אמהות בתוכניות של אמא משקיעה</p>
   <h1>איך לגרום לכסף שכבר יש לך <span class="u">להתחיל לעבוד בשבילך</span>, תוך חודשיים</h1>
   <p class="lead">ולהיות זו שאומרת לילדים ״כן״. ללימודים, לדירה הראשונה, ולטיול איתם בעולם.</p>
@@ -236,16 +349,16 @@ fbq('init','1820166155346211');fbq('track','PageView');
   </div>
   <a class="btn" data-cta="top" href="https://academy.mominvest.co.il/mukla/pay?cta=mabat-pashut-top">אני רוצה להצטרף לליווי</a>
   <span class="when" data-when>הקבוצה הבאה מתחילה ביום ראשון, 3.1</span>
+  <a class="btn2" href="#dafni">רוצה לדבר קודם? שיחת התאמה עם דפני</a>
   <div class="partners">
     <p>בשיתוף עם בתי ההשקעות והפלטפורמות שעובדות איתנו</p>
     <div class="plogos">
-      <img src="../call/assets/logos/ibi.svg" alt="IBI בית השקעות" loading="lazy">
-      <img src="../call/assets/logos/excellence.svg" alt="אקסלנס טרייד" loading="lazy">
-      <img src="../call/assets/logos/meitav.svg" alt="מיטב טרייד" loading="lazy">
-      <img src="../call/assets/logos/altshuler.png" alt="אלטשולר שחם" loading="lazy">
-      <img src="../call/assets/logos/psagot.svg" alt="פסגות טרייד" loading="lazy">
-      <img src="../call/assets/logos/fair.svg" alt="פייר" loading="lazy">
-      <span>ועוד</span>
+      <div><img src="../call/assets/logos/ibi.svg" alt="IBI בית השקעות" loading="lazy"></div>
+      <div><img src="../call/assets/logos/excellence.svg" alt="אקסלנס טרייד" loading="lazy"></div>
+      <div><img src="../call/assets/logos/meitav.svg" alt="מיטב טרייד" loading="lazy"></div>
+      <div><img src="../call/assets/logos/altshuler.png" alt="אלטשולר שחם" loading="lazy"></div>
+      <div><img src="../call/assets/logos/psagot.svg" alt="פסגות טרייד" loading="lazy"></div>
+      <div><img src="../call/assets/logos/fair.svg" alt="פייר" loading="lazy"></div>
     </div>
   </div>
 </div></section>
@@ -323,12 +436,34 @@ fbq('init','1820166155346211');fbq('track','PageView');
 
 <!-- 7. איך זה בנוי -->
 <section><div class="w">
-  <h2>איך זה בנוי: <span class="u">חודשיים</span></h2>
-  <div class="months">
-    <div class="mo"><h3>חודש 1: מבינות ומסדרות</h3><ol><li>ממפות את כל הכסף שלך, כולל כסף שמחכה לך</li><li>בונות כרית ביטחון במקום הנכון</li><li>לכל מטרה סכום ותאריך</li><li>מבינות איזו השקעה מתאימה לכל מטרה</li></ol></div>
-    <div class="mid">באמצע: פגישה אישית עם מתכננת פיננסית<span>ויוצאות עם תוכנית בדף אחד, על המספרים שלך</span></div>
-    <div class="mo"><h3>חודש 2: עושות בפועל</h3><ol start="5"><li>סדר בפנסיה, עם סוכן פנסיוני</li><li>פותחות תיק השקעות, מסך אחרי מסך</li><li>מתחילות להשקיע, בהוראת קבע שרצה לבד</li></ol></div>
+  <h2>איך זה בנוי: <span class="u">חודשיים, צעד אחרי צעד</span></h2>
+  <p class="p" style="margin:-8px 0 20px">קודם מסדרות את הכסף, ורק בחודש השני משקיעות. ככה לא חוזרות אחורה, ונשארות רגועות כשהשוק זז.</p>
+  <div class="road">
+    <span class="mpill">חודש 1 · מבינות ומסדרות</span>
+    <div class="stn"><span class="ic">🔎</span><div class="bd"><b>1. ממפות</b><span>כל הכסף שלך במקום אחד, כולל כסף שמחכה לך: החזרי מס, מענקים, קופות ישנות.</span><em>יש לך: התמונה המלאה</em></div></div>
+    <div class="stn"><span class="ic">🛡️</span><div class="bd"><b>2. מגינות</b><span>כמה נשאר בעו״ש וכמה בצד לבלת״מים, לפני שנוגעים בהשקעות.</span><em>יש לך: כרית ביטחון</em></div></div>
+    <div class="stn"><span class="ic">🎯</span><div class="bd"><b>3. מחלקות</b><span>לכל מטרה סכום ותאריך, ולכל שקל בית.</span><em>יש לך: טבלת המטרות שלך</em></div></div>
+    <div class="stn"><span class="ic">📚</span><div class="bd"><b>4. מבינות השקעות</b><span>איך הכסף עובד, בשפה פשוטה, ואיזו השקעה מתאימה לכל מטרה.</span><em>יש לך: טיוטת תוכנית</em></div></div>
+    <div class="stn star"><span class="ic">⭐</span><div class="bd"><b>5. פגישה אישית עם מתכננת פיננסית</b><span>אחת על אחת, על המספרים שלך.</span><em>יש לך: תוכנית בדף אחד</em></div></div>
+    <span class="mpill">חודש 2 · עושות בפועל</span>
+    <div class="stn m2"><span class="ic">🏦</span><div class="bd"><b>6. מסדרות פנסיה</b><span>פגישה עם סוכן פנסיוני: מסלול ודמי ניהול.</span><em>יש לך: מסלול ודמי ניהול שבדקת</em></div></div>
+    <div class="stn m2"><span class="ic">📱</span><div class="bd"><b>7. פותחות תיק</b><span>עם הדרכה, מסך אחרי מסך.</span><em>יש לך: תיק השקעות על שמך</em></div></div>
+    <div class="stn m2"><span class="ic">🌱</span><div class="bd"><b>8. מתחילות להשקיע</b><span>הרכב תיק אישי, והוראת קבע שיורדת לבד.</span><em>יש לך: כסף שעובד, כל חודש</em></div></div>
+    <div class="roadend"><b>והלאה: הכסף שלך עובד. לבד.</b>את בודקת אחת לכמה זמן, ומעדכנת רק כשהחיים משתנים.</div>
   </div>
+</div></section>
+
+<!-- הצצה למערכת -->
+<section><div class="w">
+  <h2>ככה זה נראה <span class="u">מבפנים</span></h2>
+  <p class="p" style="margin:-8px 0 20px">האזור האישי שלך באפליקציה: השיעורים, המספרים והצעד הבא, במקום אחד.</p>
+  <div class="phones">
+    <figure><div class="ph"><img src="sys/home.webp" width="600" height="1298" loading="lazy" alt="מסך הבית: הצעד הבא שלך"></div><figcaption>מה עושים היום<span>נכנסת ורואה את הצעד הבא. אחד.</span></figcaption></figure>
+    <figure><div class="ph"><img src="sys/lesson.webp" width="600" height="1298" loading="lazy" alt="מסך שיעור קצר"></div><figcaption>שיעור קצר<span>5 עד 10 דקות, ואחריו פעולה אחת.</span></figcaption></figure>
+    <figure><div class="ph"><img src="sys/networth.webp" width="600" height="1298" loading="lazy" alt="מסך ההון"></div><figcaption>ההון שלך, במקום אחד<span>ככה רואים אותו גדל.</span></figcaption></figure>
+    <figure><div class="ph"><img src="sys/cashflow.webp" width="600" height="1298" loading="lazy" alt="מסך התזרים"></div><figcaption>התזרים החודשי<span>כמה נכנס, כמה יצא, וכמה נשאר.</span></figcaption></figure>
+  </div>
+  <p class="small">המסכים הם הדמיה, עם משתתפת ונתונים לדוגמה.</p>
 </div></section>
 
 <!-- 8. עם מה יוצאים -->
@@ -345,15 +480,15 @@ fbq('init','1820166155346211');fbq('track','PageView');
 <!-- 9. מה בדיוק מקבלים, ולמה -->
 <section><div class="w">
   <h2>מה בדיוק את מקבלת, <span class="u">ולמה</span></h2>
-  <div class="get">
-    <div><b>שיעורים קצרים ואזור אישי באפליקציה</b><span>כל יום את רואה מה הצעד הבא. בלי לזכור ובלי לחפש.</span></div>
-    <div><b>פגישה אישית 1:1 עם מתכננת פיננסית</b><span>תוכנית על המספרים שלך, לא על ממוצעים.</span></div>
-    <div><b>פגישה עם סוכן פנסיוני</b><span>מסלולים ודמי ניהול. אצל אוריה: 0.7% ← 0.1%.</span></div>
-    <div><b>הרכב תיק אישי מהמערכת של יועץ השקעות מוסמך</b><span>יודעת בדיוק מה לקנות, ולמה.</span></div>
-    <div><b>קבוצת ליווי בווטסאפ, 3 חודשים</b><span>נתקעת מול טופס? שולחת צילום מסך ופותרות יחד.</span></div>
-    <div><b>לייב שאלות ותשובות איתי, פעם בחודש</b><span>כל השאלות שעלו לך בדרך.</span></div>
-    <div><b>שנה של גישה לכל השיעורים והכלים</b><span>חוזרת לכל שלב מתי שתצטרכי.</span></div>
-    <div><b>מסלולי המשך לבוגרות</b><span>פנסיה, החזרי מס, משכנתא ונדל״ן, לפי התאמה.</span></div>
+  <div class="tiles">
+    <div><i>📱</i><b>שיעורים קצרים ואזור אישי</b><span>כל יום רואה מה הצעד הבא.</span></div>
+    <div><i>👩‍💼</i><b>פגישה 1:1 עם מתכננת פיננסית</b><span>תוכנית על המספרים שלך.</span></div>
+    <div><i>🏦</i><b>פגישה עם סוכן פנסיוני</b><span>מסלולים ודמי ניהול. אצל אוריה: 0.7% ← 0.1%.</span></div>
+    <div><i>📊</i><b>הרכב תיק אישי</b><span>מהמערכת של יועץ השקעות מוסמך.</span></div>
+    <div><i>💬</i><b>קבוצת ווטסאפ, 3 חודשים</b><span>נתקעת מול טופס? שולחת צילום מסך.</span></div>
+    <div><i>🎥</i><b>לייב שאלות איתי, כל חודש</b><span>כל השאלות שעלו לך בדרך.</span></div>
+    <div><i>🗓️</i><b>שנה של גישה</b><span>לכל השיעורים והכלים.</span></div>
+    <div><i>🎓</i><b>מסלולי המשך לבוגרות</b><span>פנסיה, החזרי מס, משכנתא ונדל״ן.</span></div>
   </div>
   <p class="small">כדי שיהיה ברור: הפגישה האישית היא תכנון פיננסי על המספרים שלך, לא ייעוץ השקעות. ההחלטה תמיד שלך.</p>
 </div></section>
@@ -362,7 +497,6 @@ fbq('init','1820166155346211');fbq('track','PageView');
 <section><div class="w">
   <h2>מה כותבות לי <span class="u">מי שכבר בפנים</span></h2>
   <div class="shots">
-    <img src="proof/top-life.webp?v=1" loading="lazy" alt="הודעה של משתתפת על השינוי בחיים">
     <img src="proof/tax-47500.webp" loading="lazy" alt="הודעה: עשיתי החזרי מס ועכשיו קיבלתי הודעה שאני זכאית להחזר של 47,500 ש״ח">
     <img src="../call/assets/g07-apartment.webp" loading="lazy" alt="הודעה של שירה: קנינו דירה להשקעה">
     <img src="proof/top-system.webp?v=1" loading="lazy" alt="הודעה של משתתפת על המערכת">
@@ -427,7 +561,33 @@ fbq('init','1820166155346211');fbq('track','PageView');
     <p class="small" style="color:#fff;opacity:.75">מספר המקומות בכל קבוצה מוגבל · תשלום מאובטח בקארדקום</p>
   </div>
   <div class="guar"><b>14 יום להרגיש את זה בעצמך.</b> במשך 14 הימים הראשונים מהפתיחה הרגשת שזה לא בשבילך? כותבת לי ומקבלת את הכסף בחזרה, בניכוי 250 ₪ דמי ביטול. <a href="../terms.html" style="color:inherit">התנאים המלאים בתקנון</a></div>
-  <p class="talk">נשארה לך שאלה? <a data-cta-ask href="https://calendly.com/daphneweiss1997/30min" target="_blank" rel="noopener">אפשר לקבוע שיחה קצרה עם דפני מהצוות שלי</a></p>
+  <p class="talk">נשארה לך שאלה? <a data-cta-ask href="#dafni">שיחת התאמה קצרה עם דפני מהצוות שלי</a></p>
+</div></section>
+
+<!-- שיחת התאמה עם דפני -->
+<section id="dafni"><div class="w">
+  <h2>רוצה לדבר קודם? <span class="u">שיחת התאמה עם דפני</span></h2>
+  <p class="lead">שיחה קצרה, בלי עלות ובלי התחייבות. בודקות יחד איפה את היום, ואם הליווי מתאים לך עכשיו.</p>
+  <div class="dcard">
+    <div class="dpic"><img src="dafni.webp" alt="דפני מהצוות של אמא משקיעה" width="96" height="96" loading="lazy"><span class="cal" aria-hidden="true">📅</span></div>
+    <p class="dname"><b>שיחה קצרה עם דפני מהצוות שלי</b><span>דפני תעזור לך להבין אם הליווי מתאים לך עכשיו. בחינם ובלי התחייבות.</span></p>
+    <div class="dsteps"><div><i>✍️</i>ממלאת שם וטלפון</div><div><i>👆</i>בוחרת יום ושעה ביומן של דפני</div><div><i>📞</i>דפני מתקשרת אלייך בזמן שבחרת</div></div>
+    <form class="dform" id="dForm" novalidate>
+      <label><span>השם שלך</span><input type="text" id="d-name" autocomplete="name" maxlength="80" placeholder="שם מלא" required></label>
+      <label><span>הטלפון שלך</span><input type="tel" id="d-phone" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="050-0000000" required></label>
+      <label><span>המייל שלך</span><input type="email" id="d-email" autocomplete="email" inputmode="email" maxlength="120" placeholder="name@gmail.com" dir="ltr" required></label>
+      <label><span>כדי שהשיחה תהיה ממוקדת עבורך, ספרי לי:<br>מה המצב שלך היום עם הכסף, ומה היית רוצה שיהיה אחרת? <small class="opt">לא חובה</small></span><textarea id="d-q1" rows="3" maxlength="400" placeholder="למשל: יש לנו כסף בעו״ש ואני לא יודעת מה לעשות איתו, ורוצה שלילדים תהיה התחלה טובה"></textarea></label>
+      <input type="text" class="hp" id="d-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit" class="cta dbtn" id="dBtn">לבחירת מועד לשיחה עם דפני »</button>
+      <p class="derr" id="dErr" role="alert" hidden></p>
+      <p class="small">הפרטים נשמרים אצלנו בלבד, כדי שדפני תוכל לחזור אלייך.</p>
+    </form>
+    <div id="dCal" hidden>
+      <p class="dname"><b><span id="dCalName"></span>בחרי מועד לשיחה עם דפני 🌸</b><span>השם, הטלפון והמייל כבר ממולאים. נשאר רק לבחור שעה.</span></p>
+      <div id="dCalWidget" class="dcalw"></div>
+    </div>
+    <div id="dDone" hidden><p class="dname"><b><span id="dDoneName"></span>קבענו! 💛</b><span>דפני תתקשר אלייך בשעה שבחרת. אישור עם כל הפרטים מחכה לך במייל.</span></p></div>
+  </div>
 </div></section>
 
 <!-- 13. למי זה מתאים -->
@@ -481,6 +641,7 @@ fbq('init','1820166155346211');fbq('track','PageView');
   </div>
   <a class="btn" data-cta="end" href="https://academy.mominvest.co.il/mukla/pay?cta=mabat-pashut-end">שכנעת אותי עדי, אני בפנים</a>
   <span class="when" data-when>הקבוצה הבאה מתחילה ביום ראשון, 3.1</span>
+  <a class="btn2" href="#dafni">עוד מתלבטת? שיחת התאמה עם דפני</a>
 </div></section>
 
 </main>
@@ -542,6 +703,111 @@ fbq('init','1820166155346211');fbq('track','PageView');
   rA.addEventListener('input',touch);rM.addEventListener('input',touch);
   document.querySelectorAll('.yrs button').forEach(function(b){b.addEventListener('click',function(){Y=+b.dataset.y;document.querySelectorAll('.yrs button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});touch()})});
   run();
+})();
+</script>
+<script>
+window.miPrep=function(el,o){
+  if(!el||el.querySelector('.prep')) return;
+  var API='https://academy.mominvest.co.il/livui/api/fit-more';
+  var Q=[
+    ['q8','t','מה הכי מטריד אותך כשאת חושבת על הכסף של המשפחה?','למשל: שאנחנו חוסכים כל חודש, ובסוף זה לא מצטבר לשום דבר'],
+    ['q4','t','מה עצר אותך עד היום מלעשות עם זה משהו?','למשל: לא ידעתי מאיפה מתחילים, ופחדתי לטעות'],
+    ['q6','t','דמייני שבעוד כמה שנים הכסף כבר עובד בשבילכם. מה הדבר הראשון שהיית רואה שהשתנה בחיים שלכם?','למשל: טיול משפחתי בלי לחשב כל שקל, לדעת שלכל ילד יש התחלה טובה'],
+    ['q10','c','מה את רוצה שהכסף הזה יעשה בשבילכם?',['ביטחון לילדים','דירה או הון לדירה','פנסיה ושקט בעתיד','עוד לא יודעת']],
+    ['q9','c','ההחלטה להצטרף היא שלך, או גם של בן הזוג?',['שלי','ביחד עם בן הזוג']]
+  ];
+  var box=document.createElement('div'); box.className='prep';
+  var h='<div class="ph"><b>כדי להגיע הכי מוכנה לשיחה, הכנו שאלון קצרצר</b>אפשר לענות רק על חלק מהשאלות.</div>';
+  Q.forEach(function(q){
+    if(q[1]==='t') h+='<label class="q">'+q[2]+'<textarea data-k="'+q[0]+'" rows="2" maxlength="400" placeholder="'+q[3]+'"></textarea></label>';
+    else h+='<div><span class="q" style="font-weight:800;font-size:15.5px">'+q[2]+'</span><div class="ch" data-k="'+q[0]+'">'+q[3].map(function(v){return '<button type="button">'+v+'</button>';}).join('')+'</div>'+(q[0]==='q9'?'<p class="tip" hidden>מעולה. אם הוא יכול להצטרף לשיחה, זה הכי טוב, ככה שניכם שומעים הכל.</p>':'')+'</div>';
+  });
+  h+='<button type="button" class="go">שליחה לדפני 💌</button>';
+  box.innerHTML=h; el.appendChild(box);
+  box.querySelectorAll('.ch').forEach(function(g){ g.addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b) return;
+    var was=b.classList.contains('on'); g.querySelectorAll('button').forEach(function(x){x.classList.remove('on');}); if(!was) b.classList.add('on');
+    if(g.getAttribute('data-k')==='q9'){ var t=g.parentNode.querySelector('.tip'); if(t) t.hidden=!(b.classList.contains('on')&&b.textContent.indexOf('בן הזוג')>-1); }
+  });});
+  var go=box.querySelector('.go');
+  go.addEventListener('click',function(){
+    var p={fid:o.fid||'',phone:o.phone||''}, n=0;
+    box.querySelectorAll('textarea').forEach(function(t){ var v=(t.value||'').trim(); if(v){p[t.getAttribute('data-k')]=v.slice(0,400); n++;} });
+    box.querySelectorAll('.ch').forEach(function(g){ var b=g.querySelector('.on'); if(b){p[g.getAttribute('data-k')]=b.textContent; n++;} });
+    if(!n){ go.textContent='אפשר לענות לפחות על שאלה אחת 🙂'; setTimeout(function(){go.textContent='שליחה לדפני 💌';},2200); return; }
+    go.disabled=true; go.textContent='שולחת...';
+    function done(){ box.innerHTML='<div class="thx">תודה! דפני תקרא את זה לפני השיחה 🌸</div>'; }
+    fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(p),keepalive:true}).then(done).catch(done);
+  });
+};
+</script>
+<script>
+/* טופס דפני → /livui/api/fit (source מתחיל ב-premium = זרימת /call: נכנסת למסך של דפני,
+   ואם לא שריינה ביומן תוך 20 דק' מקבלת תזכורת) → היומן של דפני בתוך הדף */
+(function(){
+  var form=document.getElementById('dForm'),cal=document.getElementById('dCal'),done=document.getElementById('dDone');
+  var btn=document.getElementById('dBtn'),err=document.getElementById('dErr');
+  if(!form) return;
+  var API='https://academy.mominvest.co.il/livui/api/fit',BOOKED='https://academy.mominvest.co.il/livui/api/fit-booked';
+  var CAL='https://calendly.com/daphneweiss1997/30min';
+  var q=new URLSearchParams(location.search),utm={};
+  ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){var v=q.get(k);if(v)utm[k]=v.slice(0,100);});
+  var lec=false;
+  var SRC='premium-mabat-pashut';
+  var KEY='pashut_dafni_lead';
+  function store(o){try{sessionStorage.setItem(KEY,JSON.stringify(o));}catch(e){}}
+  function load(){try{return JSON.parse(sessionStorage.getItem(KEY)||'null');}catch(e){return null;}}
+  function only(el){[form,cal,done].forEach(function(x){x.hidden=(x!==el);});}
+  function showCal(o,quiet){
+    only(cal);document.getElementById('dCalName').textContent=o.first?o.first+', ':'';
+    var qp={name:o.name,email:o.email,a1:'+972'+(o.phone||'').replace(/^0/,''),hide_gdpr_banner:'1',hide_event_type_details:'1',
+      utm_source:utm.utm_source||'mabat-pashut',utm_medium:'mabat-pashut',utm_campaign:utm.utm_campaign||'mabat-pashut',utm_content:o.fid||''};
+    var url=CAL+'?'+Object.keys(qp).map(function(k){return k+'='+encodeURIComponent(qp[k]||'');}).join('&');
+    function mount(){var w=document.getElementById('dCalWidget');w.innerHTML='';
+      if(window.Calendly&&Calendly.initInlineWidget){Calendly.initInlineWidget({url:url,parentElement:w});}
+      else{var f=document.createElement('iframe');f.src=url+'&embed_type=Inline';f.title='היומן של דפני';f.style.cssText='width:100%;height:100%;border:0';w.appendChild(f);}}
+    if(window.Calendly)mount();else{var s=document.createElement('script');s.src='https://assets.calendly.com/assets/external/widget.js';s.async=true;s.onload=mount;s.onerror=mount;document.head.appendChild(s);}
+    if(!quiet)try{cal.scrollIntoView({behavior:'smooth',block:'start'});}catch(e){}
+  }
+  function showDone(o,quiet){only(done);document.getElementById('dDoneName').textContent=o.first?o.first+', ':'';if(window.miPrep)window.miPrep(done,o);if(!quiet)try{done.scrollIntoView({behavior:'smooth',block:'center'});}catch(e){}}
+  window.addEventListener('message',function(e){
+    if(!e.data||typeof e.data!=='object'||e.data.event!=='calendly.event_scheduled')return;
+    var o=load()||{};o.booked=1;store(o);
+    if(o.fid)fetch(BOOKED,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({fid:o.fid}),keepalive:true}).catch(function(){});
+    try{if(window.fbq)fbq('track','Schedule',{content_name:'mabat-pashut-dafni'});}catch(x){}
+    showDone(o);
+  });
+  if(location.hash==='#prep-preview'){showDone({first:'(תצוגה מקדימה)',phone:''},true);setTimeout(function(){try{document.getElementById('dafni').scrollIntoView();}catch(e){}},300);}
+  else (function(){var prev=load();if(prev&&prev.first){if(prev.booked)showDone(prev,true);else showCal(prev,true);}})();
+  try{var sv=JSON.parse(localStorage.getItem('mi_contact')||'{}')||{};[['name','d-name'],['phone','d-phone'],['email','d-email']].forEach(function(f){var el=document.getElementById(f[1]);if(el&&!el.value&&sv[f[0]])el.value=String(sv[f[0]]).slice(0,120);});}catch(e){}
+  function fail(m,el){err.textContent=m;err.hidden=false;if(el)try{el.focus();}catch(e){}}
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();err.hidden=true;
+    var name=(document.getElementById('d-name').value||'').trim();
+    var phone=(document.getElementById('d-phone').value||'').trim().replace(/[^\d+]/g,'').replace(/^\+/,'').replace(/^00/,'');
+    if(phone.indexOf('972')===0&&phone.length>=11)phone='0'+phone.slice(3);
+    var email=(document.getElementById('d-email').value||'').trim().toLowerCase();
+    if(name.length<2)return fail('איך קוראים לך? שם מלא בבקשה.',document.getElementById('d-name'));
+    if(!/^0\d{8,9}$/.test(phone))return fail('הטלפון לא נראה תקין. 10 ספרות, למשל 050-0000000.',document.getElementById('d-phone'));
+    if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/.test(email))return fail('המייל לא נראה תקין. למשל name@gmail.com',document.getElementById('d-email'));
+    var q1=(document.getElementById('d-q1').value||'').trim().slice(0,400);
+    var o={first:name.split(' ')[0],name:name,phone:phone,email:email};
+    try{localStorage.setItem('mi_contact',JSON.stringify({name:name,phone:phone,email:email}));}catch(x){}
+    if(document.getElementById('d-hp').value){showCal(o);return;}
+    btn.disabled=true;var old=btn.textContent;window.miHit&&miHit('mabat-pashut-dafni-lead');btn.textContent='רגע, שומרת לך מקום...';
+    var payload=Object.assign({name:name,phone:phone,email:email,q1:q1,source:SRC,page:'mabat-pashut'},utm);
+    var fin=false;
+    function finish(res){if(fin)return;fin=true;o.fid=(res&&res.fid)||'';store(o);btn.disabled=false;btn.textContent=old;
+      try{if(window.fbq)fbq('track','Lead',{content_name:'mabat-pashut-dafni'});}catch(e){}
+      showCal(o);}
+    var to=setTimeout(function(){finish({});},8000);
+    fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),keepalive:true})
+      .then(function(r){return r.json().catch(function(){return{ok:r.ok};});})
+      .then(function(res){clearTimeout(to);
+        if(res&&res.ok===false&&res.error==='invalid'){fin=true;btn.disabled=false;btn.textContent=old;return fail('משהו בפרטים לא תקין. בדקי את השם והטלפון.',document.getElementById('d-phone'));}
+        finish(res);})
+      .catch(function(){clearTimeout(to);finish({});});
+  });
 })();
 </script>
 </body>
