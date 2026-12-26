@@ -21,7 +21,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.6 Heebo,"Segoe UI",Arial,sans-serif;text-align:center;padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
-img,video{max-width:100%;display:block}
+img,video{max-width:100%;height:auto;display:block}
 h1,h2,h3,p{margin:0}
 h1,h2{font-weight:900;line-height:1.15;letter-spacing:-.01em;text-wrap:balance}
 h1{font-size:clamp(2.1rem,8.6vw,3.3rem)}
@@ -40,11 +40,12 @@ section+section{border-top:1px solid var(--line)}
 .when{display:block;font-weight:800;color:var(--deep);margin-top:12px;font-size:1.05rem}
 
 /* hero */
-.hero{padding-top:22px}
-.logo{width:150px;margin:0 auto 18px}
-.stars{font-weight:800;font-size:1rem}
+.hero{padding-top:30px}
+.logo{width:170px;margin:0 auto 14px}
+.stars{font-weight:800;font-size:.9rem}
 .stars i{font-style:normal;color:#f5b301;letter-spacing:2px}
 .hero h1{margin-top:14px}
+.hero .hv{margin-top:20px}
 .ifs{margin-top:14px;font-size:1.05rem;color:var(--soft)}
 .ifs u{text-decoration-color:var(--pink);text-underline-offset:4px}
 .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:24px}
@@ -80,7 +81,7 @@ section+section{border-top:1px solid var(--line)}
 .floor span{display:block;font-size:.95rem;color:var(--soft);line-height:1.35;margin-top:4px}
 .avg{background:var(--mint);border-radius:20px;padding:18px;margin-top:16px;font-weight:700;font-size:1.1rem;line-height:1.45}
 .avg b{font-weight:900;font-size:1.35rem}
-.shot{margin:18px auto 0;max-width:420px;border-radius:16px;overflow:hidden;box-shadow:0 10px 26px -14px rgba(28,24,56,.5)}
+.shot{margin:18px auto 0;max-width:270px;border-radius:16px;overflow:hidden;box-shadow:0 10px 26px -14px rgba(28,24,56,.5)}
 
 /* dark check cards */
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -129,8 +130,9 @@ section+section{border-top:1px solid var(--line)}
 .get span{display:block;color:var(--soft);font-size:1rem;line-height:1.4;margin-top:2px}
 
 /* proof shots */
-.shots{columns:2;column-gap:12px;text-align:right}
-.shots img{width:100%;border-radius:14px;margin-bottom:12px;break-inside:avoid;box-shadow:0 8px 22px -16px rgba(28,24,56,.6)}
+.shots{display:grid;gap:14px;max-width:420px;margin:0 auto}
+.shots img{width:100%;height:auto;background:#fff;padding:6px;border-radius:18px;box-shadow:0 10px 26px -16px rgba(28,24,56,.55)}
+@media(min-width:900px){.shots{max-width:860px;grid-template-columns:1fr 1fr;align-items:start}}
 
 /* calculator */
 .calc{background:var(--card);border-radius:28px;padding:24px 18px;box-shadow:0 14px 34px -18px rgba(40,20,80,.5)}
@@ -181,7 +183,7 @@ section+section{border-top:1px solid var(--line)}
 .story{text-align:center}
 .story p{margin-top:12px;font-size:1.1rem}
 .story .bigp{font-weight:900;font-size:1.35rem;color:var(--deep)}
-.story img{border-radius:22px;margin:22px auto 0;width:min(100%,420px)}
+.story img{border-radius:22px;margin:22px auto 0;width:min(100%,340px)}
 .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
 .nums div{background:var(--night);color:#fff;border-radius:18px;padding:14px 6px}
 .nums b{display:block;font-weight:900;font-size:1.4rem;color:var(--mint)}
@@ -226,12 +228,12 @@ fbq('init','1820166155346211');fbq('track','PageView');
   <h1>איך לגרום לכסף שכבר יש לך <span class="u">להתחיל לעבוד בשבילך</span>, תוך חודשיים</h1>
   <p class="lead">ולהיות זו שאומרת לילדים ״כן״. ללימודים, לדירה הראשונה, ולטיול איתם בעולם.</p>
   <p class="ifs">(<u>גם אם</u> את לא מבינה כלום בהשקעות, <u>וגם אם</u> את קוראת ולומדת כבר שנים ועוד לא התחלת)</p>
+  <div class="hv" id="heroVideo"><video controls playsinline preload="metadata" poster="../call/video/poster.jpg" controlslist="nodownload"><source src="../call/video/shita.mp4" type="video/mp4"></video><div class="vspeed" role="group" aria-label="מהירות הסרטון"><button type="button" data-r="1" aria-pressed="true" aria-label="מהירות רגילה">1×</button><button type="button" data-r="1.5" aria-pressed="false">1.5×</button><button type="button" data-r="2" aria-pressed="false">2×</button></div></div>
   <div class="facts">
     <div><b>חודשיים</b><span>עד שהכסף מושקע ועובד</span></div>
     <div><b>5–10 דק׳</b><span>לשיעור, מתי שנוח לך</span></div>
     <div><b>1:1</b><span>פגישה אישית עם מתכננת פיננסית</span></div>
   </div>
-  <div class="me"><img src="../assets/adi.webp" width="800" height="1200" alt="עדי סומך, אמא משקיעה"></div>
   <a class="btn" data-cta="top" href="https://academy.mominvest.co.il/mukla/pay?cta=mabat-pashut-top">אני רוצה להצטרף לליווי</a>
   <span class="when" data-when>הקבוצה הבאה מתחילה ביום ראשון, 3.1</span>
   <div class="partners">
@@ -286,8 +288,6 @@ fbq('init','1820166155346211');fbq('track','PageView');
     <div><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#3dd6ac" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>איך הכסף עובד, בשפה פשוטה<small>ואיזו השקעה מתאימה לכל מטרה</small></div>
     <div><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#3dd6ac" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>איך מתחילות בפועל<small>פותחות תיק ומשקיעות, מסך אחרי מסך</small></div>
   </div>
-  <p class="small" style="margin-top:26px">רוצה לשמוע את זה ממני? 6 דקות:</p>
-  <div class="hv" id="heroVideo" style="margin-top:12px"><video controls playsinline preload="none" poster="../call/video/poster.jpg" controlslist="nodownload"><source src="../call/video/shita.mp4" type="video/mp4"></video><div class="vspeed" role="group" aria-label="מהירות הסרטון"><button type="button" data-r="1" aria-pressed="true" aria-label="מהירות רגילה">1×</button><button type="button" data-r="1.5" aria-pressed="false">1.5×</button><button type="button" data-r="2" aria-pressed="false">2×</button></div></div>
 </div></section>
 
 <!-- 5. עדויות וידאו -->
@@ -450,6 +450,7 @@ fbq('init','1820166155346211');fbq('track','PageView');
 
 <!-- 14. נעים להכיר -->
 <section><div class="w story">
+  <div class="me" style="margin:0 auto 22px"><img src="../assets/adi.webp" width="800" height="1200" loading="lazy" alt="עדי סומך, אמא משקיעה"></div>
   <p class="small" style="margin:0">ואם עוד לא הכרנו</p>
   <h2 style="margin-top:4px">נעים מאוד, <span class="u">עדי סומך</span></h2>
   <p>לפני 2020 היה לי עסק לכלות. מלא ועמוס. חשבתי שזה הביטחון של המשפחה שלנו.</p>
