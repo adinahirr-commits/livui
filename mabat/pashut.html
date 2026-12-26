@@ -476,6 +476,35 @@ footer{color:var(--soft)}
 .story .me{background:#f1e7df}
 .story .me img{margin:0;width:100%;height:100%;border-radius:0;object-fit:cover;object-position:50% 18%}
 .roadend{font-weight:400;color:#e4e1f0}
+/* מחשבון v2: כרטיס כהה, מספר גדול, גרף צמיחה מול עלות */
+.calc2{background:linear-gradient(165deg,#2a2550,#17142d);color:#fff;border-radius:18px;padding:26px 20px 24px;text-align:right;box-shadow:0 24px 50px -28px rgba(20,16,40,.9)}
+.cr2{display:block;margin-bottom:22px}
+.cr2 span{display:block;font-weight:500;font-size:1rem;color:#d4d0e6;line-height:1.4}
+.cr2 output{display:block;font-weight:800;font-size:1.9rem;color:#fff;margin:2px 0 8px;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.cr2 input{-webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:6px;direction:rtl;cursor:pointer;margin:6px 0;background:linear-gradient(to left,#e84a87 var(--p,20%),rgba(255,255,255,.16) var(--p,20%))}
+.cr2 input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:#fff;border:6px solid #e84a87;box-shadow:0 4px 12px rgba(0,0,0,.35)}
+.cr2 input::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#fff;border:6px solid #e84a87}
+.yrs2{display:grid;grid-template-columns:repeat(3,1fr);gap:0;background:rgba(255,255,255,.08);border-radius:12px;padding:4px;margin:4px 0 26px}
+.yrs2 button{font:600 1rem Heebo,Arial,sans-serif;color:#d4d0e6;background:none;border:0;border-radius:9px;padding:10px 4px;cursor:pointer}
+.yrs2 button[aria-pressed=true]{background:#fff;color:var(--night)}
+.big{text-align:center;border-top:1px solid rgba(255,255,255,.12);padding-top:22px}
+.big p{color:#d4d0e6;font-weight:500;font-size:1.02rem}
+.big strong{display:block;font-weight:800;font-size:clamp(2.8rem,13vw,3.9rem);line-height:1.1;color:#fff;margin:6px 0 4px;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.big strong.mil{font-size:clamp(2rem,9vw,3rem);white-space:nowrap}
+.big .vsx b{color:#ff9cc3;font-weight:700}
+.chart{position:relative;margin:20px 0 6px;direction:ltr}
+.chart svg{display:block;width:100%;height:170px;overflow:visible}
+.chart .dot{position:absolute;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid #e84a87;transform:translate(-50%,-50%);box-shadow:0 0 0 6px rgba(232,74,135,.25)}
+.chart .ax{display:flex;justify-content:space-between;font-size:.82rem;color:#a9a4c4;margin-top:6px}
+.chart .lg{display:flex;gap:16px;justify-content:center;font-size:.85rem;color:#d4d0e6;margin-top:10px;direction:rtl}
+.chart .lg i{display:inline-block;width:18px;height:0;vertical-align:middle;margin-inline-end:6px}
+.chart .l1{border-top:3px solid #ff7fb0}.chart .l2{border-top:2px dashed #fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:20px 0 4px}
+.stats div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:12px 8px;text-align:center}
+.stats b{display:block;font-weight:800;font-size:1.12rem;white-space:nowrap;color:#ff9cc3;line-height:1.2;font-variant-numeric:tabular-nums}
+.stats span{display:block;font-size:.8rem;color:#d4d0e6;line-height:1.3;margin-top:4px}
+.calc2 .btn{display:block;text-align:center;margin-top:20px}
+
 .bar .btn{flex:1;max-width:420px;text-align:center;padding:13px 20px}
 .box p,.pr p{font-weight:400}
 </style>
@@ -668,24 +697,35 @@ footer{color:var(--soft)}
 <!-- 11. המחשבון: עלות מול פוטנציאל -->
 <section id="calc"><div class="w">
   <h2>בואי נעשה את החשבון: <span class="u">כמה הכסף שלך יכול להרוויח?</span></h2>
-  <p class="p" style="margin-bottom:22px">הליווי עולה <b data-price>3,400 ₪</b>, פעם אחת. הזיזי את הסרגלים לפי המספרים שלך.</p>
-  <div class="calc">
-    <label class="cr"><span class="cq">כמה כסף יושב לך היום בעו״ש, בפיקדון או בחיסכון שלא עובד?</span><output id="oA" for="rA">100,000 ₪</output><input type="range" id="rA" min="0" max="500000" step="10000" value="100000" aria-label="כמה כסף יושב לך היום ולא עובד"></label>
-    <label class="cr"><span class="cq">כמה תוכלי להשקיע כל חודש?</span><output id="oM" for="rM">1,000 ₪</output><input type="range" id="rM" min="0" max="5000" step="100" value="1000" aria-label="כמה תוכלי להשקיע כל חודש"></label>
-    <p class="cq" style="margin-bottom:8px">בעוד כמה שנים?</p>
-    <div class="yrs" role="group" aria-label="מספר שנים">
+  <p class="p" style="margin-bottom:24px">הליווי עולה <b data-price>3,400 ₪</b>, פעם אחת. הזיזי את הסרגלים לפי המספרים שלך, ותראי מה יוצא.</p>
+  <div class="calc2">
+    <label class="cr2"><span>כמה כסף יושב לך היום בעו״ש, בפיקדון או בחיסכון שלא עובד?</span><output id="oA" for="rA">100,000 ₪</output><input type="range" id="rA" min="0" max="500000" step="10000" value="100000" aria-label="כמה כסף יושב לך היום ולא עובד"></label>
+    <label class="cr2"><span>כמה תוכלי להשקיע כל חודש?</span><output id="oM" for="rM">1,000 ₪</output><input type="range" id="rM" min="0" max="5000" step="100" value="1000" aria-label="כמה תוכלי להשקיע כל חודש"></label>
+    <div class="yrs2" role="group" aria-label="מספר שנים">
       <button type="button" data-y="10" aria-pressed="true">10 שנים</button>
       <button type="button" data-y="20" aria-pressed="false">20 שנים</button>
       <button type="button" data-y="30" aria-pressed="false">30 שנים</button>
     </div>
-    <div class="vs" aria-hidden="true">
-      <div class="b1"><strong data-price>3,400 ₪</strong><i id="barP"></i></div>
-      <div class="b2"><strong id="cGain">0 ₪</strong><i id="barG"></i></div>
+    <div class="big" aria-live="polite">
+      <p id="cGainL">בעוד 10 שנים, הכסף שלך יכול להרוויח</p>
+      <strong id="cGain">256,000 ₪</strong>
+      <p class="vsx">על השקעה של <b data-price>3,400 ₪</b> בליווי, פעם אחת</p>
     </div>
-    <div class="vsl"><span>הליווי, פעם אחת</span><span id="cGainL">מה שהכסף שלך יכול להרוויח ב-10 שנים</span></div>
-    <div class="cres" aria-live="polite">
-      <p>הכסף שלך מחזיר את עלות הליווי תוך <b id="cBack">4 חודשים</b></p>
-      <p id="cX">ואחרי 10 שנים הרווח הוא פי 75 מעלות הליווי</p>
+    <div class="chart" aria-hidden="true">
+      <svg viewBox="0 0 340 170" preserveAspectRatio="none" id="cSvg">
+        <defs><linearGradient id="gA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e84a87" stop-opacity=".55"/><stop offset="1" stop-color="#e84a87" stop-opacity="0"/></linearGradient></defs>
+        <path id="cArea" fill="url(#gA)" d=""/>
+        <path id="cLine" fill="none" stroke="#ff7fb0" stroke-width="2.5" stroke-linejoin="round" d=""/>
+        <line id="cCost" x1="0" x2="340" y1="166" y2="166" stroke="#fff" stroke-opacity=".7" stroke-width="1.5" stroke-dasharray="5 5"/>
+      </svg>
+      <span class="dot" id="cDot"></span>
+      <div class="ax"><span>היום</span><span id="cAxEnd">בעוד 10 שנים</span></div>
+      <div class="lg"><span><i class="l1"></i>הרווח של הכסף שלך</span><span><i class="l2"></i>עלות הליווי</span></div>
+    </div>
+    <div class="stats">
+      <div><b id="cBack">4 חודשים</b><span>עד שהליווי מחזיר את עצמו</span></div>
+      <div><b id="cX">פי 75</b><span id="cXL">מעלות הליווי, בעוד 10 שנים</span></div>
+      <div><b id="cM1">11,000 ₪</b><span>הרווח בשנה הראשונה</span></div>
     </div>
     <a class="btn" data-cta="calc" href="https://academy.mominvest.co.il/mukla/pay?cta=mabat-pashut-calc">אני רוצה שהכסף שלי יעבוד</a>
   </div>
@@ -829,31 +869,51 @@ footer{color:var(--soft)}
   if(pr&&'IntersectionObserver' in window){new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){window.miHit&&miHit('mabat-pashut-price');o.disconnect()}})},{threshold:.3}).observe(pr)}
 })();
 (function(){
-  // המחשבון (על בסיס mabat/calc.html מ-24/12): 10% בשנה כמו טבלת "חסכון מול השקעה", ריבית חודשית 10%/12.
+  // המחשבון v2 (על בסיס calc.html מ-24/12): 10% בשנה, ריבית חודשית 10%/12.
   // הכסף שיושב מושקע בחודש 0, הסכום החודשי בסוף כל חודש. "רווח" = מעבר למה שהופקד.
-  var rA=document.getElementById('rA'),rM=document.getElementById('rM'),Y=10,P=3400,used=false;
+  var rA=document.getElementById('rA'),rM=document.getElementById('rM'),Y=10,P=3400,used=false,shown=0,raf;
   var r=0.10/12,fmt=function(n){return Math.round(n).toLocaleString('en-US')+' ₪'};
-  var short=function(n){return n>=1e6?(Math.round(n/1e5)/10).toLocaleString('en-US')+' מיליון ₪':fmt(Math.round(n/1000)*1000)};
+  var round=function(n){return n>=1e6?(Math.round(n/1e4)/100).toLocaleString('en-US')+' מיליון ₪':fmt(Math.round(n/1000)*1000)};
   var gain=function(a,m,n){var g=Math.pow(1+r,n);return a*(g-1)+m*((g-1)/r-n)};
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function fill(el){el.style.setProperty('--p',(100*(el.value-el.min)/(el.max-el.min))+'%')}
+  function count(to){
+    var el=document.getElementById('cGain'),from=shown,t0=null;cancelAnimationFrame(raf);
+    if(reduce){el.textContent=round(to);el.classList.toggle('mil',to>=1e6);shown=to;return}
+    function step(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/450),e=1-Math.pow(1-k,3),v=from+(to-from)*e;el.textContent=round(v);el.classList.toggle('mil',v>=1e6);shown=v;if(k<1)raf=requestAnimationFrame(step)}
+    raf=requestAnimationFrame(step);
+  }
+  function chart(a,m,N,back){
+    var W=340,H=170,G=gain(a,m,N),max=Math.max(G,P)*1.05,pts=[],k;
+    for(k=0;k<=60;k++){var n=N*k/60;pts.push([W*k/60,H-H*gain(a,m,n)/max])}
+    var d=pts.map(function(q,i){return(i?'L':'M')+q[0].toFixed(1)+' '+q[1].toFixed(1)}).join(' ');
+    document.getElementById('cLine').setAttribute('d',d);
+    document.getElementById('cArea').setAttribute('d',d+' L'+W+' '+H+' L0 '+H+' Z');
+    var yc=H-H*P/max;var c=document.getElementById('cCost');c.setAttribute('y1',yc);c.setAttribute('y2',yc);
+    var dot=document.getElementById('cDot');
+    if(back<=N){dot.style.display='block';dot.style.left=(100*back/N)+'%';dot.style.top=(H-H*gain(a,m,back)/max)+'px'}
+    else dot.style.display='none';
+  }
   function run(){
-    var a=+rA.value,m=+rM.value,n=0,back=document.getElementById('cBack'),x=document.getElementById('cX');
+    var a=+rA.value,m=+rM.value,n=0,N=Y*12;fill(rA);fill(rM);
     document.getElementById('oA').textContent=fmt(a);
     document.getElementById('oM').textContent=fmt(m);
-    document.getElementById('cGainL').textContent='מה שהכסף שלך יכול להרוויח ב-'+Y+' שנים';
-    var G=gain(a,m,Y*12);
-    document.getElementById('cGain').textContent=a+m===0?'0 ₪':short(G);
-    var max=Math.max(G,P),H=180;
-    document.getElementById('barP').style.height=Math.max(6,H*P/max)+'px';
-    document.getElementById('barG').style.height=Math.max(6,H*G/max)+'px';
-    if(a+m===0){back.textContent='—';x.textContent='הזיזי את הסרגלים וראי מה קורה';return}
+    document.getElementById('cGainL').textContent='בעוד '+Y+' שנים, הכסף שלך יכול להרוויח';
+    document.getElementById('cAxEnd').textContent='בעוד '+Y+' שנים';
+    document.getElementById('cXL').textContent='מעלות הליווי, בעוד '+Y+' שנים';
+    var G=gain(a,m,N);count(a+m?G:0);
+    var back=document.getElementById('cBack'),x=document.getElementById('cX'),m1=document.getElementById('cM1');
+    if(a+m===0){back.textContent='—';x.textContent='—';m1.textContent='—';chart(0,0,N,1e9);return}
     while(n<600&&gain(a,m,n)<P)n++;
-    back.textContent=n<=1?'חודש אחד':n<=36?n+' חודשים':n<600?'כ-'+(Math.round(n/6)/2).toString()+' שנים':'יותר מ-50 שנה';
-    var k=G/P;
-    x.textContent='ואחרי '+Y+' שנים הרווח הוא '+(k>=2?'פי '+Math.floor(k).toLocaleString('en-US')+' מעלות הליווי':'כ-'+fmt(G));
+    back.textContent=n<=1?'חודש אחד':n<=36?n+' חודשים':n<600?'כ-'+(Math.round(n/6)/2)+' שנים':'50+ שנה';
+    var k=G/P;x.textContent=k>=2?'פי '+Math.floor(k).toLocaleString('en-US'):'—';
+    m1.textContent=fmt(gain(a,m,12));
+    chart(a,m,N,n);
   }
   function touch(){run();if(!used){used=true;window.miHit&&miHit('mabat-pashut-calc')}}
   rA.addEventListener('input',touch);rM.addEventListener('input',touch);
-  document.querySelectorAll('.yrs button').forEach(function(b){b.addEventListener('click',function(){Y=+b.dataset.y;document.querySelectorAll('.yrs button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});touch()})});
+  document.querySelectorAll('.yrs2 button').forEach(function(b){b.addEventListener('click',function(){Y=+b.dataset.y;document.querySelectorAll('.yrs2 button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});touch()})});
+  window.addEventListener('resize',run);
   run();
 })();
 </script>
