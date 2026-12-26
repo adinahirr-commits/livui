@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>שלושה כיוונים עיצוביים לדף הליווי</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700&family=Heebo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+img{max-width:100%;height:auto;display:block}
+body{font-family:Heebo,Arial,sans-serif;background:#f6f3ef;color:#1d1a33;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+header.top{padding:64px 0 40px;border-bottom:1px solid #e4ddd4}
+header.top small{font-size:.82rem;letter-spacing:.14em;color:#8a8398;font-weight:600}
+header.top h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.15;font-weight:800;margin:10px 0 14px;letter-spacing:-.01em}
+header.top p{font-size:1.1rem;color:#4b4660;max-width:720px}
+.toc{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.toc a{display:inline-flex;gap:10px;align-items:center;text-decoration:none;color:#1d1a33;background:#fff;border:1px solid #e4ddd4;border-radius:999px;padding:9px 18px 9px 14px;font-weight:600;font-size:.95rem}
+.toc a b{width:24px;height:24px;border-radius:50%;background:#1d1a33;color:#fff;display:grid;place-items:center;font-size:.8rem}
+
+section.dir{padding:72px 0;border-bottom:1px solid #e4ddd4}
+.dhead{display:flex;gap:18px;align-items:flex-start;margin-bottom:30px}
+.dnum{font-family:'Frank Ruhl Libre',serif;font-size:4.2rem;line-height:.9;color:#c9bfb2;font-weight:500}
+.dhead h2{font-size:clamp(1.6rem,3.4vw,2.2rem);line-height:1.2;font-weight:800}
+.dhead p{color:#4b4660;font-size:1.08rem;max-width:640px;margin-top:6px}
+.grid{display:grid;grid-template-columns:380px 1fr;gap:48px;align-items:start}
+@media(max-width:900px){.grid{grid-template-columns:1fr;gap:34px}}
+
+/* מסגרת טלפון */
+.phone{width:360px;max-width:100%;margin:0 auto;background:#0f0d1c;border-radius:46px;padding:12px;box-shadow:0 30px 60px -20px rgba(20,15,40,.35),0 0 0 1px rgba(0,0,0,.06)}
+.screen{height:740px;border-radius:36px;overflow-y:auto;overflow-x:hidden;position:relative;scrollbar-width:none}
+.screen::-webkit-scrollbar{display:none}
+.hint{text-align:center;font-size:.82rem;color:#8a8398;margin-top:12px}
+
+.refs h3,.what h3{font-size:.8rem;letter-spacing:.14em;color:#8a8398;font-weight:700;margin-bottom:14px}
+.refrow{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:34px}
+@media(max-width:620px){.refrow{grid-template-columns:1fr 1fr}}
+.ref{display:block;text-decoration:none;color:inherit}
+.ref .shot{aspect-ratio:4/3.4;border-radius:10px;overflow:hidden;background:#fff;border:1px solid #e4ddd4}
+.ref .shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+.ref b{display:block;font-size:.95rem;margin-top:8px;font-weight:700}
+.ref span{display:block;font-size:.84rem;color:#6b6580;line-height:1.4}
+.what ul{list-style:none;display:grid;gap:12px;margin-bottom:26px}
+.what li{background:#fff;border:1px solid #e9e2d9;border-radius:12px;padding:14px 16px;font-size:.98rem;color:#2b2742}
+.what li b{color:#1d1a33}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:620px){.pc{grid-template-columns:1fr}}
+.pc div{border-radius:12px;padding:14px 16px;font-size:.93rem;line-height:1.5}
+.pc .plus{background:#eef4ef;color:#24462f}
+.pc .minus{background:#f7eeee;color:#6a2a2a}
+.pc b{display:block;font-size:.78rem;letter-spacing:.1em;margin-bottom:4px}
+
+.rec{padding:72px 0 90px}
+.rec .box{background:#1f1b3a;color:#fff;border-radius:18px;padding:40px clamp(22px,4vw,52px)}
+.rec small{font-size:.8rem;letter-spacing:.14em;color:#ff9cc3;font-weight:700}
+.rec h2{font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.25;margin:10px 0 14px;font-weight:800}
+.rec p{color:#d9d5ea;font-size:1.05rem;max-width:760px}
+.rec ol{margin:22px 0 0;padding-inline-start:20px;color:#d9d5ea;display:grid;gap:8px}
+.rec ol b{color:#fff}
+
+/* ============ כיוון 1: מגזין שקט ============ */
+.a{background:#f3eee7;color:#221e30;font-family:Heebo,sans-serif}
+.a .band{background:#221e30;color:#efe9e1;font-size:12.5px;text-align:center;padding:9px 18px;line-height:1.45}
+.a .band b{color:#fff;font-weight:600}
+.a .nav{display:flex;justify-content:center;padding:16px 0 14px;border-bottom:1px solid #ddd3c6}
+.a .nav img{height:30px;width:auto}
+.a .heroimg{height:380px;background:#e9e9e7;overflow:hidden}
+.a .heroimg img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.a .body{padding:26px 24px 30px}
+.a .kick{font-size:11.5px;letter-spacing:.16em;color:#8c7f70;font-weight:600}
+.a h1{font-family:'Frank Ruhl Libre',serif;font-weight:500;font-size:31px;line-height:1.18;margin:10px 0 14px;color:#1c1828}
+.a h1 em{font-style:normal;color:#a8456b}
+.a .lead{font-size:15px;color:#4d4658;line-height:1.6}
+.a .btns{margin-top:22px;display:grid;gap:10px}
+.a .b1{display:block;text-align:center;background:#1c1828;color:#fff;border-radius:999px;padding:15px;font-weight:600;font-size:15px;text-decoration:none}
+.a .b2{display:block;text-align:center;color:#1c1828;font-size:14px;font-weight:500;text-decoration:underline;text-underline-offset:4px}
+.a .facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #ddd3c6;border-bottom:1px solid #ddd3c6;margin:26px 0 0}
+.a .facts div{padding:14px 6px;text-align:center}
+.a .facts div+div{border-right:1px solid #ddd3c6}
+.a .facts b{display:block;font-family:'Frank Ruhl Libre',serif;font-size:22px;font-weight:500}
+.a .facts span{font-size:11.5px;color:#7a7183;line-height:1.35;display:block}
+.a .quote{padding:34px 24px;background:#fbf8f4}
+.a .quote p{font-family:'Frank Ruhl Libre',serif;font-size:22px;line-height:1.4;color:#1c1828}
+.a .quote cite{display:block;font-style:normal;font-size:12.5px;color:#8c7f70;margin-top:12px;letter-spacing:.06em}
+.a .logos{padding:22px 24px 34px;background:#fbf8f4;border-top:1px solid #e8e0d5}
+.a .logos small{display:block;text-align:center;font-size:11px;letter-spacing:.14em;color:#8c7f70;margin-bottom:14px}
+.a .logos div{display:grid;grid-template-columns:repeat(3,1fr);gap:16px 18px;align-items:center}
+.a .logos img{height:22px;width:auto;margin:auto;filter:grayscale(1);opacity:.7}
+.a .life{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:0 6px 6px;background:#fbf8f4}
+.a .life img{aspect-ratio:3/4;object-fit:cover;width:100%;border-radius:4px}
+
+/* ============ כיוון 2: מוצר פינטק כהה ============ */
+.b{background:#0c0a1a;color:#fff;position:relative}
+.b:before{content:"";position:absolute;inset:0 0 auto 0;height:520px;background:radial-gradient(120% 70% at 50% 0%,rgba(232,74,135,.28),rgba(108,76,220,.16) 45%,transparent 75%);pointer-events:none}
+.b>*{position:relative}
+.b .band{font-size:12px;text-align:center;padding:9px 16px;color:#cfc9e6;border-bottom:1px solid rgba(255,255,255,.08)}
+.b .band b{color:#fff;font-weight:600}
+.b .nav{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+.b .nav img{height:26px;width:auto}
+.b .nav span{font-size:12px;border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:5px 12px;color:#e9e5f7}
+.b .body{padding:22px 22px 8px;text-align:center}
+.b .pill{display:inline-flex;gap:8px;align-items:center;font-size:12px;color:#e9e5f7;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:6px 12px}
+.b .pill i{width:7px;height:7px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 3px rgba(74,222,128,.2)}
+.b h1{font-size:31px;line-height:1.15;font-weight:800;margin:16px 0 12px;letter-spacing:-.01em}
+.b h1 span{background:linear-gradient(90deg,#ff9cc3,#c9a7ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.b .lead{font-size:14.5px;color:#bdb6d6;line-height:1.6}
+.b .btns{display:grid;gap:10px;margin:22px 0 0}
+.b .b1{display:block;background:#e84a87;color:#fff;border-radius:12px;padding:15px;font-weight:700;font-size:15px;text-decoration:none;box-shadow:0 10px 30px -8px rgba(232,74,135,.7)}
+.b .b2{display:block;border:1px solid rgba(255,255,255,.2);color:#fff;border-radius:12px;padding:13px;font-weight:500;font-size:14px;text-decoration:none}
+.b .prod{margin:30px -30px 0;position:relative}
+.b .prod img{width:100%}
+.b .prod:after{content:"";position:absolute;inset:auto 0 0 0;height:70px;background:linear-gradient(transparent,#0c0a1a)}
+.b .stats{display:grid;grid-template-columns:repeat(3,1fr);margin:6px 18px 0;border-top:1px solid rgba(255,255,255,.1)}
+.b .stats div{padding:16px 4px;text-align:center}
+.b .stats div+div{border-right:1px solid rgba(255,255,255,.1)}
+.b .stats b{display:block;font-size:22px;font-weight:800}
+.b .stats span{font-size:11.5px;color:#a39cbf;line-height:1.3;display:block}
+.b .calc{margin:26px 18px 30px;background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:20px 18px;text-align:center}
+.b .calc small{font-size:12.5px;color:#bdb6d6}
+.b .calc strong{display:block;font-size:40px;font-weight:800;letter-spacing:-.02em;margin:4px 0}
+.b .calc svg{width:100%;height:70px;margin-top:8px}
+.b .calc p{font-size:12.5px;color:#a39cbf}
+.b .logos{padding:6px 18px 34px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:center}
+.b .logos img{height:20px;width:auto;margin:auto;filter:brightness(0) invert(1);opacity:.55}
+
+/* ============ כיוון 3: מותג אישי נועז ============ */
+.c{background:#fff6ee;color:#2a0f1f}
+.c .band{background:#2a0f1f;color:#ffd9e6;font-size:12.5px;text-align:center;padding:9px 16px;line-height:1.45}
+.c .band b{color:#fff}
+.c .hero{background:#9b1f55;color:#fff;padding:20px 22px 0;position:relative;overflow:hidden}
+.c .hero .nav{display:flex;justify-content:space-between;align-items:center}
+.c .hero .nav img{height:26px;width:auto}
+.c .hero .nav span{font-size:11px;letter-spacing:.14em;font-weight:700;color:#ffd0e1}
+.c .hero h1{font-size:40px;line-height:1.02;font-weight:900;margin:24px 0 14px;letter-spacing:-.02em}
+.c .hero h1 mark{background:#ffe7b8;color:#9b1f55;padding:0 6px;border-radius:4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.c .hero .lead{font-size:15px;color:#ffe3ee;line-height:1.55;max-width:300px}
+.c .hero .b1{display:inline-block;margin:20px 0 0;background:#ffe7b8;color:#2a0f1f;border-radius:10px;padding:14px 22px;font-weight:800;font-size:15px;text-decoration:none}
+.c .hero .ph{margin:22px -22px 0;height:300px;position:relative}
+.c .hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.c .hero .ph .tag{position:absolute;bottom:16px;right:16px;background:#fff;color:#2a0f1f;border-radius:10px;padding:8px 12px;font-size:12px;line-height:1.35;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.c .hero .ph .tag b{display:block;font-size:14px}
+.c .tick{background:#2a0f1f;color:#fff;overflow:hidden;white-space:nowrap;padding:12px 0;font-size:13px;font-weight:600}
+.c .tick div{display:inline-block;animation:tk 26s linear infinite;padding-inline-start:100%}
+.c .tick span{margin:0 18px;color:#ffd0e1}
+.c .tick span b{color:#ffe7b8}
+@keyframes tk{to{transform:translateX(100%)}}
+.c .sec{padding:30px 22px}
+.c .sec h2{font-size:26px;line-height:1.1;font-weight:900;letter-spacing:-.01em}
+.c .sec h2 span{color:#9b1f55}
+.c .strip{display:flex;gap:8px;overflow:hidden;margin:18px -22px 0;padding:0 22px}
+.c .strip img{width:120px;height:160px;object-fit:cover;border-radius:10px;flex:none}
+.c .me{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:center;margin-top:24px;background:#fff;border-radius:14px;padding:12px;box-shadow:0 6px 20px -10px rgba(42,15,31,.25)}
+.c .me img{width:96px;height:96px;object-fit:cover;border-radius:10px;object-position:50% 10%}
+.c .me p{font-size:13.5px;line-height:1.45}
+.c .me b{display:block;font-size:15px;font-weight:800}
+.c .logos{padding:6px 22px 34px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:center}
+.c .logos img{height:20px;width:auto;margin:auto}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <small>דף הליווי · שלב ההחלטה</small>
+  <h1>שלושה כיוונים עיצוביים לדף</h1>
+  <p>לכל כיוון יש שלושה חלקים: מאיפה ההשראה (אתרים אמיתיים, ברמה הכי גבוהה שמצאתי), מה הוא משנה בדף, ואיך ייראה הראש של הדף שלך בטלפון. הטקסטים והתמונות בהדמיות הם שלך. אפשר לגלול בתוך כל טלפון.</p>
+  <nav class="toc">
+    <a href="#d1"><b>1</b>מגזין שקט</a>
+    <a href="#d2"><b>2</b>מוצר פינטק כהה</a>
+    <a href="#d3"><b>3</b>מותג אישי נועז</a>
+  </nav>
+</div></header>
+
+<!-- ============ כיוון 1 ============ -->
+<section class="dir" id="d1"><div class="wrap">
+  <div class="dhead"><span class="dnum">1</span><div>
+    <h2>מגזין שקט: יוקרה רגועה שמשדרת ביטחון</h2>
+    <p>הרבה אוויר, כותרת בגופן עם סריפים, תמונת סטודיו גדולה שלך וקווים דקים במקום קופסאות. זה נראה כמו כתבת שער במגזין, לא כמו דף מכירה. ההרגשה: "פה מטפלים בכסף שלי ברצינות, ובעדינות".</p>
+  </div></div>
+  <div class="grid">
+    <div>
+      <div class="phone"><div class="screen a">
+        <div class="band">לאמהות שרוצות ביטחון כלכלי אמיתי, <b>אבל פוחדות לאבד את מה שחסכו</b></div>
+        <div class="nav"><img src="../assets/logo.png" alt="אמא משקיעה"></div>
+        <div class="heroimg"><img src="../assets/portrait.webp" alt="עדי סומך"></div>
+        <div class="body">
+          <div class="kick">ליווי בהשקעות לאמהות · חודשיים</div>
+          <h1>איך לגרום לכסף שכבר יש לך <em>להתחיל לעבוד בשבילך</em>, תוך חודשיים</h1>
+          <p class="lead">ולהיות זו שאומרת לילדים ״כן״. ללימודים, לדירה הראשונה, ולטיול איתם בעולם.</p>
+          <div class="btns">
+            <a class="b1">אני רוצה להצטרף לליווי</a>
+            <a class="b2">או שיחת התאמה עם דפני, בלי עלות</a>
+          </div>
+          <div class="facts">
+            <div><b>חודשיים</b><span>עד שהכסף מושקע ועובד</span></div>
+            <div><b>5–10 דק׳</b><span>לשיעור, מתי שנוח לך</span></div>
+            <div><b>1:1</b><span>פגישה עם מתכננת פיננסית</span></div>
+          </div>
+        </div>
+        <div class="quote">
+          <p>״עשיתי החזרי מס, ועכשיו קיבלתי הודעה שאני זכאית להחזר של 47,500 ש״ח״</p>
+          <cite>משתתפת בליווי</cite>
+        </div>
+        <div class="life"><img src="../assets/ph-sunset.webp" alt=""><img src="../assets/ph-beach.webp" alt=""></div>
+        <div class="logos"><small>בשיתוף עם בתי ההשקעות שעובדים איתנו</small><div>
+          <img src="../call/assets/logos/ibi.svg" alt="IBI"><img src="../call/assets/logos/excellence.svg" alt="אקסלנס"><img src="../call/assets/logos/meitav.svg" alt="מיטב">
+          <img src="../call/assets/logos/altshuler.png" alt="אלטשולר שחם"><img src="../call/assets/logos/psagot.svg" alt="פסגות"><img src="../call/assets/logos/fair.svg" alt="פייר">
+        </div></div>
+      </div></div>
+      <p class="hint">גללי בתוך הטלפון</p>
+    </div>
+    <div>
+      <div class="refs"><h3>ההשראה</h3>
+        <div class="refrow">
+          <a class="ref" href="https://www.marieforleo.com/bschool" target="_blank" rel="noopener"><div class="shot"><img src="kivunim/ref-bschool.webp" alt=""></div><b>Marie Forleo · B-School</b><span>תוכנית ליווי. צילום סטודיו אחד גדול, כותרת סריף, כפתור אחד</span></a>
+          <a class="ref" href="https://www.ellevest.com" target="_blank" rel="noopener"><div class="shot"><img src="kivunim/ref-ellevest.webp" alt=""></div><b>Ellevest</b><span>השקעות לנשים. כותרת סריף שקטה, צבעים עמומים, אמון</span></a>
+          <a class="ref" href="https://www.wealthsimple.com/en-ca" target="_blank" rel="noopener"><div class="shot"><img src="kivunim/ref-wealthsimple.webp" alt=""></div><b>Wealthsimple</b><span>השקעות. רקע רך, מעט מילים, הרבה מקום</span></a>
+        </div>
+      </div>
+      <div class="what"><h3>מה זה משנה בדף שלך</h3>
+        <ul>
+          <li><b>הכותרת בגופן עם סריפים</b> (פרנק רוהל), והטקסט הרץ נשאר נקי. זה ההבדל הכי גדול בין "דף נחיתה" ל"מותג".</li>
+          <li><b>תמונת הסטודיו שלך בכל רוחב המסך</b> בפתיחה. הסרטון עובר לחלק השני, צמוד לכפתור.</li>
+          <li><b>קווים דקים במקום כרטיסים וצללים.</b> העדויות מוצגות כציטוט אחד גדול בכל פעם, לא כקיר צילומי מסך.</li>
+          <li><b>פלטה של שלושה צבעים:</b> שמנת, דיו כהה, ונגיעה של ורוד עמוק רק בהדגשות.</li>
+        </ul>
+        <div class="pc"><div class="plus"><b>החוזקה</b>הכי מתאים לקהל שפוחד לאבד כסף: רגוע, בוגר, אמין. נראה כמו מותג של 10 מיליון.</div><div class="minus"><b>מה לבדוק</b>פחות "צועק". צריך כותרות חדות כדי שלא ירגיש רדום בגלילה מהירה מהמודעה.</div></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ כיוון 2 ============ -->
+<section class="dir" id="d2"><div class="wrap">
+  <div class="dhead"><span class="dnum">2</span><div>
+    <h2>מוצר פינטק כהה: המערכת שלך היא הכוכבת</h2>
+    <p>רקע לילה עמוק עם זוהר רך, כותרת לבנה וחדה, והמסכים של המערכת שלך גדולים כבר בפתיחה. המספרים מקבלים במה (400+, חודשיים, המחשבון). ההרגשה: "זה לא עוד קורס, זו מערכת מקצועית שעושה את העבודה איתי".</p>
+  </div></div>
+  <div class="grid">
+    <div>
+      <div class="phone"><div class="screen b">
+        <div class="band">לאמהות שרוצות ביטחון כלכלי אמיתי, <b>אבל פוחדות לאבד את מה שחסכו</b></div>
+        <div class="nav"><img src="../assets/logo-white.png" alt="אמא משקיעה"><span>שיחה עם דפני</span></div>
+        <div class="body">
+          <span class="pill"><i></i>הקבוצה הבאה מתחילה ביום ראשון, 3.1</span>
+          <h1>איך לגרום לכסף שכבר יש לך <span>להתחיל לעבוד בשבילך</span>, תוך חודשיים</h1>
+          <p class="lead">ליווי בהשקעות לאמהות: שיעורים של 5–10 דקות, מערכת שמראה לך בדיוק מה הצעד הבא, ופגישה אישית עם מתכננת פיננסית.</p>
+          <div class="btns"><a class="b1">אני רוצה להצטרף לליווי</a><a class="b2">שיחת התאמה עם דפני</a></div>
+        </div>
+        <div class="prod"><img src="../assets/mockup-all.webp" alt="המערכת של הליווי"></div>
+        <div class="stats">
+          <div><b>400+</b><span>אמהות בתוכניות</span></div>
+          <div><b>חודשיים</b><span>עד שהכסף עובד</span></div>
+          <div><b>1:1</b><span>עם מתכננת פיננסית</span></div>
+        </div>
+        <div class="calc">
+          <small>בעוד 10 שנים, הכסף שלך יכול להרוויח</small>
+          <strong>255,000 ₪</strong>
+          <p>על השקעה של 3,400 ₪ בליווי, פעם אחת</p>
+          <svg viewBox="0 0 300 70" preserveAspectRatio="none"><defs><linearGradient id="g2" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e84a87" stop-opacity=".5"/><stop offset="1" stop-color="#e84a87" stop-opacity="0"/></linearGradient></defs><path d="M0 68 C90 66 170 55 300 4 L300 70 L0 70Z" fill="url(#g2)"/><path d="M0 68 C90 66 170 55 300 4" fill="none" stroke="#ff9cc3" stroke-width="2.5"/><line x1="0" y1="66" x2="300" y2="66" stroke="#fff" stroke-opacity=".35" stroke-dasharray="4 4"/></svg>
+        </div>
+        <div class="logos">
+          <img src="../call/assets/logos/ibi.svg" alt="IBI"><img src="../call/assets/logos/excellence.svg" alt="אקסלנס"><img src="../call/assets/logos/meitav.svg" alt="מיטב">
+          <img src="../call/assets/logos/altshuler.png" alt="אלטשולר שחם"><img src="../call/assets/logos/psagot.svg" alt="פסגות"><img src="../call/assets/logos/fair.svg" alt="פייר">
+        </div>
+      </div></div>
+      <p class="hint">גללי בתוך הטלפון</p>
+    </div>
+    <div>
+      <div class="refs"><h3>ההשראה</h3>
+        <div class="refrow">
+          <a class="ref" href="https://mercury.com" target="_blank" rel="noopener"><div class="shot"><img src="kivunim/ref-mercury.webp" alt=""></div><b>Mercury</b><span>בנק דיגיטלי. לילה, זוהר עדין, כותרת אחת חזקה</span></a>
+          <a class="ref" href="https://robinhood.com/us/en/gold/" target="_blank" rel="noopener"><div class="shot"><img src="kivunim/ref-robinhood.webp" alt=""></div><b>Robinhood Gold</b><span>מסלול פרימיום. כהה, זהב, מספרים כגיבורים</span></a>
+          <a class="ref" href="https://public.com" target="_blank" rel="noopener"><div class="shot"><img src="kivunim/ref-public.webp" alt=""></div><b>Public</b><span>השקעות. המסך של המוצר גדול בראש הדף</span></a>
+        </div>
+      </div>
+      <div class="what"><h3>מה זה משנה בדף שלך</h3>
+        <ul>
+          <li><b>המסכים של המערכת עולים לפתיחה</b>, מתחת לכותרת. מי שנכנסת רואה מוצר אמיתי לפני שהיא קוראת מילה.</li>
+          <li><b>המחשבון הופך לחלק המרכזי של הדף</b>, באותה שפה כהה של הכרטיס שכבר בנינו.</li>
+          <li><b>פס מספרים דק</b> במקום שלושה כרטיסים, ולוגואים של בתי ההשקעות בלבן שקוף.</li>
+          <li><b>כפתורים עם זוהר ורוד</b>, ושיחה עם דפני כפתור משני בכל מקום.</li>
+        </ul>
+        <div class="pc"><div class="plus"><b>החוזקה</b>הכי חזק בהוכחה שזה מקצועי. המערכת שבנית היא יתרון שאין לאף אחד, וכאן רואים אותה.</div><div class="minus"><b>מה לבדוק</b>כהה מדי עלול להרגיש "אפליקציית מסחר" ולהפחיד דווקא את מי שחוששת. פחות חום ופחות את.</div></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ כיוון 3 ============ -->
+<section class="dir" id="d3"><div class="wrap">
+  <div class="dhead"><span class="dnum">3</span><div>
+    <h2>מותג אישי נועז: את במרכז, בצבע מלא</h2>
+    <p>גוש צבע עמוק בפתיחה, כותרת ענקית ועבה, את בגדול, ופס רץ של תוצאות אמיתיות של משתתפות. ההרגשה: "יש פה אישה שעשתה את זה, והיא באה למשוך אותי איתה".</p>
+  </div></div>
+  <div class="grid">
+    <div>
+      <div class="phone"><div class="screen c">
+        <div class="band">לאמהות שרוצות ביטחון כלכלי אמיתי, <b>אבל פוחדות לאבד את מה שחסכו</b></div>
+        <div class="hero">
+          <div class="nav"><img src="../assets/logo-white.png" alt="אמא משקיעה"><span>ליווי · חודשיים</span></div>
+          <h1>הכסף שכבר יש לך <mark>יכול להתחיל לעבוד</mark> בשבילך</h1>
+          <p class="lead">תוך חודשיים. גם אם את לא מבינה כלום בהשקעות, וגם אם את לומדת כבר שנים ועוד לא התחלת.</p>
+          <a class="b1">אני רוצה להצטרף</a>
+          <div class="ph"><img src="../assets/adi.webp" alt="עדי סומך"><div class="tag"><b>עדי סומך</b>אמא של אלה ואביב</div></div>
+        </div>
+        <div class="tick"><div>
+          <span><b>78,000 ₪</b> שנמצאו בהר הכסף</span><span><b>47,500 ₪</b> החזר מס</span><span><b>17,205 ₪</b> החזר מס לזוג</span><span>חתמנו על <b>דירה להשקעה</b></span><span>קיבלתי אומץ ו<b>פתחנו תיק</b></span>
+        </div></div>
+        <div class="sec">
+          <h2>מעל 400 אמהות כבר <span>בתוך התוכניות</span></h2>
+          <div class="strip"><img src="../assets/ph-beach.webp" alt=""><img src="../assets/ph-paris.webp" alt=""><img src="../assets/ph-sunset.webp" alt=""><img src="../call/assets/family.webp" alt=""></div>
+          <div class="me"><img src="../assets/portrait.webp" alt=""><p><b>נעים מאוד, עדי סומך</b>במרץ 2020 העסק שלי נעצר ביום אחד. היום ההון של המשפחה שלנו צמח פי 8, מאותה הכנסה ובאותה רמת חיים.</p></div>
+        </div>
+        <div class="logos">
+          <img src="../call/assets/logos/ibi.svg" alt="IBI"><img src="../call/assets/logos/excellence.svg" alt="אקסלנס"><img src="../call/assets/logos/meitav.svg" alt="מיטב">
+          <img src="../call/assets/logos/altshuler.png" alt="אלטשולר שחם"><img src="../call/assets/logos/psagot.svg" alt="פסגות"><img src="../call/assets/logos/fair.svg" alt="פייר">
+        </div>
+      </div></div>
+      <p class="hint">גללי בתוך הטלפון</p>
+    </div>
+    <div>
+      <div class="refs"><h3>ההשראה</h3>
+        <div class="refrow">
+          <a class="ref" href="https://herfirst100k.com" target="_blank" rel="noopener"><div class="shot"><img src="kivunim/ref-tori.webp" alt=""></div><b>Her First $100K</b><span>כסף לנשים. צבע מלא, היוצרת בגדול, פס תוצאות רץ</span></a>
+          <a class="ref" href="https://www.iwillteachyoutoberich.com" target="_blank" rel="noopener"><div class="shot"><img src="kivunim/ref-ramit.webp" alt=""></div><b>Ramit Sethi</b><span>כסף וליווי. צילום גדול, כותרת לבנה עבה, כפתור אחד</span></a>
+          <a class="ref" href="https://copilot.money" target="_blank" rel="noopener"><div class="shot"><img src="kivunim/ref-copilot.webp" alt=""></div><b>Copilot Money</b><span>להשוואה: מוצר נקי, שמראה כמה זה שונה מכיוון 2</span></a>
+        </div>
+      </div>
+      <div class="what"><h3>מה זה משנה בדף שלך</h3>
+        <ul>
+          <li><b>גוש צבע פטל עמוק בפתיחה</b> עם כותרת ענקית ועבה, והמשפט המרכזי מודגש בסימון שמנת.</li>
+          <li><b>את בגדול כבר במסך הראשון</b>, עם תווית שם, ותמונות חיים (חוף, פריז, שקיעה) בפס תמונות.</li>
+          <li><b>פס רץ של תוצאות אמיתיות</b> מההודעות של המשתתפות, במקום קיר צילומי מסך.</li>
+          <li><b>"נעים להכיר" עולה גבוה</b>, כי הסיפור שלך הוא הסמכות.</li>
+        </ul>
+        <div class="pc"><div class="plus"><b>החוזקה</b>הכי אישי והכי מושך בגלילה מהמודעה. מתאים לרשתות ולקהל שמכיר אותך מהאינסטגרם.</div><div class="minus"><b>מה לבדוק</b>הכי רועש מהשלושה. צריך משמעת כדי שלא ייראה "שיווקי" מדי, וזה הכי רחוק מהסגנון של אביעד.</div></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="rec"><div class="wrap"><div class="box">
+  <small>ההמלצה שלי</small>
+  <h2>כיוון 1 כבסיס, עם החלק של המערכת מכיוון 2</h2>
+  <p>הקהל שלך הוא אמא שמפחדת לאבד את מה שחסכה. מה שהיא צריכה להרגיש בשנייה הראשונה זה רוגע ואמון, וזה בדיוק מה שהמגזין השקט נותן, וגם הכי קרוב לאביעד. אבל היתרון הכי גדול שלך על כל השאר הוא המערכת. לכן הייתי לוקח מכיוון 2 פס כהה אחד באמצע הדף: המסכים של המערכת והמחשבון, באותה שפה כהה שכבר בנינו.</p>
+  <ol>
+    <li><b>מה שמשתנה בכל כיוון:</b> גופן כותרות אחד מובחן, פחות כרטיסים, תמונה אמיתית אחת גדולה בכל חלק, ועדות אחת חזקה בכל פעם.</li>
+    <li><b>מה לא משתנה:</b> הטקסטים, הסדר, המחיר, הטופס של דפני, המחשבון, השורה בפס הכהה למעלה והגילוי הנאות.</li>
+    <li><b>אחרי שתבחרי:</b> אבנה את כל הדף מחדש בכיוון שבחרת, ותקבלי שוב תצוגת טלפון לפני שמשהו עולה.</li>
+  </ol>
+</div></div></section>
+
+</body>
+</html>
