@@ -2,6 +2,20 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
+<script>/* ניסוי A/B (עדי 27/12, "תמדוד אם זה ממיר יותר"): חצי מהמבקרות כאן עוברות לדף החדש /mabat/.
+   הבחירה נשמרת בדפדפן (mabat_ab) ונרשמת כ-mabat-ab-old / mabat-ab-new לפי מזהה המבקרת. ?ab=old או ?ab=new כופים. */
+(function(){try{
+var q=new URLSearchParams(location.search),f=q.get('ab'),g=localStorage.getItem('mabat_ab');
+if(f==='old'||f==='new')g=f;else if(g!=='old'&&g!=='new')g=Math.random()<.5?'new':'old';
+localStorage.setItem('mabat_ab',g);
+var vid=localStorage.getItem('mi_vid');if(!vid){vid=Date.now().toString(36)+Math.random().toString(36).slice(2,10);localStorage.setItem('mi_vid',vid)}
+var k='mi_hit_mabat-ab-'+g;
+if(!sessionStorage.getItem(k)&&navigator.sendBeacon){sessionStorage.setItem(k,'1');var p=new URLSearchParams();p.set('vid',vid);p.set('page','mabat-ab-'+g);
+['ref','utm_source','utm_medium','utm_campaign','utm_content'].forEach(function(x){if(q.get(x))p.set(x,q.get(x))});
+if(!q.get('ref')&&document.referrer)p.set('ref',document.referrer.slice(0,120));
+navigator.sendBeacon('https://academy.mominvest.co.il/guide-hit',new Blob([p.toString()],{type:'application/x-www-form-urlencoded'}))}
+if(g==='new'){document.documentElement.style.visibility='hidden';sessionStorage.setItem('mi_hit_mabat','1');q.delete('g');q.set('ab','new');location.replace('/mabat/?'+q.toString()+location.hash)}
+}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>הליווי של אמא משקיעה</title>
@@ -640,7 +654,7 @@ window.miPrep=function(el,o){
     var o={first:name.split(' ')[0],name:name,phone:phone,email:email};
     try{localStorage.setItem('mi_contact',JSON.stringify({name:name,phone:phone,email:email}));}catch(x){}
     if(document.getElementById('d-hp').value){showCal(o);return;}
-    btn.disabled=true;var old=btn.textContent;btn.textContent='רגע, שומרת לך מקום...';
+    btn.disabled=true;window.miHit&&miHit('mabat-dafni-lead');var old=btn.textContent;btn.textContent='רגע, שומרת לך מקום...';
     var payload=Object.assign({name:name,phone:phone,email:email,q1:q1,source:SRC,page:'mabat'},utm);
     var fin=false;
     function finish(res){if(fin)return;fin=true;o.fid=(res&&res.fid)||'';store(o);btn.disabled=false;btn.textContent=old;
