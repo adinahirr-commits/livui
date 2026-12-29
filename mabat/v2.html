@@ -293,7 +293,7 @@ fbq('init','1820166155346211');fbq('track','PageView');
 (function(){
   var j=document.getElementById('join');
   if(j&&'IntersectionObserver' in window){new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){window.miHit&&miHit('mabat-price');o.disconnect()}})},{threshold:.3}).observe(j)}
-  document.querySelectorAll('[data-cta]').forEach(function(a){a.addEventListener('click',function(){window.miHit&&miHit('mabat-pay');try{fbq('track','InitiateCheckout',{content_name:'livui-mabat'})}catch(e){}})});
+  document.querySelectorAll('[data-cta]').forEach(function(a){a.addEventListener('click',function(){window.miHit&&miHit('mabat-pay');try{fbq('trackCustom','PayClick',{content_name:'livui-mabat'})}catch(e){}})});
   var d=document.querySelector('[data-cta-ask]');if(d)d.addEventListener('click',function(){window.miHit&&miHit('mabat-dafni')});
 })();
 </script>

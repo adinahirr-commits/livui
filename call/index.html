@@ -1234,7 +1234,7 @@ html.next .hide-next{display:none!important}
   document.querySelectorAll('a[data-pay]').forEach(function(a){
     try{ var u=new URL(a.href); Object.keys(utm).forEach(function(k){ u.searchParams.set(k,utm[k]); }); a.href=u.toString(); }catch(e){}
     a.addEventListener('click',function(){
-      try{ if(window.fbq) fbq('track','InitiateCheckout',{value:2997,currency:'ILS',content_name:'livui-mama-mashkia',content_category:'premium-direct'}); }catch(e){}
+      try{ if(window.fbq) fbq('trackCustom','PayClick',{value:2997,currency:'ILS',content_name:'livui-mama-mashkia',content_category:'premium-direct'}); }catch(e){}
       if(local) return;
       try{ var p=new URLSearchParams(attrib()); p.set('page','livui-premium-pay'); var b=p.toString();
         if(!navigator.sendBeacon||!navigator.sendBeacon(TRACK,new Blob([b],{type:'application/x-www-form-urlencoded'}))) fetch(TRACK,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:b,keepalive:true}).catch(function(){}); }catch(e){}

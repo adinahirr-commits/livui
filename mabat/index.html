@@ -1037,7 +1037,7 @@ footer a{color:#c9c4de}
   document.querySelectorAll('[data-when]').forEach(function(e){e.textContent=Date.now()<=Date.parse('2027-01-03T23:59:00+02:00')?'הקבוצה הבאה מתחילה ביום ראשון, 3.1':'מצטרפת עכשיו? ההקדמה נפתחת לך מיד אחרי התשלום'});
   document.querySelectorAll('[data-cta]').forEach(function(a){
     a.href='https://academy.mominvest.co.il/mukla/pay?cta=mabat-'+a.dataset.cta+(q.get('e')?'&e='+encodeURIComponent(q.get('e')):'');
-    a.addEventListener('click',function(){window.miHit&&miHit('mabat-main-pay');try{fbq('track','InitiateCheckout',{content_name:'livui-mabat'})}catch(e){}});
+    a.addEventListener('click',function(){window.miHit&&miHit('mabat-main-pay');try{fbq('trackCustom','PayClick',{content_name:'livui-mabat'})}catch(e){}});
   });
   var d=document.querySelector('[data-cta-ask]');if(d)d.addEventListener('click',function(){window.miHit&&miHit('mabat-main-dafni')});
   var pr=document.getElementById('price');
