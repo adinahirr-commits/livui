@@ -1263,6 +1263,11 @@ html.next .hide-next{display:none!important}
     if(window.Calendly) mount(); else { var s=document.createElement('script'); s.src='https://assets.calendly.com/assets/external/widget.js'; s.async=true; s.onload=mount; s.onerror=mount; document.head.appendChild(s); }
     if(!quiet) try{ cal.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){}
   }
+  // עדי 29/12: "בחרה שעה" מול "שריינה" = כמה נושרות בטופס של קלנדלי
+  window.addEventListener('message',function(e){
+    if(local||!e.data||typeof e.data!=='object'||e.data.event!=='calendly.date_and_time_selected') return;
+    try{ var p=new URLSearchParams(attrib()); p.set('page','livui-premium-time'); navigator.sendBeacon&&navigator.sendBeacon(TRACK,new Blob([p.toString()],{type:'application/x-www-form-urlencoded'})); }catch(x){}
+  });
   window.addEventListener('message',function(e){
     if(!e.data||typeof e.data!=='object'||e.data.event!=='calendly.event_scheduled') return;
     var o={}; try{ o=JSON.parse(sessionStorage.getItem('livui_premium_done')||'{}'); }catch(x){}
@@ -1517,7 +1522,7 @@ window.miPrep=function(el,o){
     ['q4','t','מה עצר אותך עד היום מלעשות עם זה משהו?','למשל: לא ידעתי מאיפה מתחילים, ופחדתי לטעות'],
     ['q6','t','דמייני שבעוד כמה שנים הכסף כבר עובד בשבילכם. מה הדבר הראשון שהיית רואה שהשתנה בחיים שלכם?','למשל: טיול משפחתי בלי לחשב כל שקל, לדעת שלכל ילד יש התחלה טובה'],
     ['q10','c','מה את רוצה שהכסף הזה יעשה בשבילכם?',['ביטחון לילדים','דירה או הון לדירה','פנסיה ושקט בעתיד','עוד לא יודעת']],
-    ['q9','c','ההחלטה להצטרף היא שלך, או גם של בן הזוג?',['שלי','ביחד עם בן הזוג']]
+    ['q7','t','יש לך שאלה או התלבטות ספציפית שתרצי שנדבר עליה בשיחה?','למשל: איך מתחילים כשאין הרבה כסף פנוי']
   ];
   var box=document.createElement('div'); box.className='prep';
   var h='<div class="ph"><b>כדי להגיע הכי מוכנה לשיחה, הכנו שאלון קצרצר</b>אפשר לענות רק על חלק מהשאלות.</div>';
