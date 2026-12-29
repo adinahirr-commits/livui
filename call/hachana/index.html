@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>לפני השיחה עם דפני · אמא משקיעה</title>
+<link rel="icon" href="../../assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFF8F3;font-family:"Noto Sans Hebrew",Arial,sans-serif;color:#17142E}
+main{max-width:560px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:26px;line-height:1.3;margin:0 0 8px;font-weight:900}
+.lead{font-size:17px;line-height:1.6;margin:0 0 6px;color:#4A4468}
+.phbox{margin:18px 0 0;display:flex;flex-direction:column;gap:6px;font-weight:800;font-size:15.5px}
+.phbox input{font-family:inherit;font-size:17px;padding:12px 14px;border:2px solid #F3C8DA;border-radius:14px;background:#fff;direction:ltr;text-align:right}
+</style>
+</head>
+<body>
+<main>
+  <h1>כמה שאלות קצרות לפני השיחה</h1>
+  <p class="lead">ככה דפני מגיעה לשיחה כשהיא כבר מכירה את המצב שלך, והשיחה הולכת ישר למה שחשוב לך. אפשר לענות רק על חלק מהשאלות.</p>
+  <label class="phbox" id="phbox" hidden>מספר הטלפון שאיתו קבעת את השיחה<input id="ph" type="tel" inputmode="tel" autocomplete="tel" placeholder="050-0000000"></label>
+  <div id="box"></div>
+</main>
+<!-- שאלות הכנה אחרי שקבעה עם דפני (2/12) → /livui/api/fit-more -->
+<style>
+.prep{margin-top:16px;text-align:right;display:flex;flex-direction:column;gap:14px;width:100%;box-sizing:border-box}
+.prep *{box-sizing:border-box}
+.prep .ph{background:#FFF0F6;border-radius:16px;padding:14px;font-size:16px;line-height:1.5;color:#17142E}
+.prep .ph b{display:block;font-size:18px;margin-bottom:2px}
+.prep label.q{display:block;font-weight:800;font-size:15.5px;color:#17142E;line-height:1.45}
+.prep textarea{display:block;width:100%;margin-top:6px;font-family:inherit;font-size:16px;padding:11px 13px;border:2px solid #F3C8DA;border-radius:14px;background:#fff;color:#17142E;resize:vertical;line-height:1.5;font-weight:400}
+.prep textarea:focus{outline:none;border-color:#FF5FA2}
+.prep .ch{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.prep .ch button{font-family:inherit;font-size:15px;font-weight:700;background:#FFF6EE;color:#17142E;border:2px solid #F3E3D6;border-radius:999px;padding:9px 14px;cursor:pointer}
+.prep .ch button.on{border-color:#FF5FA2;background:#FF5FA2;color:#fff}
+.prep .tip{font-size:14.5px;color:#4A4468;margin-top:6px}
+.prep .go{font-family:inherit;background:#FF4F8F;color:#fff;border:0;border-radius:18px;padding:15px 20px;font-size:18px;font-weight:900;cursor:pointer;width:100%}
+.prep .go:disabled{opacity:.7}
+.prep .thx{background:#E8FBF4;border-radius:16px;padding:14px;font-weight:800;color:#17142E;text-align:center}
+</style>
+<script>
+window.miPrep=function(el,o){
+  if(!el||el.querySelector('.prep')) return;
+  var API='https://academy.mominvest.co.il/livui/api/fit-more';
+  var Q=[
+    ['q8','t','מה הכי מטריד אותך כשאת חושבת על הכסף של המשפחה?','למשל: שאנחנו חוסכים כל חודש, ובסוף זה לא מצטבר לשום דבר'],
+    ['q4','t','מה עצר אותך עד היום מלעשות עם זה משהו?','למשל: לא ידעתי מאיפה מתחילים, ופחדתי לטעות'],
+    ['q6','t','דמייני שבעוד כמה שנים הכסף כבר עובד בשבילכם. מה הדבר הראשון שהיית רואה שהשתנה בחיים שלכם?','למשל: טיול משפחתי בלי לחשב כל שקל, לדעת שלכל ילד יש התחלה טובה'],
+    ['q10','c','מה את רוצה שהכסף הזה יעשה בשבילכם?',['ביטחון לילדים','דירה או הון לדירה','פנסיה ושקט בעתיד','עוד לא יודעת']],
+    ['q7','t','יש לך שאלה או התלבטות ספציפית שתרצי שנדבר עליה בשיחה?','למשל: איך מתחילים כשאין הרבה כסף פנוי']
+  ];
+  var box=document.createElement('div'); box.className='prep';
+  var h='<div class="ph"><b>כדי להגיע הכי מוכנה לשיחה, הכנו שאלון קצרצר</b>אפשר לענות רק על חלק מהשאלות.</div>';
+  Q.forEach(function(q){
+    if(q[1]==='t') h+='<label class="q">'+q[2]+'<textarea data-k="'+q[0]+'" rows="2" maxlength="400" placeholder="'+q[3]+'"></textarea></label>';
+    else h+='<div><span class="q" style="font-weight:800;font-size:15.5px">'+q[2]+'</span><div class="ch" data-k="'+q[0]+'">'+q[3].map(function(v){return '<button type="button">'+v+'</button>';}).join('')+'</div>'+(q[0]==='q9'?'<p class="tip" hidden>מעולה. אם הוא יכול להצטרף לשיחה, זה הכי טוב, ככה שניכם שומעים הכל.</p>':'')+'</div>';
+  });
+  h+='<button type="button" class="go">שליחה לדפני 💌</button>';
+  box.innerHTML=h; el.appendChild(box);
+  box.querySelectorAll('.ch').forEach(function(g){ g.addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b) return;
+    var was=b.classList.contains('on'); g.querySelectorAll('button').forEach(function(x){x.classList.remove('on');}); if(!was) b.classList.add('on');
+    if(g.getAttribute('data-k')==='q9'){ var t=g.parentNode.querySelector('.tip'); if(t) t.hidden=!(b.classList.contains('on')&&b.textContent.indexOf('בן הזוג')>-1); }
+  });});
+  var go=box.querySelector('.go');
+  go.addEventListener('click',function(){
+    var p={fid:o.fid||'',phone:o.phone||'',t:o.t||''}, n=0;
+    box.querySelectorAll('textarea').forEach(function(t){ var v=(t.value||'').trim(); if(v){p[t.getAttribute('data-k')]=v.slice(0,400); n++;} });
+    box.querySelectorAll('.ch').forEach(function(g){ var b=g.querySelector('.on'); if(b){p[g.getAttribute('data-k')]=b.textContent; n++;} });
+    if(!n){ go.textContent='אפשר לענות לפחות על שאלה אחת 🙂'; setTimeout(function(){go.textContent='שליחה לדפני 💌';},2200); return; }
+    go.disabled=true; go.textContent='שולחת...';
+    function done(){ box.innerHTML='<div class="thx">תודה! דפני תקרא את זה לפני השיחה 🌸</div>'; }
+    fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(p),keepalive:true}).then(function(r){ if(r.ok||r.status!==404) return done(); go.disabled=false; go.textContent='לא מצאתי את השיחה שלך. אפשר לבדוק את מספר הטלפון?'; var ph=document.getElementById('ph'); if(ph) ph.focus(); }).catch(done);
+  });
+};
+</script>
+<script>
+/* עדי 29/12: הקישור מהמייל שיוצא יום לפני השיחה (?t=אסימון, לא טלפון). בלי אסימון: שואלים את הטלפון */
+(function(){
+  var t=(new URLSearchParams(location.search).get('t')||'').replace(/[^0-9a-f]/g,'').slice(0,18);
+  if(t) try{ history.replaceState(null,'',location.pathname); }catch(e){}
+  var o={t:t};
+  if(!t){ document.getElementById('phbox').hidden=false;
+    document.getElementById('ph').addEventListener('input',function(e){ o.phone=(e.target.value||'').replace(/\D/g,'').replace(/^972/,'0'); }); }
+  miPrep(document.getElementById('box'),o);
+  var h=document.querySelector('#box .ph'); if(h) h.remove();
+})();
+</script>
+</body>
+</html>
