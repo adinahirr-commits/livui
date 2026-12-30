@@ -1092,42 +1092,7 @@ footer a{color:#c9c4de}
   run();
 })();
 </script>
-<script>
-window.miPrep=function(el,o){
-  if(!el||el.querySelector('.prep')) return;
-  var API='https://academy.mominvest.co.il/livui/api/fit-more';
-  var Q=[
-    ['q8','t','מה הכי מטריד אותך כשאת חושבת על הכסף של המשפחה?','למשל: שאנחנו חוסכים כל חודש, ובסוף זה לא מצטבר לשום דבר'],
-    ['q4','t','מה עצר אותך עד היום מלעשות עם זה משהו?','למשל: לא ידעתי מאיפה מתחילים, ופחדתי לטעות'],
-    ['q6','t','דמייני שבעוד כמה שנים הכסף כבר עובד בשבילכם. מה הדבר הראשון שהיית רואה שהשתנה בחיים שלכם?','למשל: טיול משפחתי בלי לחשב כל שקל, לדעת שלכל ילד יש התחלה טובה'],
-    ['q10','c','מה את רוצה שהכסף הזה יעשה בשבילכם?',['ביטחון לילדים','דירה או הון לדירה','פנסיה ושקט בעתיד','עוד לא יודעת']],
-    ['q7','t','יש לך שאלה או התלבטות ספציפית שתרצי שנדבר עליה בשיחה?','למשל: איך מתחילים כשאין הרבה כסף פנוי']
-  ];
-  var box=document.createElement('div'); box.className='prep';
-  var h='<div class="ph"><b>כדי להגיע הכי מוכנה לשיחה, הכנו שאלון קצרצר</b>אפשר לענות רק על חלק מהשאלות.</div>';
-  Q.forEach(function(q){
-    if(q[1]==='t') h+='<label class="q">'+q[2]+'<textarea data-k="'+q[0]+'" rows="2" maxlength="400" placeholder="'+q[3]+'"></textarea></label>';
-    else h+='<div><span class="q" style="font-weight:800;font-size:15.5px">'+q[2]+'</span><div class="ch" data-k="'+q[0]+'">'+q[3].map(function(v){return '<button type="button">'+v+'</button>';}).join('')+'</div>'+(q[0]==='q9'?'<p class="tip" hidden>מעולה. אם הוא יכול להצטרף לשיחה, זה הכי טוב, ככה שניכם שומעים הכל.</p>':'')+'</div>';
-  });
-  h+='<button type="button" class="go">שליחה לדפני</button>';
-  box.innerHTML=h; el.appendChild(box);
-  box.querySelectorAll('.ch').forEach(function(g){ g.addEventListener('click',function(e){
-    var b=e.target.closest('button'); if(!b) return;
-    var was=b.classList.contains('on'); g.querySelectorAll('button').forEach(function(x){x.classList.remove('on');}); if(!was) b.classList.add('on');
-    if(g.getAttribute('data-k')==='q9'){ var t=g.parentNode.querySelector('.tip'); if(t) t.hidden=!(b.classList.contains('on')&&b.textContent.indexOf('בן הזוג')>-1); }
-  });});
-  var go=box.querySelector('.go');
-  go.addEventListener('click',function(){
-    var p={fid:o.fid||'',phone:o.phone||''}, n=0;
-    box.querySelectorAll('textarea').forEach(function(t){ var v=(t.value||'').trim(); if(v){p[t.getAttribute('data-k')]=v.slice(0,400); n++;} });
-    box.querySelectorAll('.ch').forEach(function(g){ var b=g.querySelector('.on'); if(b){p[g.getAttribute('data-k')]=b.textContent; n++;} });
-    if(!n){ go.textContent='אפשר לענות לפחות על שאלה אחת'; setTimeout(function(){go.textContent='שליחה לדפני';},2200); return; }
-    go.disabled=true; go.textContent='שולחת...';
-    function done(){ box.innerHTML='<div class="thx">תודה! דפני תקרא את זה לפני השיחה</div>'; }
-    fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(p),keepalive:true}).then(done).catch(done);
-  });
-};
-</script>
+<script src="/call/prep.js?v=20261230"></script>
 <script>
 /* טופס דפני → /livui/api/fit (source מתחיל ב-premium = זרימת /call: נכנסת למסך של דפני,
    ואם לא שריינה ביומן תוך 20 דק' מקבלת תזכורת) → היומן של דפני בתוך הדף */
