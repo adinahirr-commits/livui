@@ -36,6 +36,11 @@ figcaption{padding:16px 18px 18px}figcaption b{display:block;font-weight:800;fon
 .btn:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .more{display:block;margin-top:18px;color:#fff;font-weight:700}
 footer{font-size:14px;color:var(--ink2);padding:26px 0 40px;text-align:center}footer p{max-width:70ch;margin:0 auto 6px}
+.chat{background:#EFE7DD;padding:16px 14px}.chat small{display:block;text-align:center;color:#5b6a73;font-size:13px;font-weight:500;margin-bottom:10px}
+.bub{background:#fff;border-radius:12px 4px 12px 12px;padding:10px 14px 6px;font-size:17px;line-height:1.5}.bub+.bub{margin-top:8px}.bub strong{display:block;color:#C2185B;font-size:14px}.bub i{display:block;font-style:normal;font-size:12.5px;color:#5b6a73;text-align:left;direction:ltr}
+.bub u{text-decoration-thickness:2px;text-underline-offset:3px}
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:30px;justify-items:center}
+@media(max-width:760px){.vids{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:-20px;padding:0 20px 14px}.vids .vid{flex:0 0 78%;scroll-snap-align:center;margin:0}}
 @media(max-width:760px){.side{grid-template-columns:minmax(0,1fr);gap:28px}}
 </style></head><body>
 <header class="hero"><section><div class="w"><h1>הדרים טים של <u>אמא משקיעה</u></h1>
@@ -45,22 +50,40 @@ footer{font-size:14px;color:var(--ink2);padding:26px 0 40px;text-align:center}fo
 <p class="lead">איילה היא עובדת סוציאלית, והיה לה כבר יועץ פיננסי משלה. לפגישה עם היועץ מהצוות היא הגיעה עם הרבה ספק. בסרטון היא מספרת מה היה שונה.</p></div>
 <figure class="vid"><video controls playsinline preload="none" poster="p-ayala1.webp"><source src="ayala-tzevet.mp4" type="video/mp4"></video><figcaption><b>״מישהו שישב איתי והסביר לי בסבלנות ממש.״</b><span>איילה, אחרי שסיימה את התוכנית</span></figcaption></figure></div></section>
 
+<section><div class="w"><h2>״יש לה <u>צוות מדהים</u>״</h2><p class="lead">שלוש משתתפות מספרות במילים שלהן על האנשים שליוו אותן.</p><div class="vids"><figure class="vid"><video controls playsinline preload="none" poster="p-aluma.webp"><source src="aluma-tzevet.mp4" type="video/mp4"></video><figcaption><b>״אם לא הייתי עושה את זה, בחיים לא הייתי יודעת.״</b><span>אלומה, על המפגש עם היועץ הפנסיוני: גילו שלא הפרישו לה קרן השתלמות, וזה הוסדר רטרואקטיבית</span></figcaption></figure>
+<figure class="vid"><video controls playsinline preload="none" poster="p-liron.webp"><source src="liron-tzevet.mp4" type="video/mp4"></video><figcaption><b>״יש לה צוות מדהים, שבאמת זמין לכל דבר.״</b><span>לירון, על הצוות ועל המרצים בתוכנית</span></figcaption></figure>
+<figure class="vid"><video controls playsinline preload="none" poster="p-shira.webp"><source src="shira-tzevet.mp4" type="video/mp4"></video><figcaption><b>״שיחת טלפון, והם עונים לי על הכל.״</b><span>שירה, על הליווי האישי לה ולבן הזוג</span></figcaption></figure>
+</div></div></section>
+
 <section class="alt"><div class="w"><p class="role">המתכננת הפיננסית</p><h2>ירדן עוברת איתך על <u>התוכנית שלך</u></h2>
 <p class="lead">פגישה אישית, אחת על אחת, על המספרים שלך. ירדן מסתכלת על כל התמונה: כמה יש, מה המטרות, וכמה כסף הולך לכל אחת. נכנסת עם טיוטה, יוצאת עם תוכנית. גם בן הזוג מוזמן.</p>
 <div class="grid"><figure class="msg"><img src="w-couple.webp" alt="״היה איתה מעבר לכל הציפיות, היא אלופה אמיתית!״" width="929" height="1200" loading="lazy"><figcaption><b>״היה איתה מעבר לכל הציפיות, היא אלופה אמיתית!״</b><span>זוג שסיים את הליווי, מיד אחרי הפגישה עם ירדן</span></figcaption></figure>
 <figure class="msg"><img src="w-tali.webp" alt="״עזרה לנו להבין במה להתמקד במקצועיות ורגישות.״" width="1000" height="682" loading="lazy"><figcaption><b>״עזרה לנו להבין במה להתמקד במקצועיות ורגישות.״</b><span>טלי, בקבוצת הליווי, ביום הפגישה</span></figcaption></figure>
-<figure class="msg"><img src="w-racheli.webp" alt="״עשתה לנו מלא סדר.״" width="1170" height="652" loading="lazy"><figcaption><b>״עשתה לנו מלא סדר.״</b><span>רחלי, בהודעה לעדי אחרי הפגישה הזוגית</span></figcaption></figure></div></div></section>
+<figure class="msg"><img src="w-racheli.webp" alt="״עשתה לנו מלא סדר.״" width="1170" height="652" loading="lazy"><figcaption><b>״עשתה לנו מלא סדר.״</b><span>רחלי, בהודעה לעדי אחרי הפגישה הזוגית</span></figcaption></figure><figure class="msg"><div class="chat"><small>הודעה לעדי · 24.3.2026</small><p class="bub">הגענו אליו דרך ירדן- <u>היא מצאה לנו אותו אחרי בירורים משמעותיים</u><i></i></p></div><figcaption><b>״היא מצאה לנו אותו אחרי בירורים משמעותיים.״</b><span>משתתפת שהייתה צריכה יועץ השקעות מסוג ספציפי, על התהליך עם ירדן</span></figcaption></figure>
+</div></div></section>
 
 <section><div class="w"><p class="role">הסוכנים הפנסיוניים</p><h2>עמית ומקסי עושים סדר <u>בפנסיה</u></h2>
 <p class="lead">עוברים איתך על הפנסיה, קרנות ההשתלמות והקופות, בודקים מסלולים ודמי ניהול, ועונים על כל השאלות.</p>
 <div class="grid"><figure class="msg"><img src="w-ayala.webp" alt="״היה ממש סבלני וענה לי על כל השאלות.״" width="933" height="540" loading="lazy"><figcaption><b>״היה ממש סבלני וענה לי על כל השאלות.״</b><span>איילה, בקבוצת הליווי, מיד אחרי הפגישה עם מקסי</span></figcaption></figure>
 <figure class="msg"><img src="w-amit.webp" alt="״עשה לי ממש סדר בסבלנות, הסביר לי הכל.״" width="895" height="1000" loading="lazy"><figcaption><b>״עשה לי ממש סדר בסבלנות, הסביר לי הכל.״</b><span>משתתפת, אחרי שיחה עם עמית. גילתה שהמסלולים שלה דווקא טובים</span></figcaption></figure>
 <figure class="msg"><img src="w-daniel.webp" alt="״הוא היה סופר מקצועי וסבלני, עזר לנו מאוד.״" width="1000" height="504" loading="lazy"><figcaption><b>״הוא היה סופר מקצועי וסבלני, עזר לנו מאוד.״</b><span>דניאל, יום אחרי השיחה עם מקסי</span></figcaption></figure>
-<figure class="msg"><img src="w-shiran.webp" alt="״הניהול של הפנסיות והפיננסים עשיתי עם מקסי התותח.״" width="1000" height="445" loading="lazy"><figcaption><b>״הניהול של הפנסיות והפיננסים עשיתי עם מקסי התותח.״</b><span>שירן, בקבוצת הליווי</span></figcaption></figure></div></div></section>
+<figure class="msg"><img src="w-shiran.webp" alt="״הניהול של הפנסיות והפיננסים עשיתי עם מקסי התותח.״" width="1000" height="445" loading="lazy"><figcaption><b>״הניהול של הפנסיות והפיננסים עשיתי עם מקסי התותח.״</b><span>שירן, בקבוצת הליווי</span></figcaption></figure><figure class="msg"><div class="chat"><small>הודעה לעדי · 27.10.2026</small><p class="bub">ואו עדי סליחה אני עכשיו רואה שלא עניתי 🙏 . <u>הוא היה מעולה וממש סבלני</u> , עבר איתנו מסודר על כל הקופות גמל והפנסיה והסביר יתרונות וחסרונות של כל שינוי . <u>אפילו גילינו קופה אחת שהייתה איתה בעיה ומזל!!</u> שדיברנו איתנו ובדקנו את זה .<i>17:25</i></p></div><figcaption><b>״עבר איתנו מסודר על כל הקופות גמל והפנסיה.״</b><span>דניאל, כשעדי שאלה מה עשו בפגישה</span></figcaption></figure>
+<figure class="msg"><img src="w-amit2.webp" alt="מה זה עמית מושלם, איזה סדר עשה לנו" width="600" height="396" loading="lazy"><figcaption><b>״מה זה עמית מושלם!!!! איזה סדר עשה לנו״</b><span>אחרי סדר בביטוחים, בקרן הפנסיה ובקופת הגמל</span></figcaption></figure>
+<figure class="msg"><div class="chat"><small>קבוצת הליווי · 13.11.2026</small><p class="bub"><strong>נעמה</strong><u>כמה סבלנות יש למקסי הזה</u> אני חופרת לו כבר שעה<i>11:52</i></p><p class="bub"><strong>הלל</strong>מזדההה<i>12:05</i></p></div><figcaption><b>״כמה סבלנות יש למקסי הזה.״</b><span>נעמה כתבה בקבוצה, והלל הצטרפה</span></figcaption></figure>
+<figure class="msg"><div class="chat"><small>הודעה לעדי · 20.12.2025</small><p class="bub">אגב<br>דיברתי עם אלירן<br>סיפרתי לו קצת על הסוכן שלי והוא אמר <u>שאם אני בגדול מרוצה הוא לא רואה סיבה לעבור</u><br>שאני אדבר עם הסוכן<br>אדייק בדברים שאני רוצה<br>ושאם אצטרך הוא זמין. <u>באמת יצא ממש הוגן ומקצועי</u><br>תודה רבה!<i>20:22</i></p></div><figcaption><b>״באמת יצא ממש הוגן ומקצועי.״</b><span>משתתפת, על אלירן, סוכן פנסיוני שליווה מחזור קודם</span></figcaption></figure>
+<figure class="msg"><div class="chat"><small>הודעה לעדי · 1.12.2026</small><p class="bub">[...] <u>מקסי מדהים ועזר לי מעל ומעבר</u>, באמת עד הסוף הכל היה מאה ממאה!!❤️ [...]<i>11:15</i></p></div><figcaption><b>״מקסי מדהים ועזר לי מעל ומעבר.״</b><span>מתוך הודעת סיכום של משתתפת בליווי</span></figcaption></figure>
+<figure class="msg"><div class="chat"><small>הודעה לעדי · 15.7.2026</small><p class="bub">אגב דיברתי עם עמית! מקסים <u>הוא מצא איך להוזיל לי את הדמי ניהול פנסיה</u><i>15:55</i></p></div><figcaption><b>״הוא מצא איך להוזיל לי את הדמי ניהול.״</b><span>אחרי שיחה עם עמית</span></figcaption></figure>
+<figure class="msg"><div class="chat"><small>קבוצת הליווי · 12.5.2026</small><p class="bub">אנחנו נפגשנו אתמול <u>והוא מהמם ובאמת מתקתק</u>🤗<i>11:08</i></p></div><figcaption><b>״הוא מהמם ובאמת מתקתק.״</b><span>משתתפת בקבוצה, יום אחרי הפגישה עם עמית</span></figcaption></figure>
+<figure class="msg"><div class="chat"><small>הודעה לעדי · 8.12.2026</small><p class="bub">נפגשנו עם מקסי שבוע שעבר! <u>היה מעולה</u><i>14:48</i></p></div><figcaption><b>״נפגשנו עם מקסי שבוע שעבר! היה מעולה.״</b><span>משתתפת בליווי</span></figcaption></figure>
+<figure class="msg"><div class="chat"><small>הודעה לעדי · 24.10.2026</small><p class="bub">עדי♥️ שבוע מבורך:)<br><u>הייתה פגישה ממש טובה עם מקס</u> (עובד של עמית)<i>21:52</i></p></div><figcaption><b>״הייתה פגישה ממש טובה עם מקס.״</b><span>משתתפת בליווי, אחרי הפגישה הפנסיונית</span></figcaption></figure>
+</div></div></section>
 
 <section class="alt"><div class="w side"><div><p class="role">יועץ השקעות מוסמך</p><h2>את <u>הרכב התיק</u> את לא בוחרת לבד</h2>
 <p class="lead">הרכב תיק ההשקעות מגיע מהמערכת של יפתח, יועץ השקעות מוסמך, לפי המספרים והמטרות שלך. את התיק את פותחת על שמך, עם הדרכה מסך אחרי מסך, וההחלטה תמיד שלך.</p></div>
 <figure class="vid"><video controls playsinline preload="none" poster="p-ayala2.webp"><source src="ayala-yoetz.mp4" type="video/mp4"></video><figcaption><b>״בונה לי טבלה של רכישות.״</b><span>איילה, על שלב ההשקעות</span></figcaption></figure></div></section>
+
+<section><div class="w"><h2>״הייתי ממש ממש <u>סקפטית</u>״</h2><p class="lead">גם מי שהתלבטה אם להצטרף כתבה אחר כך איך זה הרגיש מבפנים.</p><div class="grid two"><figure class="msg"><div class="chat"><small>הודעה לעדי · 9.11.2026</small><p class="bub">ואני חייבת לרשום לך<br><u>שהייתי ממש ממש סקפטית</u> לרכוש קורס לא מאוד זול בעולם שמרגיש לי נורא זר<br>אבל התכנים שלך מדהימים וכ״כ בגובה העיניים , האתר המקסים והנגיש<br><u>והרצון התמידי לעזור</u><br>עושה את החוויה כל כך כיפית ומעשירה<br>תודה רבה על הכל❤️<i>22:48</i></p></div><figcaption><b>״והרצון התמידי לעזור עושה את החוויה כל כך כיפית ומעשירה.״</b><span>משתתפת בליווי, באותו יום שבו נפגשה עם עמית</span></figcaption></figure>
+</div></div></section>
 
 <section><div class="w side"><div><h2>ומה נשאר <u>אחרי</u>?</h2>
 <p class="lead">שירה מספרת איפה היא הייתה לפני, ואיפה היא היום. זו העדות המלאה, מההתחלה ועד הסוף.</p></div>
@@ -69,7 +92,7 @@ footer{font-size:14px;color:var(--ink2);padding:26px 0 40px;text-align:center}fo
 <section class="cta"><div class="w"><h2>יש לך שאלה על הצוות או על התהליך?</h2><p>דפני מהצוות שלי זמינה לך בווטסאפ, ותעזור לך להבין אם זה מתאים לך.</p>
 <a class="btn" href="https://wa.me/972552471193?text=%D7%94%D7%99%D7%99%20%D7%93%D7%A4%D7%A0%D7%99%2C%20%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%93%D7%A3%20%D7%A2%D7%9C%20%D7%94%D7%A6%D7%95%D7%95%D7%AA%20%D7%95%D7%99%D7%A9%20%D7%9C%D7%99%20%D7%A9%D7%90%D7%9C%D7%94">לשאול את דפני בווטסאפ</a>
 <a class="more" href="https://academy.mominvest.co.il/replay#product">לכל הפרטים על הליווי</a></div></section>
-<footer><div class="w"><p>הודעות אמיתיות של משתתפות. חלקן צילומי מסך, וחלקן הועתקו מילה במילה מהווטסאפ. חוויות אישיות, לא הבטחה לתוצאה.</p>
+<footer><div class="w"><p>הודעות אמיתיות של משתתפות. חלקן צילומי מסך, וחלקן הועתקו מילה במילה מהווטסאפ, לפעמים רק הקטע שמדבר על הצוות. ההדגשות שלנו. חוויות אישיות, לא הבטחה לתוצאה.</p>
 <p>הפגישה עם המתכננת הפיננסית היא תכנון פיננסי ולא ייעוץ השקעות. על חלק מהשירותים אני מקבלת עמלת הפניה; המחיר שלך לא משתנה.</p></div></footer>
 <script>document.querySelectorAll('video').forEach(function(v,i,a){v.addEventListener('play',function(){a.forEach(function(o){if(o!==v)o.pause()})})})</script>
 </body></html>
